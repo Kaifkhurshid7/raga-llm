@@ -1,0 +1,27 @@
+DEMO PACKAGE  -  quick fine-tune + quick "after" test   (copy this whole folder to the GPU machine)
+
+What is different from the full plan (say this honestly in the demo):
+  * Training data: 2,701 rows (a category-balanced slice of the 10,028), not all of it.
+  * Test data: 345 questions (a stratified slice of the 1,275). The BASELINE answers for these exact
+    questions already exist, so only the fine-tuned model needs to run.
+  * This is a PILOT. Later we run the full data for the final numbers.
+
+STEP 0  check the GPU (both must print True)
+    pip install torch transformers peft accelerate
+    python -c "import torch; print(torch.cuda.is_available(), torch.cuda.is_bf16_supported())"
+
+STEP 1  smoke test (~5-10 min). Loss must be a number, "GB peak" below ~22.
+    python train_lora_standalone.py --train train_quick.jsonl --val val_quick.jsonl --out smoke_adapter --max-steps 15 --eval-rows 30
+    (out of memory?  add:  --batch-size 1 --grad-accum 16)
+
+STEP 2  quick training  (~340 optimizer steps for 2 epochs; the smoke test prints the real speed)
+    python train_lora_standalone.py --train train_quick.jsonl --val val_quick.jsonl --out adapter_quick --epochs 2 --eval-every 50 --eval-rows 200
+    Use screen/tmux or nohup so closing the terminal does not kill it.
+    More time?  use --epochs 3.
+
+STEP 3  "after" run on the 345 demo questions (~30 min). Same settings as the baseline: do not add a system prompt.
+    python collect_answers.py --adapter adapter_quick/final --data test_quick.jsonl --out quick_finetuned_results.jsonl
+
+BRING BACK, unedited:
+    quick_finetuned_results.jsonl, quick_finetuned_results_meta.json,
+    adapter_quick/manifest.json, adapter_quick/train_log.jsonl
