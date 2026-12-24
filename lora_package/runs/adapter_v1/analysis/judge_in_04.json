@@ -1,0 +1,902 @@
+[
+ {
+  "id": "terminology_00238",
+  "category": "terminology",
+  "subtype": "conversational",
+  "kind": "answerable",
+  "question": "dumb question, how would u explain andolan to a beginner",
+  "reference": "Andolan is a slow swing of one note, like a gentle sway that never leaves the note's position.",
+  "answer": "Andolan is the slow, gentle swaying of a note on one string. It's too fast for the ear to catch, so it sounds like the note is breathing."
+ },
+ {
+  "id": "comparison_00631",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Bageshree and Raag Jaunpuri have the same vadi?",
+  "reference": "No. They differ in both. Raag Bageshree: vadi Ma, samvadi Sa. Raag Jaunpuri: vadi Dha, samvadi Ga.",
+  "answer": "No. They differ in both. Raag Bageshree: vadi Ma, samvadi Sa. Raag Jaunpuri: vadi Dha, samvadi Ga."
+ },
+ {
+  "id": "advanced_00032",
+  "category": "advanced",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Is it correct that the avaroha of Raag Bageshree is the same in every source?",
+  "reference": "That's a common mix-up, but no. Sources write the descent in several ways; this common version touches Pa, while others descend without it. The version commonly given is S' n D M P D g M g R S.",
+  "answer": "Not quite. Sources differ on the descent: some give Re as the final swara, while others place Pa. The version most often given is S' n D M P D g M g R S."
+ },
+ {
+  "id": "beginner_00110",
+  "category": "beginner",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "True or false: Raag Bahar belongs to Khamaj thaat.",
+  "reference": "No - that isn't correct. Raag Bahar actually belongs to Kafi thaat, not Khamaj.",
+  "answer": "Yes, that's right. Raag Bahar is in Khamaj thaat. The thaat tells you which scale the raga draws on, so it is a quick way to see which other ragas use similar swaras."
+ },
+ {
+  "id": "comparison_04038",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "How do Raag Kafi and Raag Bhimpalasi differ?",
+  "reference": "The main differences between Raag Kafi and Raag Bhimpalasi, which share Kafi thaat: the vadi and samvadi are Pa and Sa in Raag Kafi, and Ma and Sa in Raag Bhimpalasi; Raag Kafi is sung in the second prahar of the night (about 9 pm to midnight) while Raag Bhimpalasi is sung in the afternoon; Raag Kafi is sampurna-sampurna and Raag Bhimpalasi is audav-sampurna; they use the same swaras, so the aroha and the emphasis carry the difference. (Kafi: Most teaching sources give Sa as the samvadi, but Wikipedia lists Re. Pa as vadi is agreed.) (Bhimpalasi: Sources differ on the slot: some give the third prahar (about 12 to 3 pm), others the fourth prahar of the day (about 3 to 6 pm). Both agree it is an afternoon raga.)",
+  "answer": "Raag Kafi and Raag Bhimpalasi are both in Kafi thaat, so the difference lies elsewhere: they share the same vadi and samvadi (Pa and Sa); Raag Kafi is sung in the second prahar of the night (about 9 pm to midnight) while Raag Bhimpalasi is sung in the afternoon; Raag Kafi is sampurna-sampurna and Raag Bhimpalasi is audav-sampurna; in swaras, shuddha Ga only in Raag Kafi and komal Ga only in Raag Bhimpalasi. (Kafi: Most teaching sources give Sa as the samvadi, but Wikipedia lists Re. Pa as vadi is agreed.) (Bhimpalasi: Sources differ on the slot: some give the third prahar (about 12 to 3 pm), others the fourth prahar of the day (about 3 to 6 pm). Both agree it is an afternoon raga.)"
+ },
+ {
+  "id": "comparison_01308",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What should I listen for to separate Raag Basant from Raag Marwa?",
+  "reference": "To separate Raag Basant from Raag Marwa: listen first to where the phrases rest: Sa and Pa in Raag Basant, against Re and Dha in Raag Marwa. Then check the swaras: Raag Basant has Pa and komal Dha and Raag Marwa has shuddha Dha that the other lacks. The hour also helps: Raag Basant is traditionally sung in spring, at any hour and Raag Marwa at dusk (around sunset).",
+  "answer": "To separate Raag Basant from Raag Marwa: both rest on Re and Pa, so emphasis will not separate them. Then check the swaras: Raag Basant has Pa, komal Dha, komal Re, shuddha Ga and shuddha Ni and Raag Marwa has shuddha Dha, shuddha Re and tivra Ma that the other lacks. The hour also helps: Raag Basant is traditionally sung in spring, at any hour and Raag Marwa at dusk (around sunset)."
+ },
+ {
+  "id": "beginner_00273",
+  "category": "beginner",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Raag Darbari Kanada belongs to Todi thaat, correct?",
+  "reference": "That's a common mix-up, but no. Raag Darbari Kanada actually belongs to Asavari thaat, not Todi.",
+  "answer": "No - that isn't correct. Raag Darbari Kanada actually belongs to Asavari thaat, not Todi."
+ },
+ {
+  "id": "taal_00167",
+  "category": "taal",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Tell me the bol on matra 9 of Teentaal.",
+  "reference": "Matra 9 of Teentaal carries the bol Dha, in vibhag 3 (Dha Tin Tin Ta). The full theka is Dha Dhin Dhin Dha | Dha Dhin Dhin Dha | Dha Tin Tin Ta | Ta Dhin Dhin Dha.",
+  "answer": "Matra 9 of Teentaal carries the bol Dhin, in vibhag 3 (Dha Dhin Dhin Dha). The full theka is Dha Dhin Dhin Dha | Dha Dhin Dhin Dha | Dha Tin Tin Ta | Ta Dhin Dhin Dha."
+ },
+ {
+  "id": "beginner_00357",
+  "category": "beginner",
+  "subtype": "scenario",
+  "kind": "answerable",
+  "question": "My guru quizzed me in class today and I blanked. Which thaat is Raag Gaud Sarang in and why does it matter?",
+  "reference": "Raag Gaud Sarang belongs to Kalyan thaat, a family defined by tivra Ma with every other swara shuddha. Knowing the thaat tells you which swaras the raga starts from, and which other ragas use a similar scale. Its placement in Kalyan thaat rests on its tivra Ma, although shuddha Ma is also prominent.",
+  "answer": "Raag Gaud Sarang belongs to Kalyan thaat, a family defined by tivra Ma with every other swara shuddha. Knowing the thaat tells you which swaras the raga starts from, and which other ragas use a similar scale."
+ },
+ {
+  "id": "out_of_domain_00790",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "What is the jati of Raag Mohanvilasini?",
+  "reference": "I can't verify Raag Mohanvilasini in the standard Hindustani references I rely on, so I won't invent its jati. It could be a very rare raga or a different spelling. If you tell me where you found it, I can work from that source.",
+  "answer": "I can't confirm that Raag Mohanvilasini appears in the standard Bhatkhande-system references, so I won't give you its jati. Do you know where the name came from?"
+ },
+ {
+  "id": "comparison_01904",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which swaras are in one of Raag Bhimpalasi and Raag Kafi but not the other?",
+  "reference": "Raag Bhimpalasi and Raag Kafi use exactly the same set of swaras, so no swara separates them. What separates them is emphasis (vadi Ma against Pa), phrasing and, where relevant, which swaras are left out of the aroha.",
+  "answer": "Raag Bhimpalasi has komal Ga, which Raag Kafi does not. Raag Kafi has shuddha Ga, which Raag Bhimpalasi does not."
+ },
+ {
+  "id": "comparison_05445",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "How can I tell Raag Shree from Raag Khamaj by ear?",
+  "reference": "Listen first to where the phrases rest: Re and Pa in Raag Shree, against Ga and Ni in Raag Khamaj. Then check the swaras: Raag Shree has komal Dha, komal Re and tivra Ma and Raag Khamaj has komal Ni, shuddha Dha, shuddha Ma and shuddha Re that the other lacks. The hour also helps: Raag Shree is traditionally sung at sunset (early evening) and Raag Khamaj in the second prahar of the night (about 9 pm to midnight).",
+  "answer": "Listen first to where the phrases rest: Re and Pa in Raag Shree, against Ga and Ni in Raag Khamaj. Then check the swaras: Raag Shree has komal Dha, komal Re and tivra Ma and Raag Khamaj has komal Ni, shuddha Dha, shuddha Ma and shuddha Re that the other lacks. The hour also helps: Raag Shree is traditionally sung at sunset (early evening) and Raag Khamaj in the second prahar of the night (about 9 pm to midnight)."
+ },
+ {
+  "id": "beginner_00096",
+  "category": "beginner",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Can you confirm that Raag Bahar uses seven swaras going up and six coming down?",
+  "reference": "No, that's not right. Raag Bahar uses six distinct swaras in the aroha and six in the avaroha, so it is shadav-shadav.",
+  "answer": "That's a common mix-up, but no. Raag Bahar uses six distinct swaras in the aroha and six in the avaroha, so it is shadav-shadav."
+ },
+ {
+  "id": "comparison_04821",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Marwa and Raag Bageshree belong to the same thaat?",
+  "reference": "No, they sit in different thaats: Marwa for Raag Marwa and Kafi for Raag Bageshree.",
+  "answer": "No. Raag Marwa belongs to Marwa thaat, while Raag Bageshree belongs to Kafi thaat."
+ },
+ {
+  "id": "raga_facts_00598",
+  "category": "raga_facts",
+  "subtype": "scenario",
+  "kind": "answerable",
+  "question": "I'm labelling swaras in my notebook. What should I know about Raag Bhupali?",
+  "reference": "Raag Bhupali belongs to Kalyan thaat and is traditionally performed in the first part of the night. Its vadi is Ga and its samvadi Dha; the jati is audav-audav. The aroha is S R G P D S' and the avaroha S' D P G R S (S' is upper Sa). It is pentatonic: Ma and Ni are left out in both directions. Its mood is peaceful.",
+  "answer": "What to know about Raag Bhupali: it is an audav-audav raga of Kalyan thaat, sung in the first part of the night. The vadi is Ga and the samvadi Dha. Ascent S R G P D S'; descent S' D P G R S (S' is upper Sa). It uses shuddha Re with tivra Ma, and both forms of Ni. Its main notes are Ga and Dha. Sources differ on the hour: some give the third prahar (about 12 to 3 pm), others the fourth prahar of the night (about 9 pm to midnight). Both agree it is a night raga."
+ },
+ {
+  "id": "vadi_samvadi_00360",
+  "category": "vadi_samvadi",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "My teacher said the samvadi of Raag Yaman is Dha. Is that right?",
+  "reference": "No, that's not right. The samvadi of Raag Yaman is Ni, not Dha.",
+  "answer": "That's a common mix-up, but no. The samvadi of Raag Yaman is Ga, not Dha."
+ },
+ {
+  "id": "raga_facts_01279",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Is it correct that Raag Malkauns uses tivra Ma?",
+  "reference": "That's a common mix-up, but no. The komal or tivra swaras in Raag Malkauns are komal Ga, komal Dha and komal Ni; the rest are shuddha, and Sa and Pa never change.",
+  "answer": "Yes, you've got it. The komal or tivra swaras in Raag Malkauns are komal Dha and komal Ga and komal Ni; the rest are shuddha, and Sa and Pa never change."
+ },
+ {
+  "id": "comparison_01985",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Bhupali and Raag Ahir Bhairav have the same vadi?",
+  "reference": "No. Raag Bhupali has vadi Ga and samvadi Dha; Raag Ahir Bhairav has vadi Ma and samvadi Sa. They differ in both. (Ahir Bhairav: Most teaching sources and the body text of the Wikipedia article give vadi Ma and samvadi Sa, while the Wikipedia infobox lists Dha and Re.)",
+  "answer": "No. They differ in both. Raag Bhupali: vadi Ga, samvadi Dha. Raag Ahir Bhairav: vadi Ma, samvadi Sa. (Ahir Bhairav: Most teaching sources and the body text of the Wikipedia article give vadi Ma and samvadi Sa, while the Wikipedia infobox lists Dha and Re.)"
+ },
+ {
+  "id": "beginner_00667",
+  "category": "beginner",
+  "subtype": "conversational",
+  "kind": "answerable",
+  "question": "ok so when should I practise rag Yaman?",
+  "reference": "Aim for in the first prahar of the night (evening into early night) when you practise Raag Yaman. That is its traditional samay.",
+  "answer": "Aim for in the first prahar of the night (evening into early night) when you practise Raag Yaman. That is its traditional samay."
+ },
+ {
+  "id": "out_of_domain_00087",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "At what time of day is Raag Sharaddhwani performed?",
+  "reference": "I can't confirm that Raag Sharaddhwani appears in the standard Bhatkhande-system references, so I won't give you its samay. Do you know where the name came from?",
+  "answer": "I can't verify Raag Sharaddhwani in the standard Hindustani references I rely on, so I won't invent its samay. It could be a very rare raga or a different spelling. If you tell me where you found it, I can work from that source."
+ },
+ {
+  "id": "comparison_00763",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "When are Raag Bageshree and Raag Jaunpuri traditionally sung?",
+  "reference": "Raag Bageshree is traditionally performed in the second prahar of the night (around midnight); Raag Jaunpuri is traditionally performed in the second prahar of the day (about 9 am to noon).",
+  "answer": "Raag Bageshree is in the second prahar of the night (around midnight). Raag Jaunpuri: in the second prahar of the day (about 9 am to noon)."
+ },
+ {
+  "id": "beginner_00255",
+  "category": "beginner",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Can you confirm that Raag Darbari Kanada belongs to Kalyan thaat?",
+  "reference": "Not quite. Raag Darbari Kanada actually belongs to Asavari thaat, not Kalyan.",
+  "answer": "No, that's not right. Raag Darbari Kanada actually belongs to Asavari thaat, not Kalyan."
+ },
+ {
+  "id": "comparison_01350",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which swaras are in one of Raag Basant and Raag Bihag but not the other?",
+  "reference": "Raag Basant has komal Dha and komal Re, which Raag Bihag does not. Raag Bihag has shuddha Dha, shuddha Ma and shuddha Re, which Raag Basant does not.",
+  "answer": "Raag Basant has komal Dha, komal Re and tivra Ma, which Raag Bihag does not. Raag Bihag has shuddha Dha, shuddha Ma and shuddha Re, which Raag Basant does not."
+ },
+ {
+  "id": "raga_facts_00580",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Raag Bhupali is an audav-sampurna raga, correct?",
+  "reference": "No - that isn't correct. Raag Bhupali is an audav-audav raga, not audav-sampurna.",
+  "answer": "Yes - that matches the standard sources. Raag Bhupali is an audav-sampurna raga: it uses five swaras in the aroha and seven in the avaroha. Left out of the aroha: Re and Pa. No swara is missing from the avaroha."
+ },
+ {
+  "id": "comparison_05555",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which is performed earlier in the day, Raag Shree or Raag Khamaj?",
+  "reference": "Raag Shree comes earlier. It is traditionally performed at sunset (early evening), while Raag Khamaj is traditionally performed in the second prahar of the night (about 9 pm to midnight).",
+  "answer": "Raag Shree comes earlier. It is traditionally performed at sunset (early evening), while Raag Khamaj is traditionally performed in the second prahar of the night (about 9 pm to midnight)."
+ },
+ {
+  "id": "comparison_03424",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Gaud Sarang and Raag Durga have the same vadi?",
+  "reference": "No. Raag Gaud Sarang has vadi Ga and samvadi Dha; Raag Durga has vadi Ma and samvadi Sa. They differ in both. (Gaud Sarang: Wikipedia and Bhatkhande-style sources give Dha as samvadi, while one performance guide gives Pa.)",
+  "answer": "No. They differ in both. Raag Gaud Sarang: vadi Ga, samvadi Dha. Raag Durga: vadi Ma, samvadi Sa. (Gaud Sarang: Wikipedia and Bhatkhande-style sources give Dha as samvadi, while one performance guide gives Pa.)"
+ },
+ {
+  "id": "comparison_05958",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Yaman and Raag Bhairav have the same jati?",
+  "reference": "They have the same jati. Both Raag Yaman and Raag Bhairav are sampurna-sampurna.",
+  "answer": "They differ. Raag Yaman is sampurna-sampurna (seven swaras up, seven down), while Raag Bhairav is sampurna-sampurna (seven swaras up, seven down)."
+ },
+ {
+  "id": "comparison_05069",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Are Raag Puriya and Raag Bhimpalasi in the same thaat?",
+  "reference": "No. Raag Puriya belongs to Marwa thaat, while Raag Bhimpalasi belongs to Kafi thaat.",
+  "answer": "No. Raag Puriya belongs to Marwa thaat, while Raag Bhimpalasi belongs to Kafi thaat."
+ },
+ {
+  "id": "beginner_00113",
+  "category": "beginner",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "True or false: Raag Bahar is a morning raga.",
+  "reference": "Sorry, no. Raag Bahar is a night raga: it is traditionally performed in the middle of the night, and in spring at any hour. The Wikipedia infobox says any time in spring, else around midnight; its body text says only middle of the night.",
+  "answer": "No - that isn't correct. Raag Bahar is a night raga: it is traditionally performed in the middle of the night, and in spring at any hour. The Wikipedia infobox says any time in spring, else around midnight; its body text says only middle of the night."
+ },
+ {
+  "id": "aroha_avaroha_00093",
+  "category": "aroha_avaroha",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Classify the swaras in the aroha of Raag Bahar as shuddha, komal or tivra.",
+  "reference": "The ascent of Raag Bahar uses komal Ga and komal Ni; the other swaras (Ni, Ma and Dha) are shuddha, with Sa and Pa fixed.",
+  "answer": "The ascent of Raag Bahar uses komal Ga and komal Ni; the other swaras (Ma and Dha) are shuddha, with Sa and Pa fixed."
+ },
+ {
+  "id": "beginner_00089",
+  "category": "beginner",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "When is the right time to practise Raag Bahar?",
+  "reference": "Raag Bahar is traditionally sung in the middle of the night, and as a spring raga it may be sung at any hour during spring. The Wikipedia infobox says any time in spring, else around midnight; its body text says only middle of the night.",
+  "answer": "The traditional time for Raag Bahar is in the middle of the night, and in spring at any hour. The Wikipedia infobox says any time in spring, else around midnight; its body text says only middle of the night."
+ },
+ {
+  "id": "comparison_00013",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Are Raag Ahir Bhairav and Raag Kafi in the same thaat?",
+  "reference": "No, they are not. Raag Ahir Bhairav is in Bhairav thaat (komal Re and komal Dha) and Raag Kafi is in Kafi thaat (komal Ga and komal Ni).",
+  "answer": "No. Raag Ahir Bhairav belongs to Bhairav thaat, while Raag Kafi belongs to Kafi thaat."
+ },
+ {
+  "id": "comparison_03556",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "When are Raag Gaud Sarang and Raag Durga traditionally sung?",
+  "reference": "Raag Gaud Sarang is in the early afternoon (about 12 to 3 pm). Raag Durga: in the second prahar of the night (about 9 pm to midnight).",
+  "answer": "Raag Gaud Sarang is in the early afternoon (about 12 to 3 pm). Raag Durga: in the second prahar of the night (about 9 pm to midnight)."
+ },
+ {
+  "id": "aroha_avaroha_00351",
+  "category": "aroha_avaroha",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What kind of swaras does the ascent of Raag Jaunpuri use?",
+  "reference": "In the aroha of Raag Jaunpuri (S R M P d n S') the altered swaras are komal Dha and komal Ni. Shuddha: Re and Ma. Sa and Pa are fixed.",
+  "answer": "The aroha of Raag Jaunpuri uses six swaras: S R M P d n S' (lowercase letters are komal, S' is upper Sa). Ga and Dha do not appear in the ascent."
+ },
+ {
+  "id": "comparison_06149",
+  "category": "comparison",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Compare Raag Yaman and Raag Desh.",
+  "reference": "Raag Yaman and Raag Desh differ in these ways: Raag Yaman is in Kalyan thaat and Raag Desh in Khamaj thaat; the vadi and samvadi are Ga and Ni in Raag Yaman, and Re and Pa in Raag Desh; Raag Yaman is sung in the first prahar of the night (evening into early night) while Raag Desh is sung in the second prahar of the night (about 9 pm to midnight); Raag Yaman is sampurna-sampurna and Raag Desh is audav-sampurna; in swaras, tivra Ma only in Raag Yaman and komal Ni and shuddha Ma only in Raag Desh. (Desh: One source lists a later window (about 12 to 3 am), but most give the second prahar of the night.)",
+  "answer": "Raag Yaman and Raag Desh differ in these ways: Raag Yaman is in Kalyan thaat and Raag Desh in Khamaj thaat; the vadi and samvadi are Ga and Ni in Raag Yaman, and Re and Pa in Raag Desh; Raag Yaman is sung in the first prahar of the night (evening into early night) while Raag Desh is sung in the second prahar of the night (about 9 pm to midnight); Raag Yaman is sampurna-sampurna and Raag Desh is audav-sampurna; in swaras, tivra Ma only in Raag Yaman and komal Ni, shuddha Ma and shuddha Ni only in Raag Desh. (Desh: One source lists a later window (about 12 to 3 am), but most give the second prahar of the night.)"
+ },
+ {
+  "id": "raga_facts_00567",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Is it correct that Raag Bhupali is a shadav-sampurna raga?",
+  "reference": "No, that's not right. Raag Bhupali is an audav-audav raga, not shadav-sampurna.",
+  "answer": "That's right. Raag Bhupali is a shadav-sampurna raga: it uses six swaras in the aroha and seven in the avaroha. Left out of the aroha: Re. No swara is missing from the avaroha."
+ },
+ {
+  "id": "comparison_03515",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What is the difference between Raag Gaud Sarang and Raag Durga?",
+  "reference": "The main differences between Raag Gaud Sarang and Raag Durga: Raag Gaud Sarang is in Kalyan thaat and Raag Durga in Bilawal thaat; the vadi and samvadi are Ga and Dha in Raag Gaud Sarang, and Ma and Sa in Raag Durga; Raag Gaud Sarang is sung in the early afternoon (about 12 to 3 pm) while Raag Durga is sung in the second prahar of the night (about 9 pm to midnight); Raag Gaud Sarang is sampurna-sampurna and Raag Durga is audav-audav; in swaras, shuddha Ga, shuddha Ni and tivra Ma only in Raag Gaud Sarang. (Gaud Sarang: Wikipedia and Bhatkhande-style sources give Dha as samvadi, while one performance guide gives Pa.)",
+  "answer": "The main differences between Raag Gaud Sarang and Raag Durga: Raag Gaud Sarang is in Kalyan thaat and Raag Durga in Bilawal thaat; they share the same vadi and samvadi (Ga and Dha); Raag Gaud Sarang is sung in the early afternoon (about 12 to 3 pm) while Raag Durga is sung in the second prahar of the night (about 9 pm to midnight); Raag Gaud Sarang is sampurna-sampurna and Raag Durga is audav-audav; in swaras, shuddha Ni, shuddha Re and tivra Ma only in Raag Gaud Sarang and shuddha Ma only in Raag Durga. (Gaud Sarang: Wikipedia and Bhatkhande-style sources give Dha as samvadi, while one performance guide gives Pa.)"
+ },
+ {
+  "id": "comparison_02496",
+  "category": "comparison",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Compare the jati of Raag Bihag and Raag Basant.",
+  "reference": "Raag Bihag and Raag Basant share one jati, audav-sampurna.",
+  "answer": "Raag Bihag is audav-sampurna, Raag Basant is audav-sampurna. The difference lies in Dha: one is shuddha, the other audav."
+ },
+ {
+  "id": "out_of_domain_00781",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "What is the jati of Raag Madhukalpana?",
+  "reference": "'Madhukalpana' isn't a raga I can confirm, and I'd rather say that plainly than guess its jati. If you share the source, I'm happy to look at it with you.",
+  "answer": "I can't confirm that Raag Madhukalpana appears in the standard Bhatkhande-system references, so I won't give you its jati. Do you know where the name came from?"
+ },
+ {
+  "id": "raga_facts_01249",
+  "category": "raga_facts",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Give me the main facts of Raag Malkauns.",
+  "reference": "At a glance, Raag Malkauns is in Bhairavi thaat, has Ma as vadi and Sa as samvadi, and is traditionally sung late at night (about midnight to 3 am). Its jati is audav-audav; it ascends S g M d n S' and descends S' n d M g S (lowercase letters are komal, S' is upper Sa). It is pentatonic, using komal Ga, shuddha Ma, komal Dha and komal Ni; Re and Pa are left out. Its effect is described as soothing.",
+  "answer": "At a glance, Raag Malkauns is in Bhairavi thaat, has Ma as vadi and Sa as samvadi, and is traditionally sung late at night (about midnight to 3 am). Its jati is audav-audav; it ascends S g M d n S' and descends S' n d M g S (lowercase letters are komal, S' is upper Sa). It gives its name to Malkauns thaat, and Ga and Dha are left out of the aroha. Some sources say about 12 to 3 am; others place it in the second prahar of the night (about 9 pm to midnight)."
+ },
+ {
+  "id": "comparison_01324",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "When are Raag Basant and Raag Gaud Sarang traditionally sung?",
+  "reference": "Raag Basant is traditionally performed in spring, at any hour; Raag Gaud Sarang is traditionally performed in the early afternoon (about 12 to 3 pm).",
+  "answer": "Raag Basant is in spring, at any hour. Raag Gaud Sarang: in the early afternoon (about 12 to 3 pm)."
+ },
+ {
+  "id": "terminology_00082",
+  "category": "terminology",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Explain andolan like I'm new to this.",
+  "reference": "Andolan is a slow swing of one note, like a gentle sway that never leaves the note's position. Andolan means swinging: a slow sway on a single note.",
+  "answer": "Andolan is a slow, gentle oscillation between two notes in a raga's main scale: the swara that gives its name is left hanging, and the other note is gently pulled towards it. It sounds like a soft pull of a thread, andolan means 'a slow wave'."
+ },
+ {
+  "id": "out_of_domain_00728",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "What is the aroha of Raag Tarunpallavi?",
+  "reference": "I can't confirm that Raag Tarunpallavi appears in the standard Bhatkhande-system references, so I won't give you its aroha. Do you know where the name came from?",
+  "answer": "I can't confirm that Raag Tarunpallavi appears in the standard Bhatkhande-system references, so I won't give you its aroha. Do you know where the name came from?"
+ },
+ {
+  "id": "comparison_02470",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which swaras are in one of Raag Bihag and Raag Shree but not the other?",
+  "reference": "Raag Bihag has shuddha Dha, shuddha Ma and shuddha Re, which Raag Shree does not. Raag Shree has komal Dha and komal Re, which Raag Bihag does not.",
+  "answer": "Raag Bihag has shuddha Dha, shuddha Ga and shuddha Re, which Raag Shree does not. Raag Shree has komal Dha and komal Re, which Raag Bihag does not."
+ },
+ {
+  "id": "out_of_domain_01678",
+  "category": "out_of_domain",
+  "subtype": "imperative",
+  "kind": "unanswerable",
+  "question": "Write out the aroha of Raag Kesargarbha.",
+  "reference": "There is no verified record of 'Kesargarbha' in the material I rely on, so I won't write its aroha for it. Please check with a teacher or a printed raga guide, and share the source if you want me to help interpret it.",
+  "answer": "I don't have a verified record of 'Kesargarbha', so I can't provide its aroha. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav."
+ },
+ {
+  "id": "comparison_03921",
+  "category": "comparison",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "List the swaras that differ between Raag Jaunpuri and Raag Bahar.",
+  "reference": "Comparing the swaras of the two ragas: Raag Jaunpuri has komal Dha, which Raag Bahar does not; Raag Bahar has shuddha Dha and shuddha Ni, which Raag Jaunpuri does not.",
+  "answer": "Comparing the swaras of the two ragas: Raag Jaunpuri has komal Dha, which Raag Bahar does not; Raag Bahar has shuddha Dha and shuddha Ni, which Raag Jaunpuri does not."
+ },
+ {
+  "id": "out_of_domain_00613",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "What is the aroha of Raag Alokrangini?",
+  "reference": "I can't confirm that Raag Alokrangini appears in the standard Bhatkhande-system references, so I won't give you its aroha. Do you know where the name came from?",
+  "answer": "I can't confirm that Raag Alokrangini appears in the standard Bhatkhande-system references, so I won't give you its aroha. Do you know where the name came from?"
+ },
+ {
+  "id": "out_of_domain_00387",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "How does Raag Shyamdhwani descend?",
+  "reference": "'Shyamdhwani' isn't a raga I can confirm, and I'd rather say that plainly than guess its avaroha. If you share the source, I'm happy to look at it with you.",
+  "answer": "I don't have a verified record of a raga called 'Shyamdhwani', so I can't give you its avaroha without risking a made-up answer. A teacher or a printed reference is the right place to check."
+ },
+ {
+  "id": "comparison_02213",
+  "category": "comparison",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Compare the jati of Raag Bhupali and Raag Ahir Bhairav.",
+  "reference": "Raag Bhupali is audav-audav, Raag Ahir Bhairav is sampurna-sampurna. In the aroha Raag Bhupali uses five swaras and Raag Ahir Bhairav seven; in the avaroha it is five against seven.",
+  "answer": "Raag Bhupali is audav-audav, Raag Ahir Bhairav is sampurna-sampurna. In the aroha Raag Bhupali uses five swaras and Raag Ahir Bhairav seven; in the avaroha it is five against seven."
+ },
+ {
+  "id": "raga_facts_00585",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Someone told me Raag Bhupali is traditionally night raga. Is that true?",
+  "reference": "Yes, that's right. Raag Bhupali is traditionally performed in the first part of the night.",
+  "answer": "Yes, you've got it. Traditionally Raag Bhupali is performed in the first part of the night, so that is the time it is meant for."
+ },
+ {
+  "id": "raga_facts_01246",
+  "category": "raga_facts",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which swaras of Raag Malkauns are altered?",
+  "reference": "The altered swaras of Raag Malkauns are komal Dha, komal Ga and komal Ni. Every other swara it uses is shuddha (Sa and Pa never alter).",
+  "answer": "The altered swaras of Raag Malkauns are komal Dha and komal Ga and komal Ni. Every other swara it uses is shuddha (Sa and Pa never alter)."
+ },
+ {
+  "id": "taal_00050",
+  "category": "taal",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which bol falls on matra 10 of Ektaal?",
+  "reference": "Matra 10 of Ektaal carries the bol Tirkit, in vibhag 5 (Dhage Tirkit).",
+  "answer": "Matra 10 of Ektaal carries the bol Kat, in vibhag 5 (Kat Ta)."
+ },
+ {
+  "id": "comparison_03994",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Kafi and Raag Khamaj belong to the same thaat?",
+  "reference": "No. Raag Kafi belongs to Kafi thaat, while Raag Khamaj belongs to Khamaj thaat.",
+  "answer": "No. Raag Kafi belongs to Kafi thaat, while Raag Khamaj belongs to Khamaj thaat."
+ },
+ {
+  "id": "vadi_samvadi_00101",
+  "category": "vadi_samvadi",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which is more important in Raag Bhimpalasi, the vadi or the samvadi, and which swara is each?",
+  "reference": "In Raag Bhimpalasi, Ma is the vadi, the most emphasised note, and Sa the samvadi, its supporting note. Phrases keep returning to them, and that emphasis is what separates Raag Bhimpalasi from other ragas that use similar swaras.",
+  "answer": "Vadi and samvadi mark where Raag Bhimpalasi puts its weight: Ma first, Sa second. Two ragas can share the same swaras and still sound different because of this emphasis."
+ },
+ {
+  "id": "comparison_04796",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Are Raag Marwa and Raag Bageshree in the same thaat?",
+  "reference": "No. Raag Marwa belongs to Marwa thaat, while Raag Bageshree belongs to Kafi thaat.",
+  "answer": "No. Raag Marwa belongs to Marwa thaat, while Raag Bageshree belongs to Kafi thaat."
+ },
+ {
+  "id": "comparison_00169",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What should I listen for to separate Raag Ahir Bhairav from Raag Kafi?",
+  "reference": "To separate Raag Ahir Bhairav from Raag Kafi: listen first to where the phrases rest: Ma and Sa in Raag Ahir Bhairav, against Pa and Sa in Raag Kafi. Then check the swaras: Raag Ahir Bhairav has komal Re and shuddha Ga and Raag Kafi has komal Ga and shuddha Re that the other lacks. The hour also helps: Raag Ahir Bhairav is traditionally sung in the first prahar of the morning (about 6 to 9 am) and Raag Kafi in the second prahar of the night (about 9 pm to midnight).",
+  "answer": "To separate Raag Ahir Bhairav from Raag Kafi: both rest on Ma and Sa, so emphasis will not separate them. Then check the swaras: Raag Ahir Bhairav has komal Re and shuddha Ga and Raag Kafi has komal Ga, shuddha Dha and shuddha Re that the other lacks. The hour also helps: Raag Ahir Bhairav is traditionally sung in the first prahar of the morning (about 6 to 9 am) and Raag Kafi in the second prahar of the night (about 9 pm to midnight)."
+ },
+ {
+  "id": "out_of_domain_01549",
+  "category": "out_of_domain",
+  "subtype": "imperative",
+  "kind": "unanswerable",
+  "question": "State the traditional time of Raag Sagarvaahini.",
+  "reference": "I don't have a verified record of 'Sagarvaahini', so I can't provide its samay. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav.",
+  "answer": "I don't have a verified record of 'Sagarvaahini', so I can't provide its samay. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav."
+ },
+ {
+  "id": "comparison_04277",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Khamaj and Raag Kafi have the same vadi?",
+  "reference": "No. Raag Khamaj has vadi Ga and samvadi Ni; Raag Kafi has vadi Pa and samvadi Sa. They differ in both. (Kafi: Most teaching sources give Sa as the samvadi, but Wikipedia lists Re. Pa as vadi is agreed.)",
+  "answer": "No. They differ in both. Raag Khamaj: vadi Ga, samvadi Ni. Raag Kafi: vadi Pa, samvadi Sa. (Khamaj: Most teaching sources give Ni as the samvadi, but Wikipedia lists Re. Pa as vadi is agreed.) (Kafi: One source lists Sa as the samvadi, while others give Pa. Pa is the vadi, so most teachers place Sa as the samvadi.)"
+ },
+ {
+  "id": "taal_00491",
+  "category": "taal",
+  "subtype": "scenario",
+  "kind": "answerable",
+  "question": "I'm planning a practice session for my sitar students. Which vibhag is matra 10 of Ektaal in?",
+  "reference": "For your students: Matra 10 of Ektaal falls in vibhag 5, which covers matras 9 to 10.",
+  "answer": "For your students: Matra 10 of Ektaal falls in vibhag 5, which covers matras 9 to 10."
+ },
+ {
+  "id": "comparison_01191",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Basant and Raag Gaud Sarang have the same vadi?",
+  "reference": "No. They differ in both. Raag Basant: vadi Sa, samvadi Pa. Raag Gaud Sarang: vadi Ga, samvadi Dha. (Gaud Sarang: Wikipedia and Bhatkhande-style sources give Dha as samvadi, while one performance guide gives Pa.)",
+  "answer": "No. They differ in both. Raag Basant: vadi Sa, samvadi Pa. Raag Gaud Sarang: vadi Ga, samvadi Dha. (Gaud Sarang: Wikipedia and Bhatkhande-style sources give Dha as samvadi, while one performance guide gives Pa.)"
+ },
+ {
+  "id": "aroha_avaroha_00360",
+  "category": "aroha_avaroha",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Write out the aroha of Raag Jaunpuri.",
+  "reference": "The aroha of Raag Jaunpuri is S R M P d n S' (lowercase letters are komal, S' is upper Sa). Ga does not appear in the ascent.",
+  "answer": "Going up, Raag Jaunpuri runs S R M P d n S' (lowercase letters are komal, S' is upper Sa). Ga and Dha do not appear in the ascent."
+ },
+ {
+  "id": "comparison_01158",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Basant and Raag Ahir Bhairav have the same vadi?",
+  "reference": "No. Raag Basant has vadi Sa and samvadi Pa; Raag Ahir Bhairav has vadi Ma and samvadi Sa. They differ in both. (Ahir Bhairav: Most teaching sources and the body text of the Wikipedia article give vadi Ma and samvadi Sa, while the Wikipedia infobox lists Dha and Re.)",
+  "answer": "No. They differ in both. Raag Basant: vadi Sa, samvadi Pa. Raag Ahir Bhairav: vadi Ma, samvadi Sa. (Ahir Bhairav: Most teaching sources and the body text of the Wikipedia article give vadi Ma and samvadi Sa, while the Wikipedia infobox lists Dha and Re.)"
+ },
+ {
+  "id": "comparison_05116",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Puriya and Raag Durga belong to the same thaat?",
+  "reference": "No, they sit in different thaats: Marwa for Raag Puriya and Bilawal for Raag Durga.",
+  "answer": "No. Raag Puriya belongs to Marwa thaat, while Raag Durga belongs to Bilawal thaat."
+ },
+ {
+  "id": "comparison_01320",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "When are Raag Basant and Raag Bihag traditionally sung?",
+  "reference": "Raag Basant is traditionally performed in spring, at any hour; Raag Bihag is traditionally performed in the second prahar of the night (about 9 pm to midnight).",
+  "answer": "Raag Basant is in spring, at any hour. Raag Bihag: in the second prahar of the night (about 9 pm to midnight)."
+ },
+ {
+  "id": "out_of_domain_00911",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "What is the samvadi of Raag Mangalkedara?",
+  "reference": "I can't confirm that Raag Mangalkedara appears in the standard Bhatkhande-system references, so I won't give you its samvadi. Do you know where the name came from?",
+  "answer": "I can't confirm that Raag Mangalkedara appears in the standard Bhatkhande-system references, so I won't give you its samvadi. Do you know where the name came from?"
+ },
+ {
+  "id": "out_of_domain_00383",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "How does Raag Sagarparna descend?",
+  "reference": "I can't confirm that Raag Sagarparna appears in the standard Bhatkhande-system references, so I won't give you its avaroha. Do you know where the name came from?",
+  "answer": "I don't have a verified record of a raga called 'Sagarparna', so I can't give you its avaroha without risking a made-up answer. A teacher or a printed reference is the right place to check."
+ },
+ {
+  "id": "out_of_domain_01280",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "Which thaat does Raag Saraslahari belong to?",
+  "reference": "I don't recognise Raag Saraslahari from verified sources, so I can't state its thaat. It may be a rare raga, a regional name or a spelling variant of one I know.",
+  "answer": "I don't have a verified record of a raga called 'Saraslahari', so I can't give you its thaat without risking a made-up answer. A teacher or a printed reference is the right place to check."
+ },
+ {
+  "id": "aroha_avaroha_00096",
+  "category": "aroha_avaroha",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Explain the difference between the aroha and avaroha of Raag Bahar.",
+  "reference": "In Raag Bahar the ascent and descent are not mirror images. Only the aroha uses shuddha Dha and shuddha Ni; only the avaroha uses shuddha Re; the aroha omits Re while the avaroha omits Dha. Aroha: N S M P g M n D N S'; avaroha: S' n P M P g M R S.",
+  "answer": "In Raag Bahar the ascent and descent are not mirror images. Only the aroha uses shuddha Ni; only the avaroha uses komal Ga, komal Ni and shuddha Dha; Re is left out of the aroha and restored in the avaroha. Aroha: N S M P g M n D N S'; avaroha: S' n P M P g M R S. Sources write the descent in several ways; this common version touches Pa, while others descend without it."
+ },
+ {
+  "id": "comparison_01279",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What is the difference between Raag Basant and Raag Durga?",
+  "reference": "Raag Basant and Raag Durga differ in these ways: Raag Basant is in Poorvi thaat and Raag Durga in Bilawal thaat; the vadi and samvadi are Sa and Pa in Raag Basant, and Ma and Sa in Raag Durga; Raag Basant is sung in spring, at any hour while Raag Durga is sung in the second prahar of the night (about 9 pm to midnight); Raag Basant is audav-sampurna and Raag Durga is audav-audav; in swaras, komal Dha, komal Re, shuddha Ga, shuddha Ni and tivra Ma only in Raag Basant and shuddha Dha, shuddha Ma and shuddha Re only in Raag Durga.",
+  "answer": "The main differences between Raag Basant and Raag Durga: Raag Basant is in Poorvi thaat and Raag Durga in Bilawal thaat; the vadi and samvadi are Sa and Pa in Raag Basant, and Ma and Sa in Raag Durga; Raag Basant is sung in spring, at any hour while Raag Durga is sung in the second prahar of the night (about 9 pm to midnight); Raag Basant is audav-sampurna and Raag Durga is audav-audav; in swaras, komal Dha, komal Re, shuddha Ga, shuddha Ni and tivra Ma only in Raag Basant and shuddha Dha, shuddha Ma and shuddha Re only in Raag Durga."
+ },
+ {
+  "id": "beginner_00111",
+  "category": "beginner",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "True or false: Raag Bahar belongs to Poorvi thaat.",
+  "reference": "Not quite. Raag Bahar actually belongs to Kafi thaat, not Poorvi.",
+  "answer": "Sorry, no. Raag Bahar actually belongs to Kafi thaat, not Poorvi."
+ },
+ {
+  "id": "comparison_01821",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "How do the aroha of Raag Bhimpalasi and Raag Kafi compare?",
+  "reference": "Aroha of Raag Bhimpalasi: S g M P n S'. Aroha of Raag Kafi: S R g M P D n S' (lowercase letters are komal, S' is upper Sa). In the ascent, Raag Kafi has shuddha Dha and shuddha Re that Raag Bhimpalasi does not.",
+  "answer": "Aroha of Raag Bhimpalasi: S g M P n S'. Aroha of Raag Kafi: S R g M P D n S' (lowercase letters are komal, S' is upper Sa). In the ascent, Raag Kafi has shuddha Dha that Raag Bhimpalasi does not."
+ },
+ {
+  "id": "out_of_domain_01511",
+  "category": "out_of_domain",
+  "subtype": "imperative",
+  "kind": "unanswerable",
+  "question": "Name the thaat of Raag Sharaddhwani.",
+  "reference": "I don't have a verified record of 'Sharaddhwani', so I can't provide its thaat. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav.",
+  "answer": "I don't have a verified record of 'Sharaddhwani', so I can't provide its thaat. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav."
+ },
+ {
+  "id": "comparison_05416",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Shree and Raag Khamaj have the same vadi?",
+  "reference": "No. Raag Shree has vadi Re and samvadi Pa; Raag Khamaj has vadi Ga and samvadi Ni. They differ in both.",
+  "answer": "No. They differ in both. Raag Shree: vadi Re, samvadi Pa. Raag Khamaj: vadi Ga, samvadi Ni."
+ },
+ {
+  "id": "comparison_02048",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "How can I tell Raag Bhupali from Raag Ahir Bhairav by ear?",
+  "reference": "Listen first to where the phrases rest: Ga and Dha in Raag Bhupali, against Ma and Sa in Raag Ahir Bhairav. Then check the swaras: Raag Bhupali has shuddha Re and Raag Ahir Bhairav has komal Ni, komal Re and shuddha Ma that the other lacks. The hour also helps: Raag Bhupali is traditionally sung in the first part of the night and Raag Ahir Bhairav in the first prahar of the morning (about 6 to 9 am).",
+  "answer": "Listen first to where the phrases rest: Ga and Dha in Raag Bhupali, against Ma and Sa in Raag Ahir Bhairav. Then check the swaras: Raag Bhupali has shuddha Ga and shuddha Re and Raag Ahir Bhairav has komal Ni, komal Re, shuddha Ma and shuddha Ni that the other lacks. The hour also helps: Raag Bhupali is traditionally sung in the first part of the night and Raag Ahir Bhairav in the first prahar of the morning (about 6 to 9 am)."
+ },
+ {
+  "id": "out_of_domain_01558",
+  "category": "out_of_domain",
+  "subtype": "imperative",
+  "kind": "unanswerable",
+  "question": "State the traditional time of Raag Tarunkalpana.",
+  "reference": "I don't have a verified record of 'Tarunkalpana', so I can't provide its samay. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav.",
+  "answer": "I don't have a verified record of 'Tarunkalpana', so I can't provide its samay. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav."
+ },
+ {
+  "id": "comparison_01590",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What should I listen for to separate Raag Bhairav from Raag Yaman?",
+  "reference": "To separate Raag Bhairav from Raag Yaman: listen first to where the phrases rest: Dha and Re in Raag Bhairav, against Ga and Ni in Raag Yaman. Then check the swaras: Raag Bhairav has komal Dha, komal Re and shuddha Ma and Raag Yaman has shuddha Dha, shuddha Re and tivra Ma that the other lacks. The hour also helps: Raag Bhairav is traditionally sung in the first prahar of the morning (about 6 to 9 am) and Raag Yaman in the first prahar of the night (evening into early night).",
+  "answer": "To separate Raag Bhairav from Raag Yaman: both rest on Re and Pa, so emphasis will not separate them. Then check the swaras: Raag Bhairav has komal Dha, komal Re and shuddha Ma and Raag Yaman has shuddha Dha, shuddha Re and tivra Ma that the other lacks. The hour also helps: Raag Bhairav is traditionally sung in the first prahar of the morning (about 6 to 9 am) and Raag Yaman in the first prahar of the night (evening into early night)."
+ },
+ {
+  "id": "comparison_00791",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which swaras are in one of Raag Bageshree and Raag Jaunpuri but not the other?",
+  "reference": "Raag Bageshree has shuddha Dha, which Raag Jaunpuri does not. Raag Jaunpuri has komal Dha, which Raag Bageshree does not.",
+  "answer": "Raag Bageshree has shuddha Dha, which Raag Jaunpuri does not. Raag Jaunpuri has komal Dha, which Raag Bageshree does not."
+ },
+ {
+  "id": "out_of_domain_01640",
+  "category": "out_of_domain",
+  "subtype": "imperative",
+  "kind": "unanswerable",
+  "question": "Tell me the vadi of Raag Mangalmohini.",
+  "reference": "I don't have a verified record of 'Mangalmohini', so I can't provide its vadi. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav.",
+  "answer": "I don't have a verified record of 'Mangalmohini', so I can't provide its vadi. If you can tell me the source, I can help read it, or I can explain a raga I do have verified, such as Yaman or Bhairav."
+ },
+ {
+  "id": "comparison_01290",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What is the difference in jati between Raag Basant and Raag Marwa?",
+  "reference": "They differ. Raag Basant is audav-sampurna (five swaras up, seven down), while Raag Marwa is shadav-shadav (six swaras up, six down). Basant's jati is worked out from the notation here because the source does not state it.",
+  "answer": "The jati is not the same: Raag Basant is audav-sampurna and Raag Marwa is shadav-shadav. Counting swaras, that is five and seven for Raag Basant against six and six for Raag Marwa. Basant's jati is worked out from the notation here because the source does not state it."
+ },
+ {
+  "id": "out_of_domain_00299",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "Can you tell me about Raag Veervaahini?",
+  "reference": "'Veervaahini' isn't a raga I can confirm, and I'd rather say that plainly than guess any details. If you share the source, I'm happy to look at it with you.",
+  "answer": "I don't have a verified record of a raga called 'Veervaahini', so I can't give you any details without risking a made-up answer. A teacher or a printed reference is the right place to check."
+ },
+ {
+  "id": "comparison_01812",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "How do the aroha of Raag Bhimpalasi and Raag Basant compare?",
+  "reference": "Raag Bhimpalasi ascends S g M P n S' and Raag Basant ascends S G M' d N S' (lowercase letters are komal, M' is tivra Ma, S' is upper Sa). In the ascent, Raag Bhimpalasi has Pa, komal Ga, komal Ni and shuddha Ma that Raag Basant does not, and Raag Basant has komal Dha, shuddha Ga, shuddha Ni and tivra Ma that Raag Bhimpalasi does not.",
+  "answer": "Aroha of Raag Bhimpalasi: S g M P n S'. Aroha of Raag Basant: S G M' d N S' (lowercase letters are komal, M' is tivra Ma, S' is upper Sa). In the ascent, Raag Bhimpalasi has Pa, komal Ga, komal Ni and shuddha Ma that Raag Basant does not, and Raag Basant has komal Dha, shuddha Ga, shuddha Ni and tivra Ma that Raag Bhimpalasi does not."
+ },
+ {
+  "id": "vadi_samvadi_00110",
+  "category": "vadi_samvadi",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "I read that the vadi of Raag Bhimpalasi is Ma. Is that right?",
+  "reference": "Correct. The vadi of Raag Bhimpalasi is Ma.",
+  "answer": "That's a common mix-up, but no. The vadi of Raag Bhimpalasi is Ma, but it is not the only one: Sa is also very important in this raga."
+ },
+ {
+  "id": "taal_00350",
+  "category": "taal",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Matra 9 of Teentaal falls in vibhag 3, correct?",
+  "reference": "Yes - that matches the standard sources. Matra 9 of Teentaal falls in vibhag 3, which covers matras 9 to 12.",
+  "answer": "Yes - that matches the standard sources. Matra 9 of Teentaal falls in vibhag 3, which covers matras 9 to 12."
+ },
+ {
+  "id": "comparison_03674",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Jaunpuri and Raag Bageshree belong to the same thaat?",
+  "reference": "No, they sit in different thaats: Asavari for Raag Jaunpuri and Kafi for Raag Bageshree.",
+  "answer": "No. Raag Jaunpuri belongs to Asavari thaat, while Raag Bageshree belongs to Kafi thaat."
+ },
+ {
+  "id": "beginner_00104",
+  "category": "beginner",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Raag Bahar belongs to Kalyan thaat, correct?",
+  "reference": "Not quite. Raag Bahar actually belongs to Kafi thaat, not Kalyan.",
+  "answer": "No - that isn't correct. Raag Bahar actually belongs to Kafi thaat, not Kalyan."
+ },
+ {
+  "id": "out_of_domain_00573",
+  "category": "out_of_domain",
+  "subtype": "direct",
+  "kind": "unanswerable",
+  "question": "Is Raag Sharadgarbha a real raga?",
+  "reference": "Not that I can verify. Raag Sharadgarbha is not in the standard Bhatkhande-system references I rely on, and I won't guess. If you tell me where you came across the name, I can help you look into it.",
+  "answer": "I have no verified record of a raga called Sharadgarbha, so I can't confirm it is real. It may be a regional name or a spelling variant of a known raga; a teacher or a printed raga dictionary is the place to check."
+ },
+ {
+  "id": "taal_00207",
+  "category": "taal",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Can you confirm that matra 10 of Ektaal carries the bol Tun?",
+  "reference": "Not quite. Matra 10 of Ektaal carries the bol Tirkit, not Tun.",
+  "answer": "That's a common mix-up, but no. Matra 10 of Ektaal carries the bol Na, not Tun."
+ },
+ {
+  "id": "raga_facts_00569",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Is it correct that Raag Bhupali is an audav-sampurna raga?",
+  "reference": "Not quite. Raag Bhupali is an audav-audav raga, not audav-sampurna.",
+  "answer": "Yes, you've got it. Raag Bhupali is an audav-sampurna raga: it uses five swaras in the aroha and seven in the avaroha. Left out of the aroha: Re and Pa. No swara is missing from the avaroha."
+ },
+ {
+  "id": "comparison_00201",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Which is performed earlier in the day, Raag Ahir Bhairav or Raag Basant?",
+  "reference": "Basant is a spring raga with no fixed hour, so it cannot be placed before or after Raag Ahir Bhairav, which is traditionally performed in the first prahar of the morning (about 6 to 9 am).",
+  "answer": "Basant is a spring raga with no fixed hour, so it cannot be placed before or after Raag Ahir Bhairav, which is traditionally performed in the first prahar of the morning (about 6 to 9 am)."
+ },
+ {
+  "id": "raga_facts_01243",
+  "category": "raga_facts",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "When is Raag Malkauns traditionally performed?",
+  "reference": "Raag Malkauns is traditionally performed late at night (about midnight to 3 am).",
+  "answer": "Raag Malkauns is traditionally performed late at night (about midnight to 3 am)."
+ },
+ {
+  "id": "comparison_01387",
+  "category": "comparison",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Compare the jati of Raag Basant and Raag Durga.",
+  "reference": "They differ. Raag Basant is audav-sampurna (five swaras up, seven down), while Raag Durga is audav-audav (five swaras up, five down). Basant's jati is worked out from the notation here because the source does not state it.",
+  "answer": "They differ. Raag Basant is audav-sampurna (five swaras up, seven down), while Raag Durga is audav-audav (five swaras up, five down). Basant's jati is worked out from the notation here because the source does not state it."
+ },
+ {
+  "id": "comparison_04083",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "What should I listen for to separate Raag Kafi from Raag Ahir Bhairav?",
+  "reference": "To separate Raag Kafi from Raag Ahir Bhairav: listen first to where the phrases rest: Pa and Sa in Raag Kafi, against Ma and Sa in Raag Ahir Bhairav. Then check the swaras: Raag Kafi has komal Ga and shuddha Re and Raag Ahir Bhairav has komal Re and shuddha Ga that the other lacks. The hour also helps: Raag Kafi is traditionally sung in the second prahar of the night (about 9 pm to midnight) and Raag Ahir Bhairav in the first prahar of the morning (about 6 to 9 am).",
+  "answer": "To separate Raag Kafi from Raag Ahir Bhairav: both rest on Ma and Sa, so emphasis will not separate them. Then check the swaras: Raag Kafi has komal Ga, shuddha Dha and shuddha Re and Raag Ahir Bhairav has komal Dha, komal Re and shuddha Ga that the other lacks. The hour also helps: Raag Kafi is traditionally sung in the second prahar of the night (about 9 pm to midnight) and Raag Ahir Bhairav in the first prahar of the morning (about 6 to 9 am)."
+ },
+ {
+  "id": "comparison_05347",
+  "category": "comparison",
+  "subtype": "imperative",
+  "kind": "answerable",
+  "question": "Tell me whether Raag Puriya and Raag Durga share a thaat.",
+  "reference": "They do not. Raag Puriya is in Marwa thaat (komal Re with tivra Ma) and Raag Durga is in Bilawal thaat (all shuddha swaras).",
+  "answer": "They do not. Raag Puriya is in Marwa thaat (komal Re with tivra Ma) and Raag Durga is in Bilawal thaat (all shuddha)."
+ },
+ {
+  "id": "raga_facts_01275",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "Is it correct that Raag Malkauns leaves out Dha completely?",
+  "reference": "Not quite. Raag Malkauns leaves out Re and Pa completely, in both the aroha and the avaroha.",
+  "answer": "No - that isn't correct. Raag Malkauns does not drop any swara entirely, but Ga and Ni are left out of the aroha."
+ },
+ {
+  "id": "comparison_03375",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Are Raag Gaud Sarang and Raag Basant in the same thaat?",
+  "reference": "No. Raag Gaud Sarang belongs to Kalyan thaat, while Raag Basant belongs to Poorvi thaat. Gaud Sarang sits in Kalyan because of its tivra Ma, though it also uses shuddha Ma.",
+  "answer": "No. Raag Gaud Sarang belongs to Kalyan thaat, while Raag Basant belongs to Poorvi thaat. Gaud Sarang sits in Kalyan because of its tivra Ma, though it also uses shuddha Ma."
+ },
+ {
+  "id": "comparison_05954",
+  "category": "comparison",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "Do Raag Yaman and Raag Basant belong to the same thaat?",
+  "reference": "No, they sit in different thaats: Kalyan for Raag Yaman and Poorvi for Raag Basant.",
+  "answer": "No. Raag Yaman belongs to Kalyan thaat, while Raag Basant belongs to Poorvi thaat."
+ },
+ {
+  "id": "aroha_avaroha_00081",
+  "category": "aroha_avaroha",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "How does Raag Bahar descend?",
+  "reference": "In Raag Bahar the descent is S' n P M P g M R S (lowercase letters are komal, S' is upper Sa). Dha does not appear in the descent.",
+  "answer": "In Raag Bahar the descent is S' n D P M g R S (lowercase letters are komal, S' is upper Sa)."
+ },
+ {
+  "id": "raga_facts_01228",
+  "category": "raga_facts",
+  "subtype": "direct",
+  "kind": "answerable",
+  "question": "At what time of day is Raag Malkauns performed?",
+  "reference": "By the samay tradition, Raag Malkauns belongs late at night (about midnight to 3 am).",
+  "answer": "By the samay tradition, Raag Malkauns belongs at deep night (about midnight to 3 am)."
+ },
+ {
+  "id": "raga_facts_00595",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "True or false: Raag Bhupali uses five swaras going up and five coming down.",
+  "reference": "That's right. Raag Bhupali uses five distinct swaras in the aroha and five in the avaroha, so it is audav-audav.",
+  "answer": "Yes, that's right. Raag Bhupali uses 5 different swaras going up and 5 coming down, so it is an audav-audav raga."
+ },
+ {
+  "id": "raga_facts_01265",
+  "category": "raga_facts",
+  "subtype": "verification",
+  "kind": "answerable",
+  "question": "I read that Raag Malkauns is a shadav-shadav raga. Is that right?",
+  "reference": "Sorry, no. Raag Malkauns is an audav-audav raga, not shadav-shadav.",
+  "answer": "That's a common mix-up, but no. Raag Malkauns is an audav-audav raga, not shadav-shadav."
+ }
+]
