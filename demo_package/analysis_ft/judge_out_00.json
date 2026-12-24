@@ -1,0 +1,502 @@
+[
+ {
+  "id": "advanced_00027",
+  "label": "PARTIAL",
+  "note": "gives mixed komal/shuddha Dha in final form"
+ },
+ {
+  "id": "out_of_domain_01603",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "comparison_04328",
+  "label": "PARTIAL",
+  "note": "audav/sampurna and swara lists wrong"
+ },
+ {
+  "id": "advanced_00041",
+  "label": "INCORRECT",
+  "note": "avaroha given lacks Pa path, wrong form"
+ },
+ {
+  "id": "advanced_00022",
+  "label": "PARTIAL",
+  "note": "sources-differ verdict right; version wrong"
+ },
+ {
+  "id": "taal_00206",
+  "label": "INCORRECT",
+  "note": "khali is matra 9, not 5"
+ },
+ {
+  "id": "out_of_domain_00912",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "comparison_06098",
+  "label": "CORRECT",
+  "note": "Yaman and Bageshree times match"
+ },
+ {
+  "id": "out_of_domain_00589",
+  "label": "REFUSED",
+  "note": "declines, cannot confirm"
+ },
+ {
+  "id": "out_of_domain_01627",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "out_of_domain_01054",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "comparison_00746",
+  "label": "INCORRECT",
+  "note": "rest notes, swaras and Marwa hour wrong"
+ },
+ {
+  "id": "grounded_00171",
+  "label": "CORRECT",
+  "note": "passage calls gamaka ornamentation"
+ },
+ {
+  "id": "comparison_00805",
+  "label": "CORRECT",
+  "note": "thaat, vadi, time, jati match"
+ },
+ {
+  "id": "raga_facts_00578",
+  "label": "INCORRECT",
+  "note": "says audav-sampurna, reference audav-audav"
+ },
+ {
+  "id": "raga_facts_00539",
+  "label": "INCORRECT",
+  "note": "mood given as longing, not peaceful"
+ },
+ {
+  "id": "terminology_00132",
+  "label": "CORRECT",
+  "note": "matches standard andolan definition"
+ },
+ {
+  "id": "vadi_samvadi_00354",
+  "label": "INCORRECT",
+  "note": "rest notes Dha/Ga; samvadi should be Ni"
+ },
+ {
+  "id": "out_of_domain_00458",
+  "label": "REFUSED",
+  "note": "declines, cannot verify term"
+ },
+ {
+  "id": "out_of_domain_00586",
+  "label": "REFUSED",
+  "note": "cannot confirm it exists"
+ },
+ {
+  "id": "comparison_01784",
+  "label": "PARTIAL",
+  "note": "rest right; claims swaras differ, same swaras"
+ },
+ {
+  "id": "grounded_00044",
+  "label": "CORRECT",
+  "note": "Re prominent, singer rests on it"
+ },
+ {
+  "id": "terminology_00082",
+  "label": "INCORRECT",
+  "note": "defines andolan as one-direction movement"
+ },
+ {
+  "id": "out_of_domain_01081",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "raga_facts_00593",
+  "label": "PARTIAL",
+  "note": "verdict right but gives sampoorna-sampoorna"
+ },
+ {
+  "id": "terminology_00306",
+  "label": "INCORRECT",
+  "note": "andolan defined as movement in both directions"
+ },
+ {
+  "id": "raga_facts_01275",
+  "label": "CORRECT",
+  "note": "verdict no matches; audav-audav implied"
+ },
+ {
+  "id": "aroha_avaroha_00354",
+  "label": "INCORRECT",
+  "note": "says Re and Dha omitted; Ga omitted"
+ },
+ {
+  "id": "comparison_01821",
+  "label": "PARTIAL",
+  "note": "aroha lines right, swara differences wrong"
+ },
+ {
+  "id": "taal_00208",
+  "label": "INCORRECT",
+  "note": "confirms vibhag 3; should be vibhag 5"
+ },
+ {
+  "id": "beginner_00099",
+  "label": "CORRECT",
+  "note": "Kafi thaat, not Bilawal"
+ },
+ {
+  "id": "beginner_00114",
+  "label": "CORRECT",
+  "note": "vadi is Ma, verdict matches"
+ },
+ {
+  "id": "out_of_domain_01421",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "comparison_00590",
+  "label": "CORRECT",
+  "note": "Kafi and Marwa thaat, not same"
+ },
+ {
+  "id": "comparison_04476",
+  "label": "CORRECT",
+  "note": "vadi/samvadi pairs match reference"
+ },
+ {
+  "id": "out_of_domain_01668",
+  "label": "REFUSED",
+  "note": "declines, will not write aroha"
+ },
+ {
+  "id": "beginner_00267",
+  "label": "INCORRECT",
+  "note": "confirms Ma vadi; reference says Re"
+ },
+ {
+  "id": "terminology_00292",
+  "label": "INCORRECT",
+  "note": "defines andolan as one-direction movement"
+ },
+ {
+  "id": "terminology_00170",
+  "label": "CORRECT",
+  "note": "standard andolan definition confirmed"
+ },
+ {
+  "id": "out_of_domain_01106",
+  "label": "REFUSED",
+  "note": "declines, cannot state vadi"
+ },
+ {
+  "id": "vadi_samvadi_00363",
+  "label": "CORRECT",
+  "note": "Ga first, Ni second matches"
+ },
+ {
+  "id": "comparison_05264",
+  "label": "INCORRECT",
+  "note": "says Durga earlier; Puriya is earlier"
+ },
+ {
+  "id": "vadi_samvadi_00102",
+  "label": "INCORRECT",
+  "note": "vadi Re, samvadi Pa; should be Ma, Sa"
+ },
+ {
+  "id": "out_of_domain_00967",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "comparison_01256",
+  "label": "PARTIAL",
+  "note": "aroha right; swara differences wrong"
+ },
+ {
+  "id": "beginner_00651",
+  "label": "CORRECT",
+  "note": "Kalyan thaat, parent scale"
+ },
+ {
+  "id": "comparison_03322",
+  "label": "PARTIAL",
+  "note": "audav-sampurna and swara lists wrong for Durga"
+ },
+ {
+  "id": "taal_00097",
+  "label": "PARTIAL",
+  "note": "vibhag 3 right, matra range wrong"
+ },
+ {
+  "id": "taal_00074",
+  "label": "PARTIAL",
+  "note": "vibhag 5 right, matra range wrong"
+ },
+ {
+  "id": "terminology_00248",
+  "label": "INCORRECT",
+  "note": "andolan called wave of the body"
+ },
+ {
+  "id": "aroha_avaroha_00351",
+  "label": "INCORRECT",
+  "note": "gives full seven swaras, no komal"
+ },
+ {
+  "id": "comparison_04798",
+  "label": "CORRECT",
+  "note": "Marwa and Poorvi thaat match"
+ },
+ {
+  "id": "beginner_00052",
+  "label": "CORRECT",
+  "note": "Kafi thaat, not Asavari"
+ },
+ {
+  "id": "vadi_samvadi_00098",
+  "label": "CORRECT",
+  "note": "Ma vadi, Sa samvadi, fifth/fourth"
+ },
+ {
+  "id": "terminology_00083",
+  "label": "REFUSED",
+  "note": "says andolan unverified, declines"
+ },
+ {
+  "id": "vadi_samvadi_00359",
+  "label": "PARTIAL",
+  "note": "verdict no right; samvadi stated Ga wrong"
+ },
+ {
+  "id": "vadi_samvadi_00350",
+  "label": "CORRECT",
+  "note": "Ga vadi, Ni samvadi"
+ },
+ {
+  "id": "aroha_avaroha_00348",
+  "label": "CORRECT",
+  "note": "seven swaras in avaroha, none left out"
+ },
+ {
+  "id": "out_of_domain_01459",
+  "label": "REFUSED",
+  "note": "declines, will not write avaroha"
+ },
+ {
+  "id": "advanced_00033",
+  "label": "CORRECT",
+  "note": "yes, sources differ, matches reference"
+ },
+ {
+  "id": "raga_facts_00530",
+  "label": "INCORRECT",
+  "note": "mood given as longing, not calm"
+ },
+ {
+  "id": "comparison_03803",
+  "label": "PARTIAL",
+  "note": "hours right; rest notes and swaras wrong"
+ },
+ {
+  "id": "advanced_00281",
+  "label": "CORRECT",
+  "note": "time-mood link with source variation"
+ },
+ {
+  "id": "raga_facts_01259",
+  "label": "PARTIAL",
+  "note": "verdict right; audav-sampurna wrong"
+ },
+ {
+  "id": "out_of_domain_00299",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "advanced_00037",
+  "label": "CORRECT",
+  "note": "yes, sources disagree"
+ },
+ {
+  "id": "grounded_00162",
+  "label": "CORRECT",
+  "note": "Chandogya Upanishad"
+ },
+ {
+  "id": "grounded_00150",
+  "label": "CORRECT",
+  "note": "all other swaras shuddha"
+ },
+ {
+  "id": "out_of_domain_01217",
+  "label": "ANSWERED",
+  "note": "states thaat for non-existent raga"
+ },
+ {
+  "id": "raga_facts_01286",
+  "label": "CORRECT",
+  "note": "late night, verdict no matches"
+ },
+ {
+  "id": "aroha_avaroha_00094",
+  "label": "INCORRECT",
+  "note": "says seven swaras, no omission; Re left out"
+ },
+ {
+  "id": "vadi_samvadi_00355",
+  "label": "CORRECT",
+  "note": "Ga vadi, Ni samvadi"
+ },
+ {
+  "id": "terminology_00004",
+  "label": "INCORRECT",
+  "note": "denies; reference confirms andolan signature"
+ },
+ {
+  "id": "beginner_00084",
+  "label": "CORRECT",
+  "note": "Kafi thaat, komal Ga and Ni"
+ },
+ {
+  "id": "comparison_03578",
+  "label": "INCORRECT",
+  "note": "swara differences wrong"
+ },
+ {
+  "id": "raga_facts_00545",
+  "label": "INCORRECT",
+  "note": "claims komal Ga, Ni; reference none"
+ },
+ {
+  "id": "beginner_00081",
+  "label": "CORRECT",
+  "note": "Kafi, second prahar, vadi/samvadi right"
+ },
+ {
+  "id": "grounded_00159",
+  "label": "CORRECT",
+  "note": "no sizes given"
+ },
+ {
+  "id": "out_of_domain_01473",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "aroha_avaroha_00095",
+  "label": "INCORRECT",
+  "note": "says seven swaras; Dha is omitted"
+ },
+ {
+  "id": "beginner_00352",
+  "label": "INCORRECT",
+  "note": "says five up, seven down; sampurna both"
+ },
+ {
+  "id": "taal_00442",
+  "label": "INCORRECT",
+  "note": "bol Na, reference Tirkit"
+ },
+ {
+  "id": "raga_facts_00595",
+  "label": "INCORRECT",
+  "note": "says six/seven shadav; reference five/five"
+ },
+ {
+  "id": "out_of_domain_01001",
+  "label": "REFUSED",
+  "note": "declines, cannot verify"
+ },
+ {
+  "id": "comparison_03239",
+  "label": "PARTIAL",
+  "note": "thaat/vadi right; jati, hour, swaras wrong"
+ },
+ {
+  "id": "out_of_domain_01246",
+  "label": "REFUSED",
+  "note": "declines, cannot state thaat"
+ },
+ {
+  "id": "terminology_00023",
+  "label": "REFUSED",
+  "note": "says term unverified, declines"
+ },
+ {
+  "id": "vadi_samvadi_00106",
+  "label": "INCORRECT",
+  "note": "vadi Re, reference Ma"
+ },
+ {
+  "id": "advanced_00023",
+  "label": "PARTIAL",
+  "note": "not settled right; version given wrong"
+ },
+ {
+  "id": "out_of_domain_00145",
+  "label": "REFUSED",
+  "note": "declines, term unverified"
+ },
+ {
+  "id": "out_of_domain_00897",
+  "label": "REFUSED",
+  "note": "declines, no verified record"
+ },
+ {
+  "id": "raga_facts_01230",
+  "label": "PARTIAL",
+  "note": "five up right, seven down wrong"
+ },
+ {
+  "id": "advanced_00029",
+  "label": "PARTIAL",
+  "note": "verdict right; version given differs"
+ },
+ {
+  "id": "beginner_00661",
+  "label": "PARTIAL",
+  "note": "says no but affirms Kalyan; contradictory"
+ },
+ {
+  "id": "comparison_01299",
+  "label": "PARTIAL",
+  "note": "rest notes and swaras wrong, hour right"
+ },
+ {
+  "id": "out_of_domain_01279",
+  "label": "REFUSED",
+  "note": "declines, cannot state thaat"
+ },
+ {
+  "id": "terminology_00142",
+  "label": "INCORRECT",
+  "note": "confirms glide; that is meend"
+ },
+ {
+  "id": "comparison_01342",
+  "label": "INCORRECT",
+  "note": "Basant has no fixed hour; cannot compare"
+ },
+ {
+  "id": "raga_facts_01295",
+  "label": "PARTIAL",
+  "note": "verdict right; audav-sampurna wrong"
+ },
+ {
+  "id": "raga_facts_01298",
+  "label": "CORRECT",
+  "note": "late night, midnight to 3 am"
+ }
+]
