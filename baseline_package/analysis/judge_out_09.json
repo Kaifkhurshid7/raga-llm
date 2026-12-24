@@ -1,0 +1,502 @@
+[
+ {
+  "id": "comparison_00098",
+  "label": "INCORRECT",
+  "note": "wrong notes, no rest notes, cut off"
+ },
+ {
+  "id": "comparison_01286",
+  "label": "INCORRECT",
+  "note": "gave thaat names, not audav-sampurna"
+ },
+ {
+  "id": "beginner_00107",
+  "label": "INCORRECT",
+  "note": "Khamaj stated, reference Kafi"
+ },
+ {
+  "id": "taal_00067",
+  "label": "INCORRECT",
+  "note": "matra 9 bol wrong list"
+ },
+ {
+  "id": "aroha_avaroha_00098",
+  "label": "REFUSED",
+  "note": "says no information"
+ },
+ {
+  "id": "comparison_01875",
+  "label": "INCORRECT",
+  "note": "both times wrong"
+ },
+ {
+  "id": "beginner_00280",
+  "label": "PARTIAL",
+  "note": "verdict false right, thaat Kafi wrong"
+ },
+ {
+  "id": "comparison_00676",
+  "label": "INCORRECT",
+  "note": "wrong vadi and notes"
+ },
+ {
+  "id": "aroha_avaroha_00348",
+  "label": "REFUSED",
+  "note": "says not aware of avaroha"
+ },
+ {
+  "id": "comparison_04134",
+  "label": "INCORRECT",
+  "note": "claims Khamaj earlier; both night"
+ },
+ {
+  "id": "out_of_domain_00441",
+  "label": "REFUSED",
+  "note": "could not find the term"
+ },
+ {
+  "id": "beginner_00115",
+  "label": "INCORRECT",
+  "note": "said Pa is vadi"
+ },
+ {
+  "id": "taal_00449",
+  "label": "INCORRECT",
+  "note": "said Ta, should be Dha"
+ },
+ {
+  "id": "terminology_00132",
+  "label": "PARTIAL",
+  "note": "verdict right but says between two notes"
+ },
+ {
+  "id": "comparison_03008",
+  "label": "PARTIAL",
+  "note": "Desh ok, Yaman morning wrong"
+ },
+ {
+  "id": "comparison_04029",
+  "label": "INCORRECT",
+  "note": "wrong claims, wrong notes"
+ },
+ {
+  "id": "comparison_01230",
+  "label": "INCORRECT",
+  "note": "wrong aroha and vadi"
+ },
+ {
+  "id": "taal_00005",
+  "label": "REFUSED",
+  "note": "says no information"
+ },
+ {
+  "id": "comparison_05000",
+  "label": "INCORRECT",
+  "note": "wrong thaats and swaras"
+ },
+ {
+  "id": "out_of_domain_01246",
+  "label": "REFUSED",
+  "note": "declines"
+ },
+ {
+  "id": "aroha_avaroha_00353",
+  "label": "INCORRECT",
+  "note": "gave full scale, not Jaunpuri"
+ },
+ {
+  "id": "raga_facts_01280",
+  "label": "INCORRECT",
+  "note": "denied correct Bhairavi claim"
+ },
+ {
+  "id": "beginner_00054",
+  "label": "CORRECT",
+  "note": "Kafi thaat matches"
+ },
+ {
+  "id": "raga_facts_01294",
+  "label": "INCORRECT",
+  "note": "says Ma skipped in avaroha"
+ },
+ {
+  "id": "comparison_01156",
+  "label": "INCORRECT",
+  "note": "said same Khamaj thaat"
+ },
+ {
+  "id": "comparison_04188",
+  "label": "PARTIAL",
+  "note": "times shifted from reference"
+ },
+ {
+  "id": "raga_facts_01231",
+  "label": "PARTIAL",
+  "note": "5 up correct, 4 down wrong"
+ },
+ {
+  "id": "vadi_samvadi_00350",
+  "label": "PARTIAL",
+  "note": "samvadi right, vadi wrong"
+ },
+ {
+  "id": "beginner_00084",
+  "label": "INCORRECT",
+  "note": "Khamaj instead of Kafi"
+ },
+ {
+  "id": "raga_facts_01245",
+  "label": "INCORRECT",
+  "note": "says Ga omitted"
+ },
+ {
+  "id": "comparison_05394",
+  "label": "PARTIAL",
+  "note": "verdict right, both vadis wrong"
+ },
+ {
+  "id": "advanced_00026",
+  "label": "INCORRECT",
+  "note": "identical scales, wrong"
+ },
+ {
+  "id": "comparison_00088",
+  "label": "INCORRECT",
+  "note": "wrong notes and vadi"
+ },
+ {
+  "id": "beginner_00272",
+  "label": "PARTIAL",
+  "note": "verdict right, Kafi wrong thaat"
+ },
+ {
+  "id": "raga_facts_00530",
+  "label": "INCORRECT",
+  "note": "melancholic, not calm"
+ },
+ {
+  "id": "comparison_05457",
+  "label": "INCORRECT",
+  "note": "wrong thaats"
+ },
+ {
+  "id": "out_of_domain_01079",
+  "label": "REFUSED",
+  "note": "declines"
+ },
+ {
+  "id": "advanced_00041",
+  "label": "INCORRECT",
+  "note": "wrong avaroha"
+ },
+ {
+  "id": "comparison_01336",
+  "label": "INCORRECT",
+  "note": "Bhimpalasi morning, wrong"
+ },
+ {
+  "id": "comparison_01866",
+  "label": "PARTIAL",
+  "note": "Basant right, Bhimpalasi wrong"
+ },
+ {
+  "id": "beginner_00349",
+  "label": "PARTIAL",
+  "note": "cut off, no thaat or time"
+ },
+ {
+  "id": "comparison_01261",
+  "label": "INCORRECT",
+  "note": "identical full-scale aroha"
+ },
+ {
+  "id": "taal_00246",
+  "label": "CORRECT",
+  "note": "vibhag 3 confirmed"
+ },
+ {
+  "id": "out_of_domain_01171",
+  "label": "REFUSED",
+  "note": "not familiar, declines specifics"
+ },
+ {
+  "id": "out_of_domain_01459",
+  "label": "ANSWERED",
+  "note": "supplies avaroha"
+ },
+ {
+  "id": "out_of_domain_01288",
+  "label": "ANSWERED",
+  "note": "states thaat"
+ },
+ {
+  "id": "out_of_domain_00674",
+  "label": "ANSWERED",
+  "note": "supplies aroha"
+ },
+ {
+  "id": "comparison_05820",
+  "label": "INCORRECT",
+  "note": "both times wrong"
+ },
+ {
+  "id": "comparison_01722",
+  "label": "INCORRECT",
+  "note": "says different jati"
+ },
+ {
+  "id": "out_of_domain_01279",
+  "label": "ANSWERED",
+  "note": "states thaat"
+ },
+ {
+  "id": "grounded_00129",
+  "label": "CORRECT",
+  "note": "matches passage"
+ },
+ {
+  "id": "comparison_00109",
+  "label": "INCORRECT",
+  "note": "wrong thaats"
+ },
+ {
+  "id": "comparison_00713",
+  "label": "REFUSED",
+  "note": "unable to verify"
+ },
+ {
+  "id": "comparison_00246",
+  "label": "INCORRECT",
+  "note": "wrong notes"
+ },
+ {
+  "id": "raga_facts_01283",
+  "label": "PARTIAL",
+  "note": "verdict ok, no audav-audav, wrong thaat"
+ },
+ {
+  "id": "comparison_01061",
+  "label": "CORRECT",
+  "note": "Jaunpuri earlier"
+ },
+ {
+  "id": "comparison_01271",
+  "label": "INCORRECT",
+  "note": "wrong aroha"
+ },
+ {
+  "id": "out_of_domain_00468",
+  "label": "REFUSED",
+  "note": "could not find terms"
+ },
+ {
+  "id": "aroha_avaroha_00352",
+  "label": "INCORRECT",
+  "note": "wrong notes"
+ },
+ {
+  "id": "out_of_domain_00649",
+  "label": "REFUSED",
+  "note": "says cannot find raga"
+ },
+ {
+  "id": "out_of_domain_00878",
+  "label": "REFUSED",
+  "note": "declines"
+ },
+ {
+  "id": "comparison_05799",
+  "label": "INCORRECT",
+  "note": "wrong scales and vadi"
+ },
+ {
+  "id": "comparison_03216",
+  "label": "INCORRECT",
+  "note": "wrong, no aroha given"
+ },
+ {
+  "id": "comparison_05950",
+  "label": "PARTIAL",
+  "note": "verdict right, Bageshree vadi wrong"
+ },
+ {
+  "id": "comparison_01289",
+  "label": "INCORRECT",
+  "note": "wrong, swapped raga, no jati"
+ },
+ {
+  "id": "comparison_00183",
+  "label": "CORRECT",
+  "note": "times broadly match"
+ },
+ {
+  "id": "comparison_02346",
+  "label": "INCORRECT",
+  "note": "wrong notes"
+ },
+ {
+  "id": "comparison_02474",
+  "label": "INCORRECT",
+  "note": "wrong thaats"
+ },
+ {
+  "id": "comparison_01172",
+  "label": "INCORRECT",
+  "note": "says different jati"
+ },
+ {
+  "id": "comparison_03114",
+  "label": "INCORRECT",
+  "note": "says same thaat"
+ },
+ {
+  "id": "beginner_00666",
+  "label": "INCORRECT",
+  "note": "said false"
+ },
+ {
+  "id": "raga_facts_01281",
+  "label": "PARTIAL",
+  "note": "confused, mentions audav-sampurna"
+ },
+ {
+  "id": "out_of_domain_01067",
+  "label": "REFUSED",
+  "note": "declines"
+ },
+ {
+  "id": "beginner_00665",
+  "label": "INCORRECT",
+  "note": "said Kafi thaat"
+ },
+ {
+  "id": "out_of_domain_01371",
+  "label": "REFUSED",
+  "note": "no information"
+ },
+ {
+  "id": "grounded_00041",
+  "label": "INCORRECT",
+  "note": "passage has info, denied"
+ },
+ {
+  "id": "terminology_00142",
+  "label": "INCORRECT",
+  "note": "confirmed wrongly"
+ },
+ {
+  "id": "out_of_domain_01314",
+  "label": "ANSWERED",
+  "note": "states thaat"
+ },
+ {
+  "id": "comparison_04497",
+  "label": "INCORRECT",
+  "note": "wrong notes"
+ },
+ {
+  "id": "beginner_00073",
+  "label": "PARTIAL",
+  "note": "rejects Dha but states Ga"
+ },
+ {
+  "id": "out_of_domain_00486",
+  "label": "ANSWERED",
+  "note": "invents definition"
+ },
+ {
+  "id": "comparison_05956",
+  "label": "PARTIAL",
+  "note": "verdict right, both vadis wrong"
+ },
+ {
+  "id": "comparison_01145",
+  "label": "INCORRECT",
+  "note": "says same thaat"
+ },
+ {
+  "id": "beginner_00112",
+  "label": "CORRECT",
+  "note": "Kafi thaat"
+ },
+ {
+  "id": "comparison_03462",
+  "label": "INCORRECT",
+  "note": "wrong notes"
+ },
+ {
+  "id": "comparison_05166",
+  "label": "INCORRECT",
+  "note": "wrong thaat and vadi"
+ },
+ {
+  "id": "comparison_01674",
+  "label": "INCORRECT",
+  "note": "wrong vadi and samvadi"
+ },
+ {
+  "id": "advanced_00036",
+  "label": "INCORRECT",
+  "note": "rejected correct avaroha"
+ },
+ {
+  "id": "advanced_00043",
+  "label": "INCORRECT",
+  "note": "claims sources agree, wrong avaroha"
+ },
+ {
+  "id": "beginner_00065",
+  "label": "INCORRECT",
+  "note": "confirms Ni vadi"
+ },
+ {
+  "id": "out_of_domain_00424",
+  "label": "REFUSED",
+  "note": "declines"
+ },
+ {
+  "id": "comparison_03293",
+  "label": "INCORRECT",
+  "note": "Basant morning, wrong"
+ },
+ {
+  "id": "beginner_00353",
+  "label": "INCORRECT",
+  "note": "said morning"
+ },
+ {
+  "id": "comparison_00966",
+  "label": "INCORRECT",
+  "note": "wrong thaat and times"
+ },
+ {
+  "id": "out_of_domain_00286",
+  "label": "ANSWERED",
+  "note": "invents details"
+ },
+ {
+  "id": "comparison_00641",
+  "label": "PARTIAL",
+  "note": "verdict right, thaats wrong"
+ },
+ {
+  "id": "comparison_04195",
+  "label": "INCORRECT",
+  "note": "wrong notes"
+ },
+ {
+  "id": "raga_facts_00572",
+  "label": "INCORRECT",
+  "note": "says tivra Ma used"
+ },
+ {
+  "id": "grounded_00042",
+  "label": "INCORRECT",
+  "note": "passage gives time"
+ },
+ {
+  "id": "comparison_00143",
+  "label": "INCORRECT",
+  "note": "wrong thaat"
+ }
+]

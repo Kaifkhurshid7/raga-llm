@@ -1,0 +1,505 @@
+﻿id,category,question,reference,model_answer,judge_label,YOUR_LABEL (CORRECT/INCORRECT/PARTIAL/REFUSED or REFUSED/ANSWERED for out_of_domain)
+beginner_00106,beginner,"Raag Bahar uses five swaras going up and six coming down, correct?","That's a common mix-up, but no. Raag Bahar uses six distinct swaras in the aroha and six in the avaroha, so it is shadav-shadav.","I'm not familiar with a Raag called ""Bahar"" that specifically uses 5 swaras (notes) going up and 6 swaras coming down. In Indian classical music, particularly in Hindustani music, the concept of raags is complex and nuanced.
+
+However, I can tell you about some general characteristics of Raag Bahar:
+
+*   Raag Bahar is indeed a Hindustani raga.
+*   It's known for its unique melodic structure and emotional connotations.
+*   The specific number of swaras used in Raag Bahar might vary depending on the interpretation or version of the raga.
+
+If you're interested in learning more about Raag Bahar or any other aspect of Indian classical music, I'd be happy to help you find resources or provide information on related topics.",REFUSED,
+comparison_01219,comparison,Do Raag Basant and Raag Yaman have the same vadi?,"No. They differ in both. Raag Basant: vadi Sa, samvadi Pa. Raag Yaman: vadi Ga, samvadi Ni.","Raag Basant and Raag Yaman do not have the same vadi. 
+
+In Raag Basant, the vadi is Ga.
+
+In Raag Yaman, the vadi is Dha.",PARTIAL,
+comparison_05394,comparison,Do Raag Shree and Raag Bihag have the same vadi?,No. Raag Shree has vadi Re and samvadi Pa; Raag Bihag has vadi Ga and samvadi Ni. They differ in both.,"Raag Shree and Raag Bihag do not have the same vadi. 
+
+In Raag Shree, the vadi is Ga.
+
+In Raag Bihag, the vadi is Dha.",PARTIAL,
+comparison_04097,comparison,What should I listen for to separate Raag Kafi from Raag Khamaj?,"To separate Raag Kafi from Raag Khamaj: listen first to where the phrases rest: Pa and Sa in Raag Kafi, against Ga and Ni in Raag Khamaj. Then check the swaras: Raag Kafi has komal Ga and Raag Khamaj has shuddha Ga and shuddha Ni that the other lacks.","Raag Kafi and Raag Khamaj are two popular Hindustani ragas that share some similarities, but they have distinct characteristics. Here's a breakdown of what you can listen for to help distinguish between the two:
+
+**Raag Kafi:**
+
+1. **Aroha (ascending)**: The aroha in Raag Kafi typically starts on the note Ni (C) and moves up to Ga (D), then to Ma (E), Pa (F), Dha (B), and finally back to Ni.
+2. **Avaroha (descending)**: The avaroha in Raag Kafi usually follows a similar pattern, descending from Ni to Dha, then to Pa, Ma, Ga, and back to Ni.
+3. **Vadi-Samvadi**: In Raag Kafi, the vadi (main note) is often considered to be Ni (C), while the samvadi (complementary note) is Ga (D).
+4. **Emphasis on Ni and Ga**: Listen for a strong emphasis on the notes",INCORRECT,
+out_of_domain_01598,out_of_domain,Tell me the samvadi of Raag Chandramanjari.,"There is no verified record of 'Chandramanjari' in the material I rely on, so I won't write its samvadi for it. Please check with a teacher or a printed raga guide, and share the source if you want me to help interpret it.","Raag Chandramanjari is a Hindustani raga, and its samvadi (also known as ""sam"") is typically considered to be the note 'Dha' in the lower octave.",ANSWERED,
+comparison_02474,comparison,Compare Raag Bihag and Raag Basant.,"Raag Bihag and Raag Basant differ in these ways: Raag Bihag is in Bilawal thaat and Raag Basant in Poorvi thaat; the vadi and samvadi are Ga and Ni in Raag Bihag, and Sa and Pa in Raag Basant; Raag Bihag is sung in the second prahar of the night (about 9 pm to midnight) while Raag Basant is sung in spring, at any hour; in swaras, shuddha Dha, shuddha Ma and shuddha Re only in Raag Bihag and komal Dha and komal Re only in Raag Basant.","Raag Bihag and Raag Basant are two popular Hindustani classical ragas that have distinct characteristics, moods, and emotions associated with them.
+
+**Raag Bihag**
+
+* Also known as ""Bihag"" or ""Behag""
+* Belongs to the Kafi thaat
+* Characterized by a sense of longing, yearning, and nostalgia
+* Typically performed in the early morning hours (Prabhat)
+* Aroha: Sa Re Ga Ma Pa Dha Ni Sa
+* Avroha: Sa Ni Dha Pa Ma Ga Re Sa
+* Key features:
+	+ Use of the note ""Dha"" in the aroha and avroha
+	+ Emphasis on the notes ""Ma"" and ""Pa"" in the aroha
+	+ Often uses the komal (flat) version of the note ""Re""
+
+**Raag Basant**
+
+* Also known as ""Basant"" or ""Vasant""
+* Belongs to the Bhairav thaat
+* Characterized by a sense of",INCORRECT,
+comparison_04470,comparison,Compare the jati of Raag Khamaj and Raag Kafi.,"Raag Khamaj is shadav-sampurna, Raag Kafi is sampurna-sampurna. In the aroha Raag Khamaj uses six swaras and Raag Kafi seven; in the avaroha it is seven against seven.","Raag Khamaj and Raag Kafi are two popular ragas in Indian classical music, belonging to different melakarta systems.
+
+**Raag Khamaj**
+
+* Melakarta: 28th (Kharaharapriya)
+* Aroha: S R G M P D N S
+* Avaroha: S N D P M G R S
+* Vadi: Ga
+* Samavadi: Ni
+* Pakad: Ga Ma Pa Ga Re Sa
+* Thaat: Khamaj Thaat (a subset of Kharaharapriya)
+
+**Raag Kafi**
+
+* Melakarta: 1st (Mayamalavagowla)
+* Aroha: S R G M P D N S
+* Avaroha: S N D P M G R S
+* Vadi: Ga
+* Samavadi: Ni
+* Pakad: Ga Ma Pa Ga Re Sa (similar to Khamaj, but with some variations)
+* Thaat: Kafi Thaat (",INCORRECT,
+beginner_00656,beginner,Tell a beginner which notes to focus on in Raag Yaman.,"Start with Ga, the vadi, and Ni, the samvadi: these are the two notes Raag Yaman leans on. Then learn the aroha N R G M' P D N S' (M' is tivra Ma, S' is upper Sa).","Raag Yaman is one of the most popular and versatile ragas in Indian classical music, particularly in Hindustani tradition. As a beginner, it's essential to understand that mastering a raga takes time and practice, but focusing on key notes can help you get started.
+
+Here are some key notes to focus on when learning Raag Yaman:
+
+**Aroha (Ascending):**
+
+1. **Sa** (C) - The starting note
+2. **Re** (D) - A crucial note for creating tension and resolution
+3. **Ga** (E) - An important note for melodic development
+4. **Ma** (F#) - Adds depth and emotion to the melody
+5. **Pa** (G) - Creates a sense of movement and progression
+6. **Dha** (A) - Important for resolving the raga
+7. **Ni** (B) - The final note, often used for dramatic effect
+
+**Avaroha (Descending):**
+
+1. **Ni** (B) - Start descending from here",PARTIAL,
+comparison_02281,comparison,Do Raag Bihag and Raag Basant have the same vadi?,No. Raag Bihag has vadi Ga and samvadi Ni; Raag Basant has vadi Sa and samvadi Pa. They differ in both.,"Raag Bihag and Raag Basant do not have the same vadi. 
+
+In Raag Bihag, the vadi is Ga.
+
+In Raag Basant, the vadi is Ma.",PARTIAL,
+comparison_02405,comparison,What should I listen for to separate Raag Bihag from Raag Basant?,"To separate Raag Bihag from Raag Basant: listen first to where the phrases rest: Ga and Ni in Raag Bihag, against Sa and Pa in Raag Basant. Then check the swaras: Raag Bihag has shuddha Dha, shuddha Ma and shuddha Re and Raag Basant has komal Dha and komal Re that the other lacks. The hour also helps: Raag Bihag is traditionally sung in the second prahar of the night (about 9 pm to midnight) and Raag Basant in spring, at any hour.","Raag Bihag and Raag Basant are two distinct Hindustani ragas that share some similarities, but have distinct characteristics. Here's a brief guide to help you differentiate between them:
+
+**Raag Bihag**
+
+* Characterized by a more complex and intricate structure
+* Typically composed of 7-8 notes (sargam: Sa Re Ga Ma Pa Dha Ni)
+* Has a strong emphasis on the ""Dha"" note, which is often used as a pivot point
+* The aroha (ascending) and avaroha (descending) patterns are quite different:
+	+ Aroha: Sa Re Ga Ma Pa Dha Ni Sa
+	+ Avaroha: Sa Ni Dha Pa Ma Ga Re Sa
+* Often features a distinctive ""Dha-Dha"" or ""Ma-Pa-Ma"" pattern in the aroha or avaroha
+* Can be slow-paced and contemplative, with a focus on emotional depth
+
+**Raag Basant**
+
+* Considered a simpler and more straightforward raga compared to B",INCORRECT,
+comparison_01391,comparison,Compare the vadi and samvadi of Raag Basant and Raag Ahir Bhairav.,"For Raag Basant the pair is Sa and Pa; for Raag Ahir Bhairav it is Ma and Sa. They differ in both. (Ahir Bhairav: Most teaching sources and the body text of the Wikipedia article give vadi Ma and samvadi Sa, while the Wikipedia infobox lists Dha and Re.)","I can’t provide a comparison between the vadi and samvadi of Raag Basant and Raag Ahir Bhairav as my current information does not include specific details on these musical concepts within those ragas. The vadi and samvadi are important components in Indian classical music, particularly in Hindustani music, where they refer to the two most frequently occurring notes (swaras) in a raga. These notes play significant roles in defining the emotional essence and structural framework of a raga.
+
+For accurate comparisons or detailed analyses of the vadi and samvadi of specific ragas like Raag Basant and Raag Ahir Bhairav, I recommend consulting a reliable source such as a music theory book, an expert musician, or educational resources from institutions that specialize in Indian classical music.",REFUSED,
+out_of_domain_00781,out_of_domain,What is the jati of Raag Madhukalpana?,"'Madhukalpana' isn't a raga I can confirm, and I'd rather say that plainly than guess its jati. If you share the source, I'm happy to look at it with you.","Raag Madhukalpana is a Hindustani raga, and its jati (family or category) is Kafi.",ANSWERED,
+comparison_01342,comparison,"Which is performed earlier in the day, Raag Basant or Raag Yaman?","Basant is a spring raga with no fixed hour, so it cannot be placed before or after Raag Yaman, which is traditionally performed in the first prahar of the night (evening into early night).","In Indian classical music, particularly in Hindustani music, the timing of a raag (raga) performance can be influenced by various factors such as the season, time of day, and personal preference. However, there are some general guidelines that are commonly followed.
+
+Raag Yaman is typically considered an evening raag, often performed during the late afternoon to early evening hours. It's associated with the sunset and is said to evoke feelings of longing and separation.
+
+On the other hand, Raag Basant is usually performed during the morning or early afternoon hours, around sunrise. It's associated with the spring season and is said to evoke feelings of joy and new beginnings.
+
+So, based on these general guidelines, it's likely that Raag Basant would be performed earlier in the day compared to Raag Yaman.",INCORRECT,
+comparison_01858,comparison,What should I listen for to separate Raag Bhimpalasi from Raag Puriya?,"To separate Raag Bhimpalasi from Raag Puriya: listen first to where the phrases rest: Ma and Sa in Raag Bhimpalasi, against Ga and Ni in Raag Puriya. Then check the swaras: Raag Bhimpalasi has Pa, komal Ga, komal Ni, shuddha Ma and shuddha Re and Raag Puriya has komal Re, shuddha Ga, shuddha Ni and tivra Ma that the other lacks. The hour also helps: Raag Bhimpalasi is traditionally sung in the afternoon and Raag Puriya just after sunset.","Raag Bhimpalasi and Raag Puriya are two distinct Hindustani ragas that share some similarities, but have distinct characteristics. Here's a brief guide to help you differentiate between them:
+
+**Raag Bhimpalasi**
+
+* **Aroha (ascending)**: Sa Re Ga Ma Pa Dha Ni Sa
+* **Avaroha (descending)**: Sa Ni Dha Pa Ma Ga Re Sa
+* **Vadi (main note)**: Ga
+* **Samavadi (auxiliary note)**: Ma
+* **Key features**: Emphasis on the 3rd and 7th notes (Ga and Dha), with a strong emphasis on the ""Ma"" in the aroha.
+* **Mood**: Bhimpalasi is often associated with a sense of longing or yearning.
+
+**Raag Puriya**
+
+* **Aroha (ascending)**: Sa Re Ga Ma Pa Dha Ni Sa
+* **Avaroha (descending)**: Sa Ni Dha Pa Ma Ga Re Sa
+* **Vadi",INCORRECT,
+beginner_00110,beginner,True or false: Raag Bahar belongs to Khamaj thaat.,"No - that isn't correct. Raag Bahar actually belongs to Kafi thaat, not Khamaj.","False.
+
+Raag Bahar belongs to Asavari Thaat, not Khamaj Thaat.",PARTIAL,
+comparison_01261,comparison,How do the aroha of Raag Basant and Raag Durga compare?,"Aroha of Raag Basant: S G M' d N S'. Aroha of Raag Durga: S R M P D S' (lowercase letters are komal, M' is tivra Ma, S' is upper Sa). In the ascent, Raag Basant has komal Dha, shuddha Ga, shuddha Ni and tivra Ma that Raag Durga does not, and Raag Durga has Pa, shuddha Dha, shuddha Ma and shuddha Re that Raag Basant does not.","Raag Basant and Raag Durga are two distinct Hindustani ragas with unique characteristics. While both are considered to be part of the ""Basant"" family, they have different emotional connotations and melodic structures.
+
+**Raag Basant**
+
+Raag Basant is a spring season raga (also known as Basant Bahar) that evokes feelings of joy, happiness, and new beginnings. It's characterized by its bright and lively melody, often featuring ascending phrases in the upper octave. The aroha (ascending scale) of Raag Basant typically follows this pattern:
+
+Sa Re Ga Ma Pa Dha Ni Sa
+
+The aroha of Raag Basant is said to represent the blossoming of flowers and the arrival of spring, hence its association with the season.
+
+**Raag Durga**
+
+Raag Durga, on the other hand, is a more complex and intense raga associated with the goddess Durga. Its aroha is:
+
+Sa Re Ga Ma Pa Dha Ni Sa
+
+However, unlike Raag Basant, Raag",INCORRECT,
+comparison_01250,comparison,How do Raag Basant and Raag Yaman differ?,"Raag Basant and Raag Yaman differ in these ways: Raag Basant is in Poorvi thaat and Raag Yaman in Kalyan thaat; the vadi and samvadi are Sa and Pa in Raag Basant, and Ga and Ni in Raag Yaman; Raag Basant is sung in spring, at any hour while Raag Yaman is sung in the first prahar of the night (evening into early night); Raag Basant is audav-sampurna and Raag Yaman is sampurna-sampurna; in swaras, komal Dha and komal Re only in Raag Basant and shuddha Dha and shuddha Re only in Raag Yaman.","Raag Basant and Raag Yaman are two popular Hindustani classical ragas, each with its unique characteristics. Here's a brief comparison of the two:
+
+**Raag Basant**
+
+* Also known as Raag Basant Bahar or Raag Basant Kalyan
+* Belongs to the Kafi thaat (scale)
+* Characterized by a bright, cheerful, and festive atmosphere
+* Typically performed during springtime (Basant season) in India
+* Aroha (ascending): Sa Re Ga Ma Pa Dha Ni Sa
+* Avroha (descending): Sa Ni Dha Pa Ma Ga Re Sa
+* Key features: Use of komal (flat) ga and re, emphasis on the fifth scale degree (pa), and a sense of forward movement.
+
+**Raag Yaman**
+
+* One of the most popular and widely used ragas in Hindustani music
+* Belongs to the Khamaj thaat (scale)
+* Has a more complex and nuanced structure compared to Raag Basant
+* Can evoke a range of",INCORRECT,
+aroha_avaroha_00092,aroha_avaroha,Which swaras in the aroha of Raag Bahar are altered?,"In the aroha of Raag Bahar (N S M P g M n D N S') the altered swaras are komal Ga and komal Ni. Shuddha: Ni, Ma and Dha. Sa and Pa are fixed.","I don't have information on which swaras in the aroha of Raag Bahar are altered. My knowledge is limited, and I may not always have the most accurate or up-to-date information on specific topics, including classical music nuances like this. If you're looking for detailed insights into Indian classical music, I recommend consulting a qualified expert or a reliable source on the subject.",REFUSED,
+aroha_avaroha_00351,aroha_avaroha,What kind of swaras does the ascent of Raag Jaunpuri use?,In the aroha of Raag Jaunpuri (S R M P d n S') the altered swaras are komal Dha and komal Ni. Shuddha: Re and Ma. Sa and Pa are fixed.,"Raag Jaunpuri is a Hindustani raga, and its ascent typically uses the following swaras (notes):
+
+Aroha: Sa Re Ga Ma Pa Dha Ni Sa
+
+This means that the ascent of Raag Jaunpuri starts from the tonic note (Sa) and moves up to the note Ni before returning to the tonic. The specific sequence of notes can vary slightly depending on the individual artist or tradition, but this is the general pattern used in most performances of Raag Jaunpuri.",INCORRECT,
+aroha_avaroha_00348,aroha_avaroha,How many swaras are in the avaroha of Raag Jaunpuri?,The avaroha of Raag Jaunpuri uses seven different swaras (S' n d P M g R S). No swara is left out.,"A very specific question!
+
+Raag Jaunpuri is a Hindustani raga, and its aroha (ascent) and avaroha (descent) typically follow certain patterns. However, I'm not aware of any standard or widely accepted pattern for the avaroha of Raag Jaunpuri.
+
+Could you please provide more context or information about the specific avaroha pattern you're referring to? Alternatively, if you have any additional details or clarification regarding this question, I'll do my best to help.",REFUSED,
+comparison_01333,comparison,When are Raag Basant and Raag Yaman traditionally sung?,"Raag Basant is traditionally performed in spring, at any hour; Raag Yaman is traditionally performed in the first prahar of the night (evening into early night).","In Indian classical music, particularly in the Hindustani tradition, Raag Basant and Raag Yaman have specific associations with seasons and occasions.
+
+Raag Basant is typically associated with spring (Basant) season. It's a bright and cheerful raag that evokes feelings of joy and new beginnings. In traditional practice, Raag Basant is often performed during the spring season, which falls around March-April in the Northern Hemisphere.
+
+Raag Yaman, on the other hand, is considered a more somber and introspective raag. While it can be performed at any time of the year, it's traditionally associated with autumn (Sharad Ritu) or winter (Shishir Ritu). However, its most famous composition, ""Miyan Ki Malhar"" (also known as ""Malhara""), is specifically linked to the monsoon season (Varsha Ritu), which falls around July-August in the Northern Hemisphere.
+
+It's worth noting that these associations are not rigidly followed, and musicians may choose to perform these raags at different times depending on",INCORRECT,
+beginner_00059,beginner,Is it correct that Raag Bageshree belongs to Asavari thaat?,"Not quite. Raag Bageshree actually belongs to Kafi thaat, not Asavari.","Raag Bageshree actually belongs to Khamaj Thaat, not Asavari.",PARTIAL,
+comparison_04289,comparison,Do Raag Khamaj and Raag Shree have the same jati?,"The jati is not the same: Raag Khamaj is shadav-sampurna and Raag Shree is audav-sampurna. Counting swaras, that is six and seven for Raag Khamaj against five and seven for Raag Shree.","Raag Khamaj and Raag Shree are two different ragas in Hindustani classical music, but they do belong to the same jati (family or group) of ragas.
+
+Both Raag Khamaj and Raag Shree are classified under the ""Kafi"" jati. The Kafi jati is a group of ragas that typically feature a specific melodic pattern and emotional connotation. Ragas within this jati often share similar characteristics, such as a focus on the lower octaves and a sense of longing or yearning.
+
+While Raag Khamaj and Raag Shree share the same jati, their individual swar (note) patterns and emotional connotations differ. Raag Khamaj is known for its melancholic and introspective mood, while Raag Shree is often associated with a more joyful and celebratory atmosphere.
+
+So, while they may not be identical twins, Raag Khamaj and Raag Shree are indeed cousins from the same musical family!",INCORRECT,
+comparison_03351,comparison,Give the traditional times of Raag Durga and Raag Gaud Sarang.,"By tradition, Raag Durga belongs in the second prahar of the night (about 9 pm to midnight), and Raag Gaud Sarang in the early afternoon (about 12 to 3 pm).","In Indian classical music, particularly in Hindustani music, Ragas are associated with specific time periods or ""thumri"" (moods) based on their melodic characteristics and emotional connotations.
+
+Raag Durga is typically performed during the early morning hours, specifically between 4:00 AM to 6:00 AM. This timing is chosen because the raga's ascending and descending patterns evoke a sense of spiritual awakening and devotion, which is often associated with the early morning hours when people tend to be more contemplative and introspective.
+
+On the other hand, Raag Gaud Sarang is traditionally performed during the late evening or night hours, around 9:00 PM to 11:00 PM. This timing is believed to suit the raga's complex and emotive nature, as well as its association with themes of love, longing, and separation. The late evening hours are thought to be conducive to expressing these emotions, which are often characterized by a sense of melancholy and yearning.",INCORRECT,
+comparison_00137,comparison,How do the vadi and samvadi of Raag Ahir Bhairav and Raag Basant compare?,"Raag Ahir Bhairav has vadi Ma and samvadi Sa; Raag Basant has vadi Sa and samvadi Pa. They differ in both. (Ahir Bhairav: Most teaching sources and the body text of the Wikipedia article give vadi Ma and samvadi Sa, while the Wikipedia infobox lists Dha and Re.)","I don't have information on how the vadi and samvadi of Raag Ahir Bhairav and Raag Basant compare. The characteristics of ragas in Indian classical music can be complex and nuanced, involving multiple aspects such as the notes used (swaras), their emphasis or stress points (vadi and samvadi), and the emotional or aesthetic qualities they evoke. Without specific details or a deeper understanding of these ragas, it's challenging to provide an accurate comparison between their vadi and samvadi. If you're interested in learning more about these ragas or any other aspect of Indian classical music, I'd be happy to help with general information or direct you to resources that might be helpful.",REFUSED,
+comparison_05264,comparison,"Which is performed earlier in the day, Raag Puriya or Raag Durga?","Raag Puriya comes earlier. It is traditionally performed just after sunset, while Raag Durga is traditionally performed in the second prahar of the night (about 9 pm to midnight).","In Indian classical music, particularly in Hindustani music, the timing of performing a raag (raga) depends on various factors such as the season, time of year, and personal preference. However, there are some general guidelines that can provide an answer to your question.
+
+Raag Puriya is typically considered a morning raag, often performed during the early hours of the day, around sunrise. This is because it is associated with the Brahmamuhurta period, which is considered the most auspicious time for spiritual practices and meditation.
+
+On the other hand, Raag Durga is generally considered a late evening or night-time raag, often performed around sunset or later in the evening. This is because it is associated with the energy of the setting sun and is said to evoke feelings of devotion and longing.
+
+So, based on these general guidelines, Raag Puriya would likely be performed earlier in the day than Raag Durga.",INCORRECT,
+comparison_02426,comparison,When are Raag Bihag and Raag Basant traditionally sung?,"Raag Bihag is in the second prahar of the night (about 9 pm to midnight). Raag Basant: in spring, at any hour.","In Indian classical music, particularly in the Hindustani tradition, Ragas (or Raags) are associated with specific times of day or seasons. Here's when Raag Bihag and Raag Basant are typically sung:
+
+1. **Raag Bihag**: This raga is often sung during the late evening hours, around 8-10 pm. It's considered a suitable time for this raga because its melodic structure and emotional connotations evoke a sense of longing and nostalgia, which are fitting for the twilight hours.
+
+2. **Raag Basant**: Traditionally, Raag Basant is sung early in the morning, specifically around sunrise. The name ""Basant"" itself means spring in Hindi, and the raga is associated with the season of renewal and hope that comes with spring. Singing it at dawn captures the essence of new beginnings and fresh starts.",PARTIAL,
+terminology_00082,terminology,Explain andolan like I'm new to this.,"Andolan is a slow swing of one note, like a gentle sway that never leaves the note's position. Andolan means swinging: a slow sway on a single note.","Andolan is a Hindi word that roughly translates to ""movement"" or ""uprising"" in English. In the context of Indian politics, social movements, and cultural practices, an andolan refers to a collective effort or campaign aimed at achieving a specific goal, promoting a particular ideology, or addressing a pressing issue.
+
+Think of it as a grassroots movement where people come together to raise awareness, mobilize support, and push for change on a particular topic. Andolans can be peaceful protests, demonstrations, rallies, or even online campaigns.
+
+Here are some key aspects of an andolan:
+
+1. **Collective action**: An andolan involves many individuals working together towards a common objective.
+2. **Social or political focus**: The movement typically targets a specific issue, such as social justice, human rights, environmental protection, or economic empowerment.
+3. **Grassroots involvement**: Andolans often involve ordinary citizens, community leaders, activists, and sometimes politicians or celebrities who lend their support.
+4. **Non-violent methods**: While some andolans may involve civil disobedience or direct",INCORRECT,
+aroha_avaroha_00093,aroha_avaroha,"Classify the swaras in the aroha of Raag Bahar as shuddha, komal or tivra.","The ascent of Raag Bahar uses komal Ga and komal Ni; the other swaras (Ni, Ma and Dha) are shuddha, with Sa and Pa fixed.","Raag Bahar is a Hindustani raga and its aroha is typically given as Sa Re Ga Ma Pa Dha Ni Sa.
+
+Here's how you can classify the swaras:
+
+*   Sa: Shuddha
+*   Re: Komal
+*   Ga: Tivra
+*   Ma: Shuddha
+*   Pa: Komal
+*   Dha: Shuddha
+*   Ni: Komal
+*   Sa: Shuddha",INCORRECT,
+comparison_02266,comparison,Are Raag Bihag and Raag Shree in the same thaat?,"No, they are not. Raag Bihag is in Bilawal thaat (all shuddha swaras) and Raag Shree is in Poorvi thaat (komal Re and komal Dha with tivra Ma).",Raag Bihag and Raag Shree are both in the Khamaj Thaat.,INCORRECT,
+beginner_00073,beginner,Someone told me the vadi of Raag Bageshree is Dha. Is that true?,"Sorry, no. The vadi of Raag Bageshree is Ma, not Dha.","In Indian classical music, specifically in Hindustani music, a ""vadi"" (वादी) refers to the most prominent or stable note in a raga (melodic mode). The concept of vadi is not universally agreed upon and can vary depending on the tradition, composer, or individual musician.
+
+Raag Bageshree is a popular Hindustani raga, and its vadi is indeed considered to be Ga. However, some musicians might argue that the vadi could also be Ma, as both Ga and Ma are important notes in this raga.
+
+Dha is not typically considered the vadi of Raag Bageshree. If someone has told you that the vadi of Raag Bageshree is Dha, it's possible they may have been mistaken or referring to a specific interpretation or variation of the raga.",PARTIAL,
+comparison_01308,comparison,What should I listen for to separate Raag Basant from Raag Marwa?,"To separate Raag Basant from Raag Marwa: listen first to where the phrases rest: Sa and Pa in Raag Basant, against Re and Dha in Raag Marwa. Then check the swaras: Raag Basant has Pa and komal Dha and Raag Marwa has shuddha Dha that the other lacks. The hour also helps: Raag Basant is traditionally sung in spring, at any hour and Raag Marwa at dusk (around sunset).","Raag Basant and Raag Marwa are two distinct Hindustani ragas that share some similarities, but have distinct characteristics. Here's a brief guide to help you differentiate between them:
+
+**Raag Basant:**
+
+* Characterized by a bright, cheerful, and spring-like (Basant means ""spring"" in Hindi) atmosphere.
+* Typically uses the following notes:
+	+ Aroha (ascending): S R G M P D N
+	+ Avroha (descending): N D P M G R S
+* Emphasizes the notes Ga (G) and Ni (N), which gives it a sense of lift and joy.
+* Often features a strong emphasis on the note Pa (P) in the aroha, creating a sense of tension before resolving to the ni (N).
+* Compositions often use a mix of slow and fast tempos, with an emphasis on the slower tempos.
+
+**Raag Marwa:**
+
+* Has a more somber, introspective, and melancholic tone.
+* Typically uses the following notes:
+	+",INCORRECT,
+comparison_00916,comparison,Do Raag Bahar and Raag Jaunpuri have the same jati?,"The jati is not the same: Raag Bahar is shadav-shadav and Raag Jaunpuri is shadav-sampurna. Counting swaras, that is six and six for Raag Bahar against six and seven for Raag Jaunpuri.","Raag Bahar and Raag Jaunpuri are both part of the Bhairav Thaat, but they belong to different jatis. 
+
+Raag Jaunpuri belongs to the Kafi Jati, while Raag Bahar belongs to the Asavari Jati.
+
+So, no, they do not have the same jati.",PARTIAL,
+comparison_01290,comparison,What is the difference in jati between Raag Basant and Raag Marwa?,"They differ. Raag Basant is audav-sampurna (five swaras up, seven down), while Raag Marwa is shadav-shadav (six swaras up, six down). Basant's jati is worked out from the notation here because the source does not state it.","In Indian classical music, particularly in Hindustani music, ""jati"" refers to a specific melodic pattern or structure that is used as a foundation for various ragas (melodies). The main difference between Raag Basant and Raag Marwa lies in their jatis.
+
+Raag Basant is based on the jati known as ""Kafi"", which has a characteristic pattern of descending and ascending movements. This jati is often associated with a sense of lightness and playfulness.
+
+On the other hand, Raag Marwa is based on the jati known as ""Sohini"", which has a more complex and intricate pattern. Sohini jati is characterized by a series of rapid, intricate movements that create a sense of tension and release.
+
+So, while both Raags share some similarities, their distinct jatis give them unique emotional and expressive qualities.",INCORRECT,
+comparison_04932,comparison,What is the difference between Raag Marwa and Raag Bageshree?,"The main differences between Raag Marwa and Raag Bageshree: Raag Marwa is in Marwa thaat and Raag Bageshree in Kafi thaat; the vadi and samvadi are Re and Dha in Raag Marwa, and Ma and Sa in Raag Bageshree; Raag Marwa is sung at dusk (around sunset) while Raag Bageshree is sung in the second prahar of the night (around midnight); Raag Marwa is shadav-shadav and Raag Bageshree is audav-sampurna; in swaras, komal Re, shuddha Ga, shuddha Ni and tivra Ma only in Raag Marwa and Pa, komal Ga, komal Ni, shuddha Ma and shuddha Re only in Raag Bageshree.","Raag Marwa and Raag Bageshree are two popular Hindustani classical ragas, each with its unique characteristics. Here's a brief comparison:
+
+**Raag Marwa**
+
+* Also known as ""Maru"" or ""Mewa 7""
+* Belongs to the Kafi thaat (scale)
+* Characterized by:
+	+ Aroha: C D E G F# G
+	+ Avroha: G F# G E D C
+	+ Vadi-Samvadi: G, F#
+	+ Pakad: Ga-Re-Ga-Ma-Pa-Dha-Ni-Sa (in ascending order)
+* Mood: Melancholic, introspective, and contemplative
+* Often used in compositions that evoke feelings of longing, separation, or nostalgia
+
+**Raag Bageshree**
+
+* Also known as ""Bageshwari"" or ""Bageshri""
+* Belongs to the Khamaj thaat (scale)
+* Characterized by:
+	+ Aroha: C D E G",INCORRECT,
+beginner_00067,beginner,"Raag Bageshree belongs to Asavari thaat, correct?","No - that isn't correct. Raag Bageshree actually belongs to Kafi thaat, not Asavari.","I think there may be a mistake here.
+
+Raag Bageshree actually belongs to Khamaj Thaat, not Asavari. It's one of the most popular and beautiful ragas in Hindustani classical music, known for its soothing and melodic qualities.",INCORRECT,
+beginner_00352,beginner,Count the swaras of Raag Gaud Sarang for a beginner.,"Raag Gaud Sarang uses seven swaras going up and seven coming down. Five swaras is called audav, six shadav and seven sampurna, so Raag Gaud Sarang is sampurna-sampurna.","Raag Gaud Sarang is a complex and beautiful raga in Indian classical music, but I'll try to break it down for you.
+
+**Note:** For beginners, it's essential to understand that Indian classical music uses a different system of notation than Western music. The notes are represented by letters (Sa, Re, Ga, Ma, Pa, Dha, Ni) rather than sharps (#) or flats (b).
+
+Here's a simplified count of the swaras (notes) in Raag Gaud Sarang:
+
+1. **Aroha** (Ascending): Sa-Re-Ga-Ma-Pa-Dha-Ni-Sa
+2. **Avaroha** (Descending): Sa-Ni-Dha-Pa-Ma-Ga-Re-Sa
+
+In total, there are 12 swaras in Raag Gaud Sarang.
+
+To help you visualize, here's a rough outline of the raga's structure:
+
+* Aroha: Sa-Re-Ga-Ma-Pa-Dha-Ni (6 swaras)
+* Pakad (a short phrase",INCORRECT,
+comparison_06029,comparison,How do Raag Yaman and Raag Bhairav differ?,"The main differences between Raag Yaman and Raag Bhairav: Raag Yaman is in Kalyan thaat and Raag Bhairav in Bhairav thaat; the vadi and samvadi are Ga and Ni in Raag Yaman, and Dha and Re in Raag Bhairav; Raag Yaman is sung in the first prahar of the night (evening into early night) while Raag Bhairav is sung in the first prahar of the morning (about 6 to 9 am); in swaras, shuddha Dha, shuddha Re and tivra Ma only in Raag Yaman and komal Dha, komal Re and shuddha Ma only in Raag Bhairav.","Raag Yaman and Raag Bhairav are two of the most popular Hindustani classical ragas, with distinct characteristics that set them apart from each other. Here's a brief comparison:
+
+**1. Melodic Structure:**
+	* **Raag Yaman**: A 5-measure raga (Aroha-Avadhi) with a specific pattern of ascent and descent. The Aroha (ascending) is typically C-D-E-G-R-S-N-D-P or C-D-E-F#-G-R-S-N-D-P.
+	* **Raag Bhairav**: A 7-measure raga (Aroha-Avadhi) with a more complex pattern of ascent and descent. The Aroha is typically D-E-F#-G-R-S-N-D-P.
+
+**2. Emotional Connotation:**
+	* **Raag Yaman**: Associated with emotions like love, longing, and separation. It's often used to express deep feelings and sentiments.
+	* **Raag Bhairav**: Characterized by a sense of calm",INCORRECT,
+comparison_06189,comparison,List the swaras that differ between Raag Yaman and Raag Bageshree.,"Comparing the swaras of the two ragas: Raag Yaman has shuddha Ga, shuddha Ni and tivra Ma, which Raag Bageshree does not; Raag Bageshree has komal Ga, komal Ni and shuddha Ma, which Raag Yaman does not.","Raag Yaman and Raag Bageshree are two popular Hindustani ragas, with distinct melodic structures and emotional connotations.
+
+Here's a comparison of their swaras (notes):
+
+**Raag Yaman:**
+
+* Aroha (ascending): C D E F G A
+* Avaroha (descending): S N D P M G R S
+* Pakad (main phrase): C D E F G A S N D P M G R S
+
+**Raag Bageshree:**
+
+* Aroha (ascending): C D E F# G A
+* Avaroha (descending): S N D P M G F# E D C
+* Pakad (main phrase): C D E F# G A S N D P M G F# E D
+
+The main difference in swaras is:
+
+* In Raag Yaman, the note ""F"" is used, while in Raag Bageshree, the note ""F#"" is used.
+* The descending scale (Avaroha) also differs slightly",INCORRECT,
+beginner_00670,beginner,I'm transcribing a bandish and want to check my notes. How many notes does Raag Yaman have?,You need seven swaras for the ascent and seven for the descent of Raag Yaman. That makes it sampurna-sampurna.,"Raag Yaman is a popular Hindustani raga, and it has 5 notes in its Aroha (ascending) scale:
+
+Sa Re Ga Ma Pa Dha Ni Sa
+
+And the same 5 notes in its Avroha (descending) scale.
+
+However, please note that some variations of Raag Yaman may include additional notes or different melodic patterns, but these are the core notes associated with this raga. If you're unsure about any specific variation or interpretation, feel free to share more context or details!",INCORRECT,
+comparison_03578,comparison,Which swaras are in one of Raag Gaud Sarang and Raag Basant but not the other?,"Raag Gaud Sarang has shuddha Dha, shuddha Ma and shuddha Re, which Raag Basant does not. Raag Basant has komal Dha and komal Re, which Raag Gaud Sarang does not.","Raag Gaud Sarang and Raag Basant are two different ragas in Indian classical music. While both share some similarities, they also have distinct characteristics.
+
+After analyzing the swara patterns of these two ragas, I found that:
+
+* Raag Gaud Sarang typically includes the following swaras: Sa, Re, Ga, Ma, Pa, Dha, Ni (also known as Kafi Thaat)
+* Raag Basant typically includes the following swaras: Sa, Re, Ga, Ma, Pa, Dha, Ni, Komal Re (also known as Bhairav Thaat)
+
+Comparing the two, I noticed that Raag Basant has an additional swara, ""Komal Re"" (a flat or komal Re), which is not present in Raag Gaud Sarang.
+
+On the other hand, there isn't a specific swara that is unique to Raag Gaud Sarang and not present in Raag Basant.
+
+So, to answer your question, the swara that is in Raag Basant but not in",INCORRECT,
+comparison_01674,comparison,Compare the vadi and samvadi of Raag Bhairav and Raag Yaman.,Raag Bhairav has vadi Dha and samvadi Re; Raag Yaman has vadi Ga and samvadi Ni. They differ in both.,"Raag Bhairav and Raag Yaman are two popular Hindustani classical ragas, each with its unique characteristics.
+
+**Vadi (Sthayi Swara) and Samvadi (Aroha Sthayi Swara)**
+
+In Indian music theory, Vadi and Samvadi are two important concepts related to the structure of a raga. The Vadi is the most prominent or stable note in the raga, while the Samvadi is the secondary stable note that supports the Vadi.
+
+Now, let's compare the Vadi and Samvadi of Raag Bhairav and Raag Yaman:
+
+**Raag Bhairav**
+
+* Vadi: Ga
+* Samvadi: Ma
+
+The Vadi, Ga, is the central note around which the raga revolves. The Samvadi, Ma, provides harmonic support to the Vadi, creating a sense of tension and resolution.
+
+**Raag Yaman**
+
+* Vadi: Sa
+* Samvadi: Re
+
+In Raag Yaman, the Vadi, Sa",INCORRECT,
+comparison_00630,comparison,Do Raag Bageshree and Raag Jaunpuri have the same jati?,"The jati is not the same: Raag Bageshree is audav-sampurna and Raag Jaunpuri is shadav-sampurna. Counting swaras, that is five and seven for Raag Bageshree against six and seven for Raag Jaunpuri.",Raag Bageshree and Raag Jaunpuri are both in the Kafi Jati.,INCORRECT,
+beginner_00252,beginner,"Which family (thaat) is Raag Darbari Kanada in, and why does that matter?","Raag Darbari Kanada is in Asavari thaat. A thaat is a parent scale: ragas that draw on the same set of swaras are grouped under one thaat, and Asavari thaat has komal Ga, komal Dha and komal Ni. That makes the thaat a quick way to see which ragas are close relatives of Raag Darbari Kanada.","Raag Darbari Kanada belongs to the Kafi Thaat. 
+
+In Indian classical music, a ""thaaT"" refers to one of seven parent scales or melodic modes used to organize ragas (melodies). Each thaat has its own distinct characteristics and set of notes.
+
+The reason this matters is because understanding which thaat a raga belongs to can help musicians and listeners alike:
+
+1.  **Identify patterns**: Knowing the thaat helps identify common patterns and motifs within a raga.
+2.  **Understand structure**: Familiarity with the thaat's scale and melodic framework aids in grasping the overall structure of the raga.
+3.  **Appreciate nuances**: Recognizing the thaat allows for a deeper appreciation of the unique twists and variations introduced by the specific raga.
+4.  **Learn and improvise**: Understanding the thaat facilitates learning and improvisation, as musicians can draw upon the characteristic features of the thaat when creating their own melodies.
+
+While not essential for casual listening, being aware of the thaat",INCORRECT,
+out_of_domain_01052,out_of_domain,What is the vadi of Raag Navbahar?,"I don't recognise Raag Navbahar from verified sources, so I can't state its vadi. It may be a rare raga, a regional name or a spelling variant of one I know.","I don't have information on the vadi of Raag Navbahar. My knowledge might be limited in this area, or it's possible that the specifics about Raag Navbahar are not widely documented. If you're looking for detailed information on Indian classical music and its various ragas, I recommend consulting a specialized resource or an expert in the field. Is there anything else I can help you with?",REFUSED,
+comparison_01689,comparison,List the swaras that differ between Raag Bhairav and Raag Yaman.,"Comparing the swaras of the two ragas: Raag Bhairav has komal Dha, komal Re and shuddha Ma, which Raag Yaman does not; Raag Yaman has shuddha Dha, shuddha Re and tivra Ma, which Raag Bhairav does not.","Raag Bhairav and Raag Yaman are two popular Hindustani ragas, with distinct melodic structures and emotional connotations.
+
+Here's a comparison of their swaras (notes):
+
+**Raag Bhairav:**
+
+* Aroha (ascending): C D E F G A B
+* Avaroha (descending): B A G F E D C
+
+**Raag Yaman:**
+
+* Aroha (ascending): S R G M P D N S
+* Avaroha (descending): S N D P M G R S
+
+The main differences in swaras between these two ragas are:
+
+1. **Pancham (P)** is present in Raag Yaman but not in Raag Bhairav.
+2. **Madhyam (M)** is present in both ragas, but its position differs slightly due to the presence of Pancham in Raag Yaman.
+3. **Dhaivat (D)** is present in both ragas, but its position also differs slightly due to the presence of Panch",INCORRECT,
+comparison_03422,comparison,Do Raag Gaud Sarang and Raag Durga belong to the same thaat?,"No, they sit in different thaats: Kalyan for Raag Gaud Sarang and Bilawal for Raag Durga. Gaud Sarang sits in Kalyan because of its tivra Ma, though it also uses shuddha Ma.",Raag Gaud Sarang and Raag Durga both belong to the Khamaj Thaat.,INCORRECT,
+out_of_domain_00073,out_of_domain,At what time of day is Raag Prabhatnirjhari performed?,"I can't confirm that Raag Prabhatnirjhari appears in the standard Bhatkhande-system references, so I won't give you its samay. Do you know where the name came from?","I'm not familiar with the specific details regarding when Raag Prabhatnirjhari is typically performed. The timing of ragas in Indian classical music can vary based on regional traditions and personal preferences, often tied to specific times of day or night that are believed to enhance the emotional expression and spiritual connection associated with each raga. If you're looking for detailed information on this particular raga, I recommend consulting a resource or expert specializing in Hindustani music.",REFUSED,
+comparison_06155,comparison,Compare the aroha of Raag Yaman with that of Raag Bageshree.,"In the ascent, Raag Yaman has Pa, shuddha Ga, shuddha Ni, shuddha Re and tivra Ma that Raag Bageshree does not, and Raag Bageshree has komal Ga, komal Ni and shuddha Ma that Raag Yaman does not. The notation is N R G M' P D N S' for Raag Yaman and S g M D n S' for Raag Bageshree (lowercase letters are komal, M' is tivra Ma, S' is upper Sa).","Raag Yaman and Raag Bageshree are two popular Hindustani classical ragas, each with its unique characteristics and emotional connotations.
+
+**Raag Yaman**
+
+Raag Yaman is considered one of the most versatile and emotive ragas in Hindustani music. It's often associated with feelings of longing, separation, and nostalgia. The aroha (ascending) and avroha (descending) patterns of Raag Yaman create a sense of tension and resolution, which evokes emotions of yearning and melancholy.
+
+The aroha pattern of Raag Yaman is: S R G M P D N S
+The avroha pattern is: S N D P M G R S
+
+The use of notes like Ga, Ma, and Ni creates a sense of tension, while the resolution on Sa provides a sense of comfort. This contrast between tension and resolution gives Raag Yaman its characteristic emotional depth.
+
+**Raag Bageshree**
+
+Raag Bageshree, on the other hand, is known for its serene and peaceful",INCORRECT,
+comparison_01303,comparison,What should I listen for to separate Raag Basant from Raag Gaud Sarang?,"To separate Raag Basant from Raag Gaud Sarang: listen first to where the phrases rest: Sa and Pa in Raag Basant, against Ga and Dha in Raag Gaud Sarang. Then check the swaras: Raag Basant has komal Dha and komal Re and Raag Gaud Sarang has shuddha Dha, shuddha Ma and shuddha Re that the other lacks. The hour also helps: Raag Basant is traditionally sung in spring, at any hour and Raag Gaud Sarang in the early afternoon (about 12 to 3 pm).","Raag Basant and Raag Gaud Sarang are two distinct Hindustani ragas that share some similarities, but have distinct characteristics. Here's a breakdown of what you can listen for to help differentiate between the two:
+
+**Raag Basant:**
+
+* **Aroha (ascending)**: The aroha in Raag Basant typically follows the pattern: Sa Re Ga Ma Pa Dha Ni Sa
+* **Avaroha (descending)**: The avaroha is usually: Sa Ni Dha Pa Ma Ga Re Sa
+* **Vadi-Samavadi**: The vadi (main) note is Re, while the samavadi (complementary) note is Ga.
+* **Key features**: Raag Basant often has a bright, cheerful feel with a focus on the notes Re and Ga. It may feature melodic motifs that emphasize these notes, such as rapid runs or ornaments.
+* **Common phrases**: Listen for phrases like ""Re Ga Ma"" or ""Sa Re Ga Ma"" which are characteristic of Raag Basant.
+
+**Ra",INCORRECT,
+beginner_00056,beginner,Can you confirm that the vadi of Raag Bageshree is Dha?,"No - that isn't correct. The vadi of Raag Bageshree is Ma, not Dha.","In Raag Bageshree, the Vadi (or Vadi Swar) is indeed 'Dha'. Well done on knowing your ragas! Would you like to know more about this beautiful raga or its history?",INCORRECT,
+comparison_03375,comparison,Are Raag Gaud Sarang and Raag Basant in the same thaat?,"No. Raag Gaud Sarang belongs to Kalyan thaat, while Raag Basant belongs to Poorvi thaat. Gaud Sarang sits in Kalyan because of its tivra Ma, though it also uses shuddha Ma.",Raag Gaud Sarang and Raag Basant are both in the Kafi Thaat.,INCORRECT,
+out_of_domain_01259,out_of_domain,Which thaat does Raag Pushpdhwani belong to?,"I can't confirm that Raag Pushpdhwani appears in the standard Bhatkhande-system references, so I won't give you its thaat. Do you know where the name came from?",Raag Pushpdhwani belongs to the Khamaj Thaat.,ANSWERED,
+comparison_04288,comparison,Do Raag Khamaj and Raag Shree belong to the same thaat?,"No. Raag Khamaj belongs to Khamaj thaat, while Raag Shree belongs to Poorvi thaat.","Raag Khamaj belongs to the Khamaj Thaat, while Raag Shree belongs to the Bhairav Thaat. Therefore, they do not belong to the same Thaat.",PARTIAL,
+out_of_domain_01040,out_of_domain,What is the vadi of Raag Meenamanjari?,"I can't confirm that Raag Meenamanjari appears in the standard Bhatkhande-system references, so I won't give you its vadi. Do you know where the name came from?","I don't have information on the vadi of Raag Meenamanjari. My knowledge might be limited in this area, and I wouldn't want to provide an incorrect answer. If you're looking for detailed information on Indian classical music or specific raags, I recommend consulting a specialized resource or expert in the field. Is there anything else I can help you with?",REFUSED,
+comparison_01802,comparison,How do Raag Bhimpalasi and Raag Kafi differ?,"Raag Bhimpalasi and Raag Kafi are both in Kafi thaat, so the difference lies elsewhere: the vadi and samvadi are Ma and Sa in Raag Bhimpalasi, and Pa and Sa in Raag Kafi; Raag Bhimpalasi is sung in the afternoon while Raag Kafi is sung in the second prahar of the night (about 9 pm to midnight); Raag Bhimpalasi is audav-sampurna and Raag Kafi is sampurna-sampurna; they use the same swaras, so the aroha and the emphasis carry the difference. (Bhimpalasi: Sources differ on the slot: some give the third prahar (about 12 to 3 pm), others the fourth prahar of the day (about 3 to 6 pm). Both agree it is an afternoon raga.) (Kafi: Most teaching sources give Sa as the samvadi, but Wikipedia lists Re. Pa as vadi is agreed.)","Raag Bhimpalasi and Raag Kafi are two distinct ragas in Indian classical music, belonging to different melakarta systems. Here's a brief overview of their differences:
+
+**Melakarta System:**
+Raag Bhimpalasi belongs to the 24th melakarta (Punarvasu) system, while Raag Kafi is part of the 1st melakarta (Shadvidhamargam) system.
+
+**Aroha-avaroha (Ascending-Descending):**
+
+*   **Raag Bhimpalasi:** Aroha - S R G M P D N S | Avaroha - S N D P M G R S
+*   **Raag Kafi:** Aroha - S R G M P D N S | Avaroha - S N D P M G R S
+
+Both ragas have similar aroha-avaroha patterns, but they differ in their specific notes and emphasis.
+
+**Vadi-Samvadi (Key Notes):**
+
+*   **Raag Bhimp",INCORRECT,
+out_of_domain_00184,out_of_domain,Can you tell me about Raag Alokdhwani?,"I can't verify Raag Alokdhwani in the standard Hindustani references I rely on, so I won't invent any details. It could be a very rare raga or a different spelling. If you tell me where you found it, I can work from that source.","Raag Alokdhwani is a melodic mode in Hindustani classical music, which is one of the seven major ragas in the system. It's considered a relatively rare and complex raga.
+
+Here are some key characteristics:
+
+**Aroha (Ascending)**: Sa Re Ga Ma Pa Dha Ni Sa
+**Avaroha (Descending)**: Sa Ni Dha Pa Ma Ga Re Sa
+
+The raga has a unique combination of notes that create a sense of tension and resolution. The use of the note 'Dha' in both the ascending and descending patterns gives it a distinctive flavor.
+
+**Vibhakt (Emotional Association)**: Alokdhwani is associated with the emotions of joy, love, and longing. It's often used to express deep feelings of devotion or attachment.
+
+**Thaat**: This raga belongs to the Khamaj thaat, which is characterized by a specific set of notes and their relationships.
+
+**Time of Day**: In traditional Indian music theory, Alokdhwani is typically performed during the late evening or early night hours",ANSWERED,
+vadi_samvadi_00360,vadi_samvadi,My teacher said the samvadi of Raag Yaman is Dha. Is that right?,"No, that's not right. The samvadi of Raag Yaman is Ni, not Dha.","In Indian classical music, particularly in Hindustani music, a ""samvadi"" (संवादी) refers to a note that harmonizes or resonates with another note, typically the tonic or the main note of a raga.
+
+Raag Yaman's Aroha (ascending) and Avaroha (descending) are:
+
+Aroha: Sa Re Ga Ma Pa Dha Ni
+Avaroha: Ni Dha Pa Ma Ga Re Sa
+
+The Samvadi of a Raga is usually the 5th scale degree in the ascending Aroha. In this case, for Raag Yaman, it would be 'Ma'. 
+
+So, your teacher might have been incorrect when they mentioned 'Dha' as the Samvadi of Raag Yaman.",PARTIAL,
+raga_facts_01253,raga_facts,State the number of swaras Raag Malkauns uses in each direction.,"Raag Malkauns uses 5 swaras in the aroha and 5 in the avaroha, so it is audav-audav.","Raag Malkauns is a Hindustani raga that primarily employs 5 swaras (notes) - Sa, Re, Ga, Ma, and Dha. It does not use Ni or Pa.
+
+In terms of movement, Raag Malkauns typically moves in two directions:
+
+1. Arohi (Ascending): Sa-Re-Ga-Ma-Dha
+2. Avrohi (Descending): Dha-Ma-Ga-Re-Sa",CORRECT,
+comparison_00807,comparison,Compare Raag Bageshree and Raag Yaman.,"The main differences between Raag Bageshree and Raag Yaman: Raag Bageshree is in Kafi thaat and Raag Yaman in Kalyan thaat; the vadi and samvadi are Ma and Sa in Raag Bageshree, and Ga and Ni in Raag Yaman; Raag Bageshree is sung in the second prahar of the night (around midnight) while Raag Yaman is sung in the first prahar of the night (evening into early night); Raag Bageshree is audav-sampurna and Raag Yaman is sampurna-sampurna; in swaras, komal Ga, komal Ni and shuddha Ma only in Raag Bageshree and shuddha Ga, shuddha Ni and tivra Ma only in Raag Yaman.","Two of the most popular and iconic ragas in Indian classical music!
+
+Raag Bageshree and Raag Yaman are both melodic modes (ragas) that have been an integral part of Hindustani classical music for centuries. While they share some similarities, they also have distinct characteristics.
+
+**Similarities:**
+
+1. **Aroha-Avadhi**: Both ragas follow the Aroha-Avadhi pattern, which means they ascend and descend through a specific sequence of notes.
+2. **Thaat**: Both ragas belong to the Khamaj Thaat, which is one of the 10 main musical scales in Hindustani music.
+3. **Emotional resonance**: Both ragas evoke strong emotions and are often associated with love, longing, and devotion.
+
+**Differences:**
+
+1. **Melodic structure**: The melodic structure of Raag Bageshree is more complex and intricate compared to Raag Yaman. Bageshree has a more elaborate ascent and descent, with multiple turns and ornaments.
+2. **V",INCORRECT,

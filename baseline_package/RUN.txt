@@ -1,0 +1,10 @@
+BASELINE RUN (plain Llama 3.1 8B, before fine-tuning)
+
+1) pip install torch transformers accelerate
+2) python -c "import torch; print(torch.cuda.is_available())"      <- must print True
+3) Smoke test (5 questions per file), check smoke.jsonl looks sensible:
+   python collect_baseline.py --data test.jsonl hallucination_probe.jsonl near_miss_probe.jsonl --limit 5 --out smoke.jsonl
+4) Full run (resumable: if it stops, run the same command again):
+   python collect_baseline.py --data test.jsonl hallucination_probe.jsonl near_miss_probe.jsonl --out baseline_results.jsonl
+
+Bring back, unedited: baseline_results.jsonl and baseline_results_meta.json

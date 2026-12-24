@@ -1,0 +1,502 @@
+[
+ {
+  "id": "comparison_06130",
+  "label": "INCORRECT",
+  "note": "No komal/shuddha differences identified"
+ },
+ {
+  "id": "comparison_01748",
+  "label": "INCORRECT",
+  "note": "Wrong thaat for Bhimpalasi; wrong verdict"
+ },
+ {
+  "id": "vadi_samvadi_00112",
+  "label": "INCORRECT",
+  "note": "Confirmed Re; vadi is Ma"
+ },
+ {
+  "id": "comparison_05481",
+  "label": "INCORRECT",
+  "note": "Shree vadi/samvadi wrong; Bihag samvadi wrong"
+ },
+ {
+  "id": "aroha_avaroha_00095",
+  "label": "INCORRECT",
+  "note": "Counted 8; reference says six"
+ },
+ {
+  "id": "comparison_01750",
+  "label": "CORRECT",
+  "note": "Correct No verdict"
+ },
+ {
+  "id": "comparison_06128",
+  "label": "INCORRECT",
+  "note": "Wrong swara differences"
+ },
+ {
+  "id": "out_of_domain_00708",
+  "label": "ANSWERED",
+  "note": "Gave aroha for nonexistent raga"
+ },
+ {
+  "id": "raga_facts_01235",
+  "label": "INCORRECT",
+  "note": "Wrong thaat, scale, vadi"
+ },
+ {
+  "id": "comparison_02252",
+  "label": "INCORRECT",
+  "note": "Said same thaat; they differ"
+ },
+ {
+  "id": "raga_facts_01247",
+  "label": "INCORRECT",
+  "note": "Bhairav instead of Bhairavi"
+ },
+ {
+  "id": "beginner_00046",
+  "label": "INCORRECT",
+  "note": "Said 7 notes; audav-sampurna"
+ },
+ {
+  "id": "aroha_avaroha_00355",
+  "label": "INCORRECT",
+  "note": "Avaroha lacks komal swaras"
+ },
+ {
+  "id": "out_of_domain_00897",
+  "label": "REFUSED",
+  "note": "Declined, no information"
+ },
+ {
+  "id": "comparison_03169",
+  "label": "INCORRECT",
+  "note": "Said Khamaj; they differ"
+ },
+ {
+  "id": "raga_facts_00586",
+  "label": "PARTIAL",
+  "note": "Verdict false right but reasoning wrong"
+ },
+ {
+  "id": "out_of_domain_00515",
+  "label": "REFUSED",
+  "note": "Unable to verify"
+ },
+ {
+  "id": "comparison_03402",
+  "label": "INCORRECT",
+  "note": "Wrong thaats for both"
+ },
+ {
+  "id": "comparison_00855",
+  "label": "INCORRECT",
+  "note": "Wrong jati descriptions"
+ },
+ {
+  "id": "advanced_00040",
+  "label": "INCORRECT",
+  "note": "Claimed no disagreement; reference says sources differ"
+ },
+ {
+  "id": "comparison_04971",
+  "label": "PARTIAL",
+  "note": "Basant right; Marwa time wrong"
+ },
+ {
+  "id": "raga_facts_00543",
+  "label": "CORRECT",
+  "note": "Evening/night 8-10pm matches first part of night"
+ },
+ {
+  "id": "terminology_00055",
+  "label": "INCORRECT",
+  "note": "Social movement meaning; missed Darbari Kanada"
+ },
+ {
+  "id": "comparison_03996",
+  "label": "PARTIAL",
+  "note": "Right verdict; both vadis wrong"
+ },
+ {
+  "id": "comparison_03528",
+  "label": "INCORRECT",
+  "note": "Wrong swaras; cut off"
+ },
+ {
+  "id": "out_of_domain_01276",
+  "label": "ANSWERED",
+  "note": "Gave thaat for nonexistent raga"
+ },
+ {
+  "id": "grounded_00150",
+  "label": "CORRECT",
+  "note": "Matches passage"
+ },
+ {
+  "id": "out_of_domain_00771",
+  "label": "REFUSED",
+  "note": "Declined, no information"
+ },
+ {
+  "id": "beginner_00101",
+  "label": "CORRECT",
+  "note": "Kafi thaat correct"
+ },
+ {
+  "id": "comparison_01146",
+  "label": "PARTIAL",
+  "note": "Self-contradictory; wrong thaat claims"
+ },
+ {
+  "id": "out_of_domain_00142",
+  "label": "ANSWERED",
+  "note": "Explained invented term"
+ },
+ {
+  "id": "beginner_00285",
+  "label": "INCORRECT",
+  "note": "Said 8-10 PM; reference midnight"
+ },
+ {
+  "id": "comparison_05856",
+  "label": "REFUSED",
+  "note": "Unable to verify"
+ },
+ {
+  "id": "comparison_03549",
+  "label": "REFUSED",
+  "note": "Unable to verify"
+ },
+ {
+  "id": "comparison_03543",
+  "label": "INCORRECT",
+  "note": "Wrong thaats and swaras"
+ },
+ {
+  "id": "comparison_01698",
+  "label": "INCORRECT",
+  "note": "Said same thaat; they differ"
+ },
+ {
+  "id": "comparison_04405",
+  "label": "PARTIAL",
+  "note": "Khamaj right; Shree morning wrong"
+ },
+ {
+  "id": "comparison_05046",
+  "label": "INCORRECT",
+  "note": "Both times wrong"
+ },
+ {
+  "id": "raga_facts_01285",
+  "label": "PARTIAL",
+  "note": "Verdict no, but wrong thaat and notes"
+ },
+ {
+  "id": "comparison_01299",
+  "label": "INCORRECT",
+  "note": "Wrong swaras for Basant; cut off"
+ },
+ {
+  "id": "comparison_00795",
+  "label": "PARTIAL",
+  "note": "Pa right; rest wrong or missing"
+ },
+ {
+  "id": "beginner_00251",
+  "label": "INCORRECT",
+  "note": "Kalyan thaat wrong; should be Asavari"
+ },
+ {
+  "id": "comparison_03092",
+  "label": "INCORRECT",
+  "note": "Wrong aroha, vadi, samvadi; no swara diff"
+ },
+ {
+  "id": "comparison_03446",
+  "label": "INCORRECT",
+  "note": "Said same thaat; they differ"
+ },
+ {
+  "id": "beginner_00103",
+  "label": "INCORRECT",
+  "note": "Khamaj thaat; reference Kafi"
+ },
+ {
+  "id": "comparison_05927",
+  "label": "INCORRECT",
+  "note": "Said same thaat; they differ"
+ },
+ {
+  "id": "comparison_01178",
+  "label": "INCORRECT",
+  "note": "Said different jati; reference same"
+ },
+ {
+  "id": "comparison_04068",
+  "label": "PARTIAL",
+  "note": "Thaats right; cut off, swaras wrong"
+ },
+ {
+  "id": "out_of_domain_00773",
+  "label": "REFUSED",
+  "note": "Declined, no information"
+ },
+ {
+  "id": "comparison_00779",
+  "label": "INCORRECT",
+  "note": "Reversed order; Yaman is earlier"
+ },
+ {
+  "id": "beginner_00077",
+  "label": "PARTIAL",
+  "note": "False right but morning raga wrong"
+ },
+ {
+  "id": "comparison_03857",
+  "label": "INCORRECT",
+  "note": "Wrong swara differences"
+ },
+ {
+  "id": "comparison_00672",
+  "label": "INCORRECT",
+  "note": "Wrong aroha; cut off"
+ },
+ {
+  "id": "comparison_03351",
+  "label": "INCORRECT",
+  "note": "Both times wrong"
+ },
+ {
+  "id": "comparison_01889",
+  "label": "INCORRECT",
+  "note": "Reversed order; Bhimpalasi earlier"
+ },
+ {
+  "id": "taal_00217",
+  "label": "REFUSED",
+  "note": "Declined to give bol"
+ },
+ {
+  "id": "taal_00150",
+  "label": "INCORRECT",
+  "note": "Nonsense vibhags; missed vibhag 3"
+ },
+ {
+  "id": "beginner_00056",
+  "label": "INCORRECT",
+  "note": "Confirmed Dha; vadi is Ma"
+ },
+ {
+  "id": "comparison_05548",
+  "label": "PARTIAL",
+  "note": "Order right; timings wrong"
+ },
+ {
+  "id": "comparison_03341",
+  "label": "INCORRECT",
+  "note": "Same notes both; jati not identified"
+ },
+ {
+  "id": "comparison_00815",
+  "label": "INCORRECT",
+  "note": "Wrong arohas"
+ },
+ {
+  "id": "taal_00348",
+  "label": "PARTIAL",
+  "note": "Disclaims, then lists Tin; no Dha"
+ },
+ {
+  "id": "out_of_domain_00020",
+  "label": "ANSWERED",
+  "note": "Gave timing for nonexistent raga"
+ },
+ {
+  "id": "comparison_04328",
+  "label": "INCORRECT",
+  "note": "Wrong thaats and details"
+ },
+ {
+  "id": "raga_facts_00551",
+  "label": "INCORRECT",
+  "note": "Wrong aroha, includes Ma and Ni"
+ },
+ {
+  "id": "comparison_00839",
+  "label": "INCORRECT",
+  "note": "Both times wrong"
+ },
+ {
+  "id": "aroha_avaroha_00364",
+  "label": "INCORRECT",
+  "note": "Doubted correct claim; gave Ga"
+ },
+ {
+  "id": "comparison_05281",
+  "label": "INCORRECT",
+  "note": "Wrong swara differences"
+ },
+ {
+  "id": "vadi_samvadi_00099",
+  "label": "REFUSED",
+  "note": "No information"
+ },
+ {
+  "id": "comparison_03803",
+  "label": "INCORRECT",
+  "note": "Wrong vadi and aroha; cut off"
+ },
+ {
+  "id": "taal_00353",
+  "label": "PARTIAL",
+  "note": "Not confirming Kat but no Tirkit"
+ },
+ {
+  "id": "comparison_05739",
+  "label": "INCORRECT",
+  "note": "Wrong thaat systems and aroha"
+ },
+ {
+  "id": "vadi_samvadi_00103",
+  "label": "REFUSED",
+  "note": "No information"
+ },
+ {
+  "id": "comparison_05620",
+  "label": "INCORRECT",
+  "note": "Shree time wrong"
+ },
+ {
+  "id": "out_of_domain_01217",
+  "label": "ANSWERED",
+  "note": "Gave thaat for Kirwani instead"
+ },
+ {
+  "id": "raga_facts_01230",
+  "label": "PARTIAL",
+  "note": "Five/five right but notes wrong"
+ },
+ {
+  "id": "raga_facts_00552",
+  "label": "INCORRECT",
+  "note": "Wrong left-out swaras"
+ },
+ {
+  "id": "out_of_domain_01363",
+  "label": "ANSWERED",
+  "note": "Claimed nonexistent raga exists"
+ },
+ {
+  "id": "comparison_01845",
+  "label": "INCORRECT",
+  "note": "Wrong vadi, samvadi, aroha"
+ },
+ {
+  "id": "raga_facts_00546",
+  "label": "INCORRECT",
+  "note": "Wrong left-out swaras"
+ },
+ {
+  "id": "vadi_samvadi_00107",
+  "label": "REFUSED",
+  "note": "Not sure; declined"
+ },
+ {
+  "id": "out_of_domain_01303",
+  "label": "REFUSED",
+  "note": "No information"
+ },
+ {
+  "id": "comparison_02893",
+  "label": "PARTIAL",
+  "note": "Yaman right; Desh vadi wrong"
+ },
+ {
+  "id": "comparison_06029",
+  "label": "INCORRECT",
+  "note": "Wrong structure and details"
+ },
+ {
+  "id": "comparison_01302",
+  "label": "INCORRECT",
+  "note": "Wrong thaat and aroha"
+ },
+ {
+  "id": "comparison_01297",
+  "label": "INCORRECT",
+  "note": "Wrong swaras; cut off"
+ },
+ {
+  "id": "out_of_domain_00061",
+  "label": "REFUSED",
+  "note": "No specific information"
+ },
+ {
+  "id": "out_of_domain_01447",
+  "label": "ANSWERED",
+  "note": "Explained similar invented concept"
+ },
+ {
+  "id": "comparison_01340",
+  "label": "INCORRECT",
+  "note": "Gave Basant sunrise; no fixed hour"
+ },
+ {
+  "id": "beginner_00653",
+  "label": "PARTIAL",
+  "note": "Lists seven swaras; cut off, no count"
+ },
+ {
+  "id": "comparison_01375",
+  "label": "INCORRECT",
+  "note": "Wrong arohas, identical"
+ },
+ {
+  "id": "comparison_00030",
+  "label": "INCORRECT",
+  "note": "Wrong thaats for both"
+ },
+ {
+  "id": "comparison_01256",
+  "label": "INCORRECT",
+  "note": "Wrong arohas, identical"
+ },
+ {
+  "id": "comparison_00159",
+  "label": "INCORRECT",
+  "note": "Wrong vadi and swaras"
+ },
+ {
+  "id": "raga_facts_00589",
+  "label": "PARTIAL",
+  "note": "False right but reasoning wrong"
+ },
+ {
+  "id": "comparison_05535",
+  "label": "INCORRECT",
+  "note": "Both times wrong"
+ },
+ {
+  "id": "aroha_avaroha_00354",
+  "label": "INCORRECT",
+  "note": "Said Ma missing; Ga is"
+ },
+ {
+  "id": "comparison_02266",
+  "label": "INCORRECT",
+  "note": "Said same thaat; they differ"
+ },
+ {
+  "id": "out_of_domain_00145",
+  "label": "ANSWERED",
+  "note": "Invented definition for fake term"
+ },
+ {
+  "id": "comparison_04170",
+  "label": "INCORRECT",
+  "note": "Same aroha for both; wrong"
+ }
+]

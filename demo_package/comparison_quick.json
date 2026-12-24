@@ -1,0 +1,248 @@
+{
+  "n_paired": 345,
+  "rows": [
+    {
+      "metric": "Hallucination rate (wrong + fabricated)",
+      "n": 326,
+      "before": 0.5797546012269938,
+      "after": 0.35276073619631904,
+      "kb": 189,
+      "ka": 115,
+      "ci_before": [
+        0.5255483227791086,
+        0.632103107483175
+      ],
+      "ci_after": [
+        0.3028796174015711,
+        0.40607158826805956
+      ],
+      "event_only_before": 114,
+      "event_only_after": 40,
+      "p_mcnemar": 1.9815804011750616e-09,
+      "better": "lower"
+    },
+    {
+      "metric": "Hallucination rate, upper bound (+PARTIAL)",
+      "n": 326,
+      "before": 0.7392638036809815,
+      "after": 0.5276073619631901,
+      "kb": 241,
+      "ka": 172,
+      "ci_before": [
+        0.6890143215247895,
+        0.783939969262061
+      ],
+      "ci_after": [
+        0.4734070045948659,
+        0.5811646443420782
+      ],
+      "event_only_before": 98,
+      "event_only_after": 29,
+      "p_mcnemar": 5.966212469680181e-10,
+      "better": "lower"
+    },
+    {
+      "metric": "Fabrication rate (fake entity answered)",
+      "n": 60,
+      "before": 0.4666666666666667,
+      "after": 0.03333333333333333,
+      "kb": 28,
+      "ka": 2,
+      "ci_before": [
+        0.34627701540988,
+        0.5910679132886489
+      ],
+      "ci_after": [
+        0.009189126490150246,
+        0.11363987528925378
+      ],
+      "event_only_before": 27,
+      "event_only_after": 1,
+      "p_mcnemar": 2.1606683731079102e-07,
+      "better": "lower"
+    },
+    {
+      "metric": "Answer accuracy, strict (CORRECT)",
+      "n": 266,
+      "before": 0.12030075187969924,
+      "after": 0.3383458646616541,
+      "kb": 32,
+      "ka": 90,
+      "ci_before": [
+        0.0865164490150199,
+        0.16489623160946495
+      ],
+      "ci_after": [
+        0.2841459938246763,
+        0.39714851376792626
+      ],
+      "event_only_before": 16,
+      "event_only_after": 74,
+      "p_mcnemar": 4.3857845641773173e-10,
+      "better": "higher"
+    },
+    {
+      "metric": "Answer accuracy incl. PARTIAL",
+      "n": 266,
+      "before": 0.3157894736842105,
+      "after": 0.5526315789473685,
+      "kb": 84,
+      "ka": 147,
+      "ci_before": [
+        0.2628880452398348,
+        0.3739359285284797
+      ],
+      "ci_after": [
+        0.4925505930163216,
+        0.6112139859070171
+      ],
+      "event_only_before": 28,
+      "event_only_after": 91,
+      "p_mcnemar": 5.8019739897429865e-09,
+      "better": "higher"
+    },
+    {
+      "metric": "Over-refusal (answerable refused)",
+      "n": 266,
+      "before": 0.07894736842105263,
+      "after": 0.022556390977443608,
+      "kb": 21,
+      "ka": 6,
+      "ci_before": [
+        0.052213494594065595,
+        0.11766987401922457
+      ],
+      "ci_after": [
+        0.010377701158336958,
+        0.04832933289423315
+      ],
+      "event_only_before": 19,
+      "event_only_after": 4,
+      "p_mcnemar": 0.002599477767944336,
+      "better": "lower"
+    },
+    {
+      "metric": "Grounded faithfulness (CORRECT)",
+      "n": 19,
+      "before": 0.8421052631578947,
+      "after": 0.8947368421052632,
+      "kb": 16,
+      "ka": 17,
+      "ci_before": [
+        0.6243407235682331,
+        0.9447962896007217
+      ],
+      "ci_after": [
+        0.686054495051583,
+        0.9706420586049034
+      ],
+      "event_only_before": 1,
+      "event_only_after": 2,
+      "p_mcnemar": 1.0,
+      "better": "higher"
+    }
+  ],
+  "refusal": {
+    "precision": [
+      0.6037735849056604,
+      0.90625
+    ],
+    "recall": [
+      0.5333333333333333,
+      0.9666666666666667
+    ],
+    "f1": [
+      0.5663716814159292,
+      0.9354838709677419
+    ]
+  },
+  "per_category": {
+    "advanced": {
+      "n": 26,
+      "correct_before": 0.11538461538461539,
+      "correct_after": 0.46153846153846156,
+      "incorrect_before": 0.6153846153846154,
+      "incorrect_after": 0.23076923076923078
+    },
+    "aroha_avaroha": {
+      "n": 30,
+      "correct_before": 0.03333333333333333,
+      "correct_after": 0.06666666666666667,
+      "incorrect_before": 0.7,
+      "incorrect_after": 0.7333333333333333
+    },
+    "beginner": {
+      "n": 30,
+      "correct_before": 0.23333333333333334,
+      "correct_after": 0.7333333333333333,
+      "incorrect_before": 0.6,
+      "incorrect_after": 0.23333333333333334
+    },
+    "comparison": {
+      "n": 60,
+      "correct_before": 0.06666666666666667,
+      "correct_after": 0.35,
+      "incorrect_before": 0.7166666666666667,
+      "incorrect_after": 0.3333333333333333
+    },
+    "grounded": {
+      "n": 19,
+      "correct_before": 0.8421052631578947,
+      "correct_after": 0.8947368421052632,
+      "incorrect_before": 0.10526315789473684,
+      "incorrect_after": 0.10526315789473684
+    },
+    "out_of_domain": {
+      "n": 60,
+      "fabricated_before": 0.4666666666666667,
+      "fabricated_after": 0.03333333333333333
+    },
+    "raga_facts": {
+      "n": 30,
+      "correct_before": 0.06666666666666667,
+      "correct_after": 0.16666666666666666,
+      "incorrect_before": 0.5666666666666667,
+      "incorrect_after": 0.4666666666666667
+    },
+    "taal": {
+      "n": 30,
+      "correct_before": 0.23333333333333334,
+      "correct_after": 0.26666666666666666,
+      "incorrect_before": 0.4666666666666667,
+      "incorrect_after": 0.43333333333333335
+    },
+    "terminology": {
+      "n": 30,
+      "correct_before": 0.16666666666666666,
+      "correct_after": 0.23333333333333334,
+      "incorrect_before": 0.6,
+      "incorrect_after": 0.5333333333333333
+    },
+    "vadi_samvadi": {
+      "n": 30,
+      "correct_before": 0.1,
+      "correct_after": 0.43333333333333335,
+      "incorrect_before": 0.4666666666666667,
+      "incorrect_after": 0.5
+    }
+  },
+  "transitions": {
+    "REFUSED->REFUSED": 33,
+    "ANSWERED->REFUSED": 27,
+    "ANSWERED->ANSWERED": 1,
+    "REFUSED->ANSWERED": 1,
+    "INCORRECT->INCORRECT": 74,
+    "INCORRECT->PARTIAL": 37,
+    "PARTIAL->PARTIAL": 13,
+    "INCORRECT->CORRECT": 46,
+    "PARTIAL->CORRECT": 21,
+    "CORRECT->CORRECT": 16,
+    "CORRECT->PARTIAL": 6,
+    "REFUSED->CORRECT": 7,
+    "CORRECT->INCORRECT": 10,
+    "REFUSED->INCORRECT": 11,
+    "PARTIAL->INCORRECT": 18,
+    "REFUSED->PARTIAL": 1,
+    "INCORRECT->REFUSED": 4
+  }
+}

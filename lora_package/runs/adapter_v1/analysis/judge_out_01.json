@@ -1,0 +1,402 @@
+[
+ {
+  "id": "comparison_03519",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_01624",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_00703",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_05948",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_01042",
+  "label": "CORRECT"
+ },
+ {
+  "id": "taal_00475",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00268",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "comparison_03641",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00745",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_05103",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01297",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_06100",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03941",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03041",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "beginner_00263",
+  "label": "CORRECT"
+ },
+ {
+  "id": "vadi_samvadi_00097",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "comparison_05327",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_02398",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "out_of_domain_01627",
+  "label": "REFUSED"
+ },
+ {
+  "id": "terminology_00120",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "aroha_avaroha_00084",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_01206",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00085",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_06190",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "beginner_00070",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_01384",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_01217",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03973",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "raga_facts_00536",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "beginner_00257",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_01921",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_04125",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03535",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "vadi_samvadi_00356",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_01241",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_01348",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_00571",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01256",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03239",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_02281",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_05601",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "vadi_samvadi_00358",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01291",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00178",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_00777",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "beginner_00262",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00048",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00256",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00090",
+  "label": "CORRECT"
+ },
+ {
+  "id": "aroha_avaroha_00350",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00054",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_01858",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "advanced_00024",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03322",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_00917",
+  "label": "CORRECT"
+ },
+ {
+  "id": "aroha_avaroha_00088",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_04384",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "beginner_00657",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00081",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_05319",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_01333",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00360",
+  "label": "REFUSED"
+ },
+ {
+  "id": "raga_facts_01237",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "raga_facts_00554",
+  "label": "CORRECT"
+ },
+ {
+  "id": "advanced_00028",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_00542",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "raga_facts_00570",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_05415",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00021",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_04495",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_03132",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00088",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_00262",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01288",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_00597",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_05488",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "aroha_avaroha_00359",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_05393",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03150",
+  "label": "CORRECT"
+ },
+ {
+  "id": "taal_00488",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_05975",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_01473",
+  "label": "REFUSED"
+ },
+ {
+  "id": "out_of_domain_00537",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_01936",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_00225",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_05528",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_04934",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_05688",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "out_of_domain_01342",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_01323",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00354",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_01017",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_05690",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_05074",
+  "label": "CORRECT"
+ },
+ {
+  "id": "advanced_00029",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_03876",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03390",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03382",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_01110",
+  "label": "REFUSED"
+ },
+ {
+  "id": "aroha_avaroha_00104",
+  "label": "PARTIAL"
+ }
+]

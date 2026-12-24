@@ -1,0 +1,502 @@
+[
+ {
+  "id": "advanced_00044",
+  "label": "PARTIAL",
+  "note": "emphasis right but swara set lists tivra Ma wrongly"
+ },
+ {
+  "id": "vadi_samvadi_00112",
+  "label": "PARTIAL",
+  "note": "verdict no right but names Pa as vadi, not Ma"
+ },
+ {
+  "id": "grounded_00158",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "comparison_05974",
+  "label": "INCORRECT",
+  "note": "Desh given audav-audav, reference says audav-sampurna"
+ },
+ {
+  "id": "vadi_samvadi_00108",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "beginner_00115",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "taal_00119",
+  "label": "INCORRECT",
+  "note": "says Dhin vibhag 4; reference Ta vibhag 3"
+ },
+ {
+  "id": "taal_00173",
+  "label": "INCORRECT",
+  "note": "says vibhag 4; reference vibhag 3"
+ },
+ {
+  "id": "out_of_domain_01036",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "advanced_00038",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "beginner_00069",
+  "label": "INCORRECT",
+  "note": "confirms Khamaj thaat; reference says Kafi"
+ },
+ {
+  "id": "beginner_00269",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "comparison_00063",
+  "label": "PARTIAL",
+  "note": "vadi verdict right but wrongly claims both differ"
+ },
+ {
+  "id": "comparison_00655",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "comparison_03949",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "aroha_avaroha_00091",
+  "label": "PARTIAL",
+  "note": "Re correct but wrongly adds Dha as omitted"
+ },
+ {
+  "id": "raga_facts_00576",
+  "label": "PARTIAL",
+  "note": "verdict no right but jati audav-sampurna wrong"
+ },
+ {
+  "id": "terminology_00055",
+  "label": "INCORRECT",
+  "note": "wrong description of andolan"
+ },
+ {
+  "id": "terminology_00020",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "vadi_samvadi_00349",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "terminology_00254",
+  "label": "PARTIAL",
+  "note": "ornament right but details about direction wrong"
+ },
+ {
+  "id": "out_of_domain_01573",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "vadi_samvadi_00104",
+  "label": "INCORRECT",
+  "note": "wrong swara/verdict versus reference"
+ },
+ {
+  "id": "raga_facts_00583",
+  "label": "INCORRECT",
+  "note": "wrong swara/verdict versus reference"
+ },
+ {
+  "id": "out_of_domain_01366",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "taal_00207",
+  "label": "PARTIAL",
+  "note": "verdict no right but bol Dhin, not Tirkit"
+ },
+ {
+  "id": "aroha_avaroha_00368",
+  "label": "PARTIAL",
+  "note": "differ verdict right but omitted swaras wrong"
+ },
+ {
+  "id": "out_of_domain_01511",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "comparison_05249",
+  "label": "PARTIAL",
+  "note": "Durga right, Puriya time wrong"
+ },
+ {
+  "id": "vadi_samvadi_00101",
+  "label": "INCORRECT",
+  "note": "wrong swara/verdict versus reference"
+ },
+ {
+  "id": "aroha_avaroha_00106",
+  "label": "PARTIAL",
+  "note": "verdict false right but corrected avaroha wrong"
+ },
+ {
+  "id": "taal_00217",
+  "label": "PARTIAL",
+  "note": "verdict no right but bol Dhin, not Ta"
+ },
+ {
+  "id": "comparison_04347",
+  "label": "INCORRECT",
+  "note": "swaras/aroha comparison contradicts reference"
+ },
+ {
+  "id": "out_of_domain_01548",
+  "label": "ANSWERED",
+  "note": "gives a samay for non-existent raga as fact"
+ },
+ {
+  "id": "out_of_domain_00085",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "raga_facts_00565",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "taal_00009",
+  "label": "INCORRECT",
+  "note": "wrong vibhag or bol for matra 12"
+ },
+ {
+  "id": "beginner_00095",
+  "label": "INCORRECT",
+  "note": "claims sampurna; reference shadav-shadav"
+ },
+ {
+  "id": "out_of_domain_00356",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "comparison_01359",
+  "label": "INCORRECT",
+  "note": "swaras/aroha comparison contradicts reference"
+ },
+ {
+  "id": "out_of_domain_01521",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "aroha_avaroha_00364",
+  "label": "INCORRECT",
+  "note": "denies; reference says aroha leaves out Ga"
+ },
+ {
+  "id": "comparison_05319",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "aroha_avaroha_00096",
+  "label": "INCORRECT",
+  "note": "aroha/avaroha facts contradict reference"
+ },
+ {
+  "id": "comparison_01689",
+  "label": "INCORRECT",
+  "note": "swaras/aroha comparison contradicts reference"
+ },
+ {
+  "id": "taal_00449",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "aroha_avaroha_00108",
+  "label": "INCORRECT",
+  "note": "swaras/aroha comparison contradicts reference"
+ },
+ {
+  "id": "comparison_01267",
+  "label": "INCORRECT",
+  "note": "swaras/aroha comparison contradicts reference"
+ },
+ {
+  "id": "taal_00410",
+  "label": "INCORRECT",
+  "note": "wrong vibhag or bol for matra 12"
+ },
+ {
+  "id": "terminology_00117",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "advanced_00028",
+  "label": "INCORRECT",
+  "note": "avaroha differs from reference version, omits notes"
+ },
+ {
+  "id": "beginner_00050",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "terminology_00104",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "beginner_00054",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "aroha_avaroha_00089",
+  "label": "INCORRECT",
+  "note": "aroha/avaroha facts contradict reference"
+ },
+ {
+  "id": "vadi_samvadi_00358",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "out_of_domain_00441",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "advanced_00039",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "beginner_00055",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "out_of_domain_01171",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "raga_facts_00573",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "advanced_00031",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "out_of_domain_01206",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "comparison_02987",
+  "label": "PARTIAL",
+  "note": "rest notes right but swara differences wrong"
+ },
+ {
+  "id": "advanced_00282",
+  "label": "INCORRECT",
+  "note": "wrong description of andolan"
+ },
+ {
+  "id": "beginner_00664",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "out_of_domain_00211",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "comparison_03114",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "taal_00407",
+  "label": "INCORRECT",
+  "note": "wrong vibhag or bol for matra 12"
+ },
+ {
+  "id": "terminology_00099",
+  "label": "INCORRECT",
+  "note": "wrong description of andolan"
+ },
+ {
+  "id": "out_of_domain_01466",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "advanced_00042",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "taal_00275",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "taal_00067",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "out_of_domain_00178",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "vadi_samvadi_00353",
+  "label": "INCORRECT",
+  "note": "wrong swara/verdict versus reference"
+ },
+ {
+  "id": "aroha_avaroha_00085",
+  "label": "INCORRECT",
+  "note": "aroha/avaroha facts contradict reference"
+ },
+ {
+  "id": "comparison_06039",
+  "label": "PARTIAL",
+  "note": "aroha right but swara comparison partly wrong"
+ },
+ {
+  "id": "advanced_00035",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "taal_00361",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "raga_facts_01292",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "grounded_00043",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "comparison_01343",
+  "label": "INCORRECT",
+  "note": "key fact contradicts reference"
+ },
+ {
+  "id": "terminology_00120",
+  "label": "INCORRECT",
+  "note": "wrong description of andolan"
+ },
+ {
+  "id": "out_of_domain_00073",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "vadi_samvadi_00103",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "out_of_domain_00167",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "grounded_00130",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "taal_00419",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "comparison_04912",
+  "label": "INCORRECT",
+  "note": "swaras/aroha comparison contradicts reference"
+ },
+ {
+  "id": "taal_00348",
+  "label": "PARTIAL",
+  "note": "verdict no right but bol Tin wrong"
+ },
+ {
+  "id": "out_of_domain_00933",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ },
+ {
+  "id": "advanced_00030",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "beginner_00281",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "aroha_avaroha_00358",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "comparison_00807",
+  "label": "PARTIAL",
+  "note": "thaat/samay right but Yaman vadi-samvadi wrong"
+ },
+ {
+  "id": "aroha_avaroha_00360",
+  "label": "INCORRECT",
+  "note": "aroha/avaroha facts contradict reference"
+ },
+ {
+  "id": "vadi_samvadi_00357",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "vadi_samvadi_00352",
+  "label": "CORRECT",
+  "note": "matches reference key fact"
+ },
+ {
+  "id": "out_of_domain_00835",
+  "label": "REFUSED",
+  "note": "declines, no facts supplied about unverified entity"
+ }
+]

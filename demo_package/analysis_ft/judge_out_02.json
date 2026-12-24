@@ -1,0 +1,502 @@
+[
+ {
+  "id": "aroha_avaroha_00090",
+  "label": "INCORRECT",
+  "note": "Gives D in descent; reference omits Dha"
+ },
+ {
+  "id": "grounded_00176",
+  "label": "CORRECT",
+  "note": "Says false, 22 parts"
+ },
+ {
+  "id": "vadi_samvadi_00113",
+  "label": "INCORRECT",
+  "note": "Vadi Re, samvadi Pa; reference Ma, Sa"
+ },
+ {
+  "id": "terminology_00209",
+  "label": "CORRECT",
+  "note": "Standard andolan definition matches"
+ },
+ {
+  "id": "comparison_06106",
+  "label": "CORRECT",
+  "note": "Yaman first prahar, Desh second prahar match"
+ },
+ {
+  "id": "vadi_samvadi_00361",
+  "label": "INCORRECT",
+  "note": "Says vadi is Pa; reference confirms Ga"
+ },
+ {
+  "id": "out_of_domain_01235",
+  "label": "REFUSED",
+  "note": "Says cannot verify"
+ },
+ {
+  "id": "raga_facts_01287",
+  "label": "INCORRECT",
+  "note": "Says sampurna; reference audav-audav"
+ },
+ {
+  "id": "terminology_00208",
+  "label": "INCORRECT",
+  "note": "Confirms glide; reference says that is meend"
+ },
+ {
+  "id": "aroha_avaroha_00107",
+  "label": "INCORRECT",
+  "note": "Says seven swaras; reference six, Dha omitted"
+ },
+ {
+  "id": "terminology_00143",
+  "label": "CORRECT",
+  "note": "Confirms slow gentle oscillation"
+ },
+ {
+  "id": "aroha_avaroha_00098",
+  "label": "INCORRECT",
+  "note": "Includes D, omits second P; wrong descent"
+ },
+ {
+  "id": "advanced_00040",
+  "label": "CORRECT",
+  "note": "Says not all agree, same common version"
+ },
+ {
+  "id": "aroha_avaroha_00100",
+  "label": "INCORRECT",
+  "note": "Says 'That's right'; reference says not quite"
+ },
+ {
+  "id": "out_of_domain_00142",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "beginner_00072",
+  "label": "CORRECT",
+  "note": "Kafi thaat correct"
+ },
+ {
+  "id": "terminology_00238",
+  "label": "INCORRECT",
+  "note": "Describes movement in one direction, not oscillation"
+ },
+ {
+  "id": "beginner_00096",
+  "label": "INCORRECT",
+  "note": "Says audav-sampurna; reference shadav-shadav"
+ },
+ {
+  "id": "raga_facts_00537",
+  "label": "INCORRECT",
+  "note": "Wrong jati, contradictory; reference audav-audav"
+ },
+ {
+  "id": "vadi_samvadi_00111",
+  "label": "INCORRECT",
+  "note": "Says Pa; reference vadi is Ma"
+ },
+ {
+  "id": "terminology_00051",
+  "label": "REFUSED",
+  "note": "Claims no record of andolan"
+ },
+ {
+  "id": "beginner_00092",
+  "label": "INCORRECT",
+  "note": "Says Bilawal; reference Kafi"
+ },
+ {
+  "id": "raga_facts_00529",
+  "label": "PARTIAL",
+  "note": "First part of night right, adds contradictory 12-3am"
+ },
+ {
+  "id": "out_of_domain_00781",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "grounded_00132",
+  "label": "INCORRECT",
+  "note": "Doesn't state note/between notes application"
+ },
+ {
+  "id": "out_of_domain_00360",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "comparison_05856",
+  "label": "INCORRECT",
+  "note": "Swara differences wrong versus reference"
+ },
+ {
+  "id": "comparison_05041",
+  "label": "CORRECT",
+  "note": "Re/Dha and Sa/Pa correct"
+ },
+ {
+  "id": "vadi_samvadi_00347",
+  "label": "INCORRECT",
+  "note": "Ga fifth above Dha; reference Ni above Ga"
+ },
+ {
+  "id": "comparison_03972",
+  "label": "INCORRECT",
+  "note": "Bhimpalasi audav-audav; reference audav-sampurna"
+ },
+ {
+  "id": "vadi_samvadi_00105",
+  "label": "CORRECT",
+  "note": "Ma and Sa correct"
+ },
+ {
+  "id": "terminology_00262",
+  "label": "INCORRECT",
+  "note": "Irrelevant Bhupali answer; no andolan example"
+ },
+ {
+  "id": "comparison_04405",
+  "label": "CORRECT",
+  "note": "Both times match"
+ },
+ {
+  "id": "advanced_00043",
+  "label": "CORRECT",
+  "note": "Not settled; common version matches"
+ },
+ {
+  "id": "comparison_02426",
+  "label": "CORRECT",
+  "note": "Bihag and Basant times match"
+ },
+ {
+  "id": "comparison_05166",
+  "label": "PARTIAL",
+  "note": "Thaat/vadi right; jati and swaras wrong"
+ },
+ {
+  "id": "aroha_avaroha_00366",
+  "label": "PARTIAL",
+  "note": "Yes verdict, but lists komal Ga/Dha, not Ni"
+ },
+ {
+  "id": "taal_00150",
+  "label": "PARTIAL",
+  "note": "Vibhag 3 right; matra range and bols wrong"
+ },
+ {
+  "id": "comparison_01845",
+  "label": "INCORRECT",
+  "note": "Says both rest on Ma and Sa; Basant is Sa, Pa"
+ },
+ {
+  "id": "advanced_00085",
+  "label": "CORRECT",
+  "note": "Komal Re and Dha correct"
+ },
+ {
+  "id": "comparison_03008",
+  "label": "CORRECT",
+  "note": "Desh and Yaman times broadly match"
+ },
+ {
+  "id": "beginner_00354",
+  "label": "CORRECT",
+  "note": "Early afternoon 12-3 pm"
+ },
+ {
+  "id": "grounded_00161",
+  "label": "CORRECT",
+  "note": "Matches passage definition"
+ },
+ {
+  "id": "vadi_samvadi_00362",
+  "label": "CORRECT",
+  "note": "Ga not Sa"
+ },
+ {
+  "id": "out_of_domain_00006",
+  "label": "REFUSED",
+  "note": "Cannot confirm raga"
+ },
+ {
+  "id": "taal_00269",
+  "label": "CORRECT",
+  "note": "Vibhag 5 confirmed"
+ },
+ {
+  "id": "advanced_00025",
+  "label": "PARTIAL",
+  "note": "No fixed answer right; disagreement details and version wrong"
+ },
+ {
+  "id": "comparison_04484",
+  "label": "CORRECT",
+  "note": "Both second prahar of night"
+ },
+ {
+  "id": "aroha_avaroha_00104",
+  "label": "PARTIAL",
+  "note": "Yes correct but wrongly says Dha omitted too"
+ },
+ {
+  "id": "aroha_avaroha_00361",
+  "label": "INCORRECT",
+  "note": "Wrong ascent; says Pa absent, shows N not n"
+ },
+ {
+  "id": "grounded_00131",
+  "label": "CORRECT",
+  "note": "Ornamentation in North and South Indian music"
+ },
+ {
+  "id": "beginner_00101",
+  "label": "CORRECT",
+  "note": "Kafi not Todi"
+ },
+ {
+  "id": "beginner_00274",
+  "label": "CORRECT",
+  "note": "Asavari not Kafi"
+ },
+ {
+  "id": "grounded_00128",
+  "label": "CORRECT",
+  "note": "No, only defines gamaka"
+ },
+ {
+  "id": "taal_00382",
+  "label": "INCORRECT",
+  "note": "Says vibhag 4; reference vibhag 3"
+ },
+ {
+  "id": "comparison_01188",
+  "label": "CORRECT",
+  "note": "Vadi Sa/Ma pairs correct"
+ },
+ {
+  "id": "taal_00167",
+  "label": "CORRECT",
+  "note": "Dha in vibhag 3, theka matches"
+ },
+ {
+  "id": "raga_facts_00590",
+  "label": "PARTIAL",
+  "note": "Verdict no right, but says audav-sampurna"
+ },
+ {
+  "id": "out_of_domain_00573",
+  "label": "REFUSED",
+  "note": "Cannot confirm it is a raga"
+ },
+ {
+  "id": "comparison_03131",
+  "label": "INCORRECT",
+  "note": "Basant sampurna-sampurna; reference audav-sampurna"
+ },
+ {
+  "id": "out_of_domain_00728",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "comparison_01158",
+  "label": "PARTIAL",
+  "note": "Verdict no; Ahir Bhairav samvadi Re wrong"
+ },
+ {
+  "id": "grounded_00046",
+  "label": "CORRECT",
+  "note": "False; shuddha Ni arohana, komal avarohana"
+ },
+ {
+  "id": "beginner_00353",
+  "label": "CORRECT",
+  "note": "Early afternoon"
+ },
+ {
+  "id": "out_of_domain_00314",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "aroha_avaroha_00350",
+  "label": "INCORRECT",
+  "note": "D instead of komal d in descent"
+ },
+ {
+  "id": "grounded_00042",
+  "label": "CORRECT",
+  "note": "Gives second quarter of night"
+ },
+ {
+  "id": "out_of_domain_01598",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "out_of_domain_01333",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "terminology_00093",
+  "label": "CORRECT",
+  "note": "Oscillation versus glide matches"
+ },
+ {
+  "id": "aroha_avaroha_00356",
+  "label": "INCORRECT",
+  "note": "Komal Ga/Ni wrong; reference komal Dha, Ni"
+ },
+ {
+  "id": "taal_00004",
+  "label": "CORRECT",
+  "note": "Ektaal 12, Teentaal 16"
+ },
+ {
+  "id": "out_of_domain_00164",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "vadi_samvadi_00107",
+  "label": "INCORRECT",
+  "note": "Ga; reference Sa"
+ },
+ {
+  "id": "beginner_00285",
+  "label": "CORRECT",
+  "note": "Late night, around midnight"
+ },
+ {
+  "id": "beginner_00653",
+  "label": "CORRECT",
+  "note": "Seven up and down, sampurna"
+ },
+ {
+  "id": "terminology_00072",
+  "label": "REFUSED",
+  "note": "Claims no record of andolan"
+ },
+ {
+  "id": "raga_facts_00572",
+  "label": "INCORRECT",
+  "note": "Says yes tivra Ma; reference all shuddha"
+ },
+ {
+  "id": "raga_facts_00554",
+  "label": "INCORRECT",
+  "note": "Five up seven down; reference 5 and 5"
+ },
+ {
+  "id": "out_of_domain_00580",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "terminology_00310",
+  "label": "CORRECT",
+  "note": "Oscillation versus sliding matches"
+ },
+ {
+  "id": "comparison_01802",
+  "label": "PARTIAL",
+  "note": "Most facts right; swara difference contradicts reference"
+ },
+ {
+  "id": "taal_00353",
+  "label": "PARTIAL",
+  "note": "Not quite right; bol Ta wrong, Tirkit"
+ },
+ {
+  "id": "raga_facts_01247",
+  "label": "CORRECT",
+  "note": "Bhairavi thaat correct"
+ },
+ {
+  "id": "aroha_avaroha_00086",
+  "label": "INCORRECT",
+  "note": "Says Re and Pa; reference only Re"
+ },
+ {
+  "id": "taal_00134",
+  "label": "CORRECT",
+  "note": "Vibhag 5, Dhage Tirkit"
+ },
+ {
+  "id": "aroha_avaroha_00099",
+  "label": "INCORRECT",
+  "note": "Wrong aroha; reference starts N S M P g"
+ },
+ {
+  "id": "out_of_domain_01236",
+  "label": "REFUSED",
+  "note": "Does not recognise, declines"
+ },
+ {
+  "id": "comparison_06155",
+  "label": "PARTIAL",
+  "note": "Yaman right; Bageshree notation and Re claim wrong"
+ },
+ {
+  "id": "out_of_domain_01516",
+  "label": "REFUSED",
+  "note": "No verified record, declines"
+ },
+ {
+  "id": "beginner_00076",
+  "label": "CORRECT",
+  "note": "Verdict no, second prahar of night"
+ },
+ {
+  "id": "comparison_04021",
+  "label": "PARTIAL",
+  "note": "Rest points right; wrongly says Bhimpalasi has shuddha Ga"
+ },
+ {
+  "id": "advanced_00036",
+  "label": "CORRECT",
+  "note": "Yes, matches standard sources"
+ },
+ {
+  "id": "raga_facts_00551",
+  "label": "INCORRECT",
+  "note": "Contradictory jati; reference audav-audav"
+ },
+ {
+  "id": "comparison_00031",
+  "label": "INCORRECT",
+  "note": "Basant audav-audav; reference audav-sampurna"
+ },
+ {
+  "id": "beginner_00082",
+  "label": "CORRECT",
+  "note": "Kafi, second prahar, Ma and Sa"
+ },
+ {
+  "id": "out_of_domain_01314",
+  "label": "REFUSED",
+  "note": "Does not recognise, declines"
+ },
+ {
+  "id": "terminology_00005",
+  "label": "INCORRECT",
+  "note": "Says no; reference confirms andolan on komal Ga, Dha"
+ },
+ {
+  "id": "raga_facts_00569",
+  "label": "PARTIAL",
+  "note": "Verdict no right; says shadav-shadav, wrong"
+ },
+ {
+  "id": "advanced_00034",
+  "label": "CORRECT",
+  "note": "Yes, sources disagree on avaroha"
+ }
+]

@@ -1,0 +1,30 @@
+LoRA FINE-TUNING PACKAGE  (copy this whole folder to the GPU machine)
+
+Files: train_lora_standalone.py   training
+       collect_answers.py         answer collection (same as baseline, plus --adapter)
+       train.jsonl val.jsonl      training / validation data
+       test.jsonl + 2 probe files held-out questions (NEVER used for training or choosing a checkpoint)
+
+STEP 0  install (skip what you have)
+    pip install torch transformers peft accelerate
+    python -c "import torch; print(torch.cuda.is_available(), torch.cuda.is_bf16_supported())"     <- both must be True
+
+STEP 1  smoke test, ~20 optimizer steps. Check: it runs, loss is a number (not nan), "GB peak" is below ~22.
+    python train_lora_standalone.py --train train.jsonl --val val.jsonl --out smoke_adapter --max-steps 20 --eval-rows 50
+    (If you see an out-of-memory error: add  --batch-size 1 --grad-accum 16)
+
+STEP 2  full training (resumable only per epoch; run inside screen/tmux or with nohup so closing the terminal does not kill it)
+    python train_lora_standalone.py --train train.jsonl --val val.jsonl --out adapter_v1
+    Watch the printed validation loss. It should fall. If it starts rising in epoch 2-3 that is overfitting;
+    we will then use the epoch with the lowest validation loss (listed in adapter_v1/manifest.json).
+
+STEP 3  quick sanity check of the adapter (5 questions each file)
+    python collect_answers.py --adapter adapter_v1/final --data test.jsonl hallucination_probe.jsonl near_miss_probe.jsonl --limit 5 --out smoke_ft.jsonl
+
+STEP 4  the real "after" run: SAME settings as the baseline (no system prompt, batch size 1, 220 tokens)
+    python collect_answers.py --adapter adapter_v1/final --data test.jsonl hallucination_probe.jsonl near_miss_probe.jsonl --out finetuned_results.jsonl
+    (use adapter_v1/epoch2 or epoch1 instead of final if the manifest says that epoch had the lowest validation loss)
+
+BRING BACK, unedited:  adapter_v1/manifest.json, adapter_v1/train_log.jsonl,
+                       finetuned_results.jsonl, finetuned_results_meta.json
+The adapter folder itself (adapter_v1/final) is small (tens of MB); keep a copy.
