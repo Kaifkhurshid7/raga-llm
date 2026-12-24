@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-14T19:04:22.335241+00:00",
+  "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "adapter": "runs/adapter_v1/adapter/epoch2",
+  "decoding": {
+    "do_sample": false,
+    "seed": 42,
+    "max_new_tokens": 220,
+    "repetition_penalty": 1.1,
+    "batch_size": 1
+  },
+  "system_prompt": null,
+  "data_files": {
+    "test.jsonl": {
+      "sha256": "66c05bd87ea040129cad085391e80ede8bd5a425007b6baa165e1248d353dd41",
+      "rows": 1275
+    },
+    "hallucination_probe.jsonl": {
+      "sha256": "5244ab00561dbffa6f22202251a7f22c19140223eb70fdca087fe4f420bf742f",
+      "rows": 5
+    },
+    "near_miss_probe.jsonl": {
+      "sha256": "c7fd885dd9db9d023c58f0f935c41d28826591f55dc3eac768b735c77709bebc",
+      "rows": 5
+    }
+  },
+  "torch": "2.11.0+cu130",
+  "transformers": "5.14.1",
+  "python": "3.10.13",
+  "gpu": "NVIDIA RTX A5000"
+}
