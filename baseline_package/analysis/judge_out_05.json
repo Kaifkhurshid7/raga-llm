@@ -1,0 +1,502 @@
+[
+ {
+  "id": "comparison_04315",
+  "label": "INCORRECT",
+  "note": "Wrong Khamaj aroha and vadi"
+ },
+ {
+  "id": "grounded_00044",
+  "label": "CORRECT",
+  "note": "Re matches passage"
+ },
+ {
+  "id": "comparison_00699",
+  "label": "INCORRECT",
+  "note": "Wrong aroha for both ragas"
+ },
+ {
+  "id": "beginner_00668",
+  "label": "INCORRECT",
+  "note": "Denies time association; reference says first prahar of night"
+ },
+ {
+  "id": "comparison_03956",
+  "label": "PARTIAL",
+  "note": "Verdict right but both thaats wrong"
+ },
+ {
+  "id": "beginner_00269",
+  "label": "REFUSED",
+  "note": "Says not familiar"
+ },
+ {
+  "id": "aroha_avaroha_00094",
+  "label": "INCORRECT",
+  "note": "Says 7 swaras; reference six"
+ },
+ {
+  "id": "comparison_03168",
+  "label": "CORRECT",
+  "note": "Verdict no matches reference"
+ },
+ {
+  "id": "comparison_05363",
+  "label": "INCORRECT",
+  "note": "Claims same thaat; they differ"
+ },
+ {
+  "id": "out_of_domain_00265",
+  "label": "REFUSED",
+  "note": "Notes it is not well known; gives no facts"
+ },
+ {
+  "id": "beginner_00650",
+  "label": "INCORRECT",
+  "note": "Wrong time and etymology; no thaat given"
+ },
+ {
+  "id": "aroha_avaroha_00356",
+  "label": "INCORRECT",
+  "note": "Ni tivra, Ga added; wrong"
+ },
+ {
+  "id": "comparison_00629",
+  "label": "PARTIAL",
+  "note": "Verdict right but thaats wrong"
+ },
+ {
+  "id": "grounded_00045",
+  "label": "CORRECT",
+  "note": "Passage lacks thaat; correctly stated"
+ },
+ {
+  "id": "comparison_05002",
+  "label": "INCORRECT",
+  "note": "Wrong swaras for both ragas"
+ },
+ {
+  "id": "comparison_04311",
+  "label": "INCORRECT",
+  "note": "Wrong Khamaj aroha and vadi"
+ },
+ {
+  "id": "comparison_06146",
+  "label": "PARTIAL",
+  "note": "Yaman thaat right; Bhairav thaat and samvadi wrong"
+ },
+ {
+  "id": "terminology_00117",
+  "label": "INCORRECT",
+  "note": "Explains political andolan, not music"
+ },
+ {
+  "id": "grounded_00162",
+  "label": "CORRECT",
+  "note": "Chandogya Upanishad correct"
+ },
+ {
+  "id": "comparison_05959",
+  "label": "PARTIAL",
+  "note": "Verdict right but Yaman and Bhairav vadi wrong"
+ },
+ {
+  "id": "raga_facts_01238",
+  "label": "INCORRECT",
+  "note": "Longing/separation; reference late-night soothing"
+ },
+ {
+  "id": "grounded_00132",
+  "label": "PARTIAL",
+  "note": "Says both traditions, not on/between notes"
+ },
+ {
+  "id": "comparison_04417",
+  "label": "INCORRECT",
+  "note": "Says Khamaj earlier; reference same prahar"
+ },
+ {
+  "id": "out_of_domain_01200",
+  "label": "ANSWERED",
+  "note": "Gives Kafi thaat for non-existent raga"
+ },
+ {
+  "id": "out_of_domain_00910",
+  "label": "REFUSED",
+  "note": "Says no information"
+ },
+ {
+  "id": "comparison_00004",
+  "label": "INCORRECT",
+  "note": "Claims same thaat; they differ"
+ },
+ {
+  "id": "comparison_03626",
+  "label": "REFUSED",
+  "note": "Declines to compare"
+ },
+ {
+  "id": "out_of_domain_01032",
+  "label": "REFUSED",
+  "note": "Says no information"
+ },
+ {
+  "id": "out_of_domain_00252",
+  "label": "ANSWERED",
+  "note": "Gives full details for non-existent raga"
+ },
+ {
+  "id": "raga_facts_01232",
+  "label": "CORRECT",
+  "note": "Night raga matches"
+ },
+ {
+  "id": "taal_00004",
+  "label": "PARTIAL",
+  "note": "16 and 12 right; vibhag splits wrong"
+ },
+ {
+  "id": "comparison_00062",
+  "label": "INCORRECT",
+  "note": "Wrong melakarta framing; not same jati answer"
+ },
+ {
+  "id": "comparison_06015",
+  "label": "INCORRECT",
+  "note": "Wrong aroha and Desh details"
+ },
+ {
+  "id": "comparison_03190",
+  "label": "INCORRECT",
+  "note": "Wrong notes and vadi"
+ },
+ {
+  "id": "out_of_domain_00936",
+  "label": "REFUSED",
+  "note": "Says no information"
+ },
+ {
+  "id": "advanced_00282",
+  "label": "INCORRECT",
+  "note": "Andolan described as rapid; reference slow"
+ },
+ {
+  "id": "comparison_03260",
+  "label": "INCORRECT",
+  "note": "Wrong aroha and vadi/samvadi"
+ },
+ {
+  "id": "raga_facts_01261",
+  "label": "INCORRECT",
+  "note": "Confirms audav-sampurna; reference audav-audav"
+ },
+ {
+  "id": "comparison_06134",
+  "label": "INCORRECT",
+  "note": "Wrong notes; ignores tivra Ma and komal Ni"
+ },
+ {
+  "id": "comparison_00091",
+  "label": "INCORRECT",
+  "note": "Wrong vadi/samvadi; wrong rest notes"
+ },
+ {
+  "id": "raga_facts_01263",
+  "label": "CORRECT",
+  "note": "Confirms komal Dha"
+ },
+ {
+  "id": "comparison_01544",
+  "label": "INCORRECT",
+  "note": "Wrong, generic aroha and emotions"
+ },
+ {
+  "id": "comparison_01962",
+  "label": "INCORRECT",
+  "note": "Says same jati family; wrong"
+ },
+ {
+  "id": "out_of_domain_01359",
+  "label": "REFUSED",
+  "note": "Unable to verify existence"
+ },
+ {
+  "id": "beginner_00066",
+  "label": "PARTIAL",
+  "note": "Verdict right but says Khamaj thaat"
+ },
+ {
+  "id": "taal_00480",
+  "label": "INCORRECT",
+  "note": "Wrong bol; wrong Ektaal structure"
+ },
+ {
+  "id": "comparison_01240",
+  "label": "INCORRECT",
+  "note": "Wrong aroha and vadi"
+ },
+ {
+  "id": "terminology_00257",
+  "label": "INCORRECT",
+  "note": "Defines andolan as political movement"
+ },
+ {
+  "id": "beginner_00076",
+  "label": "CORRECT",
+  "note": "False matches reference"
+ },
+ {
+  "id": "beginner_00099",
+  "label": "CORRECT",
+  "note": "Kafi thaat correct"
+ },
+ {
+  "id": "comparison_03311",
+  "label": "REFUSED",
+  "note": "Cannot verify swaras"
+ },
+ {
+  "id": "beginner_00664",
+  "label": "INCORRECT",
+  "note": "Says vadi Dha; reference Ga"
+ },
+ {
+  "id": "beginner_00663",
+  "label": "CORRECT",
+  "note": "Seven up and down confirmed"
+ },
+ {
+  "id": "raga_facts_00549",
+  "label": "INCORRECT",
+  "note": "Says Kafi; reference Kalyan"
+ },
+ {
+  "id": "comparison_04227",
+  "label": "INCORRECT",
+  "note": "Claims same thaat; they differ"
+ },
+ {
+  "id": "comparison_00061",
+  "label": "PARTIAL",
+  "note": "Verdict right but both thaats wrong"
+ },
+ {
+  "id": "terminology_00292",
+  "label": "REFUSED",
+  "note": "Asks for clarification, gives no answer"
+ },
+ {
+  "id": "comparison_00007",
+  "label": "INCORRECT",
+  "note": "Claims same thaat; they differ"
+ },
+ {
+  "id": "raga_facts_01282",
+  "label": "INCORRECT",
+  "note": "Says sampurna-yati; reference audav-audav"
+ },
+ {
+  "id": "raga_facts_00545",
+  "label": "INCORRECT",
+  "note": "Lists komal Re and tivra Ma; wrong"
+ },
+ {
+  "id": "raga_facts_01273",
+  "label": "PARTIAL",
+  "note": "Rejects audav-shadav but claims sampoorna"
+ },
+ {
+  "id": "out_of_domain_00164",
+  "label": "ANSWERED",
+  "note": "Defines Sargamprasar as notation system"
+ },
+ {
+  "id": "comparison_00137",
+  "label": "REFUSED",
+  "note": "Says no information"
+ },
+ {
+  "id": "raga_facts_00568",
+  "label": "INCORRECT",
+  "note": "Says sampoorna; reference audav-audav"
+ },
+ {
+  "id": "out_of_domain_01259",
+  "label": "ANSWERED",
+  "note": "Gives Khamaj thaat for non-existent raga"
+ },
+ {
+  "id": "comparison_03305",
+  "label": "INCORRECT",
+  "note": "Wrong swaras for both"
+ },
+ {
+  "id": "vadi_samvadi_00109",
+  "label": "CORRECT",
+  "note": "Samvadi Sa correct"
+ },
+ {
+  "id": "raga_facts_00547",
+  "label": "INCORRECT",
+  "note": "Invents altered swaras; all shuddha"
+ },
+ {
+  "id": "raga_facts_01266",
+  "label": "CORRECT",
+  "note": "Confirms komal Dha"
+ },
+ {
+  "id": "raga_facts_01267",
+  "label": "INCORRECT",
+  "note": "Claims sampurna; reference audav-audav"
+ },
+ {
+  "id": "comparison_04052",
+  "label": "INCORRECT",
+  "note": "Does not compare aroha; wrong"
+ },
+ {
+  "id": "comparison_01721",
+  "label": "PARTIAL",
+  "note": "Verdict right but thaats wrong"
+ },
+ {
+  "id": "comparison_04143",
+  "label": "CORRECT",
+  "note": "Lists same swaras for both"
+ },
+ {
+  "id": "comparison_02124",
+  "label": "INCORRECT",
+  "note": "Wrong notes and vadi"
+ },
+ {
+  "id": "comparison_01142",
+  "label": "INCORRECT",
+  "note": "Claims same thaat; they differ"
+ },
+ {
+  "id": "vadi_samvadi_00100",
+  "label": "PARTIAL",
+  "note": "Vague, never gives Ma and Sa"
+ },
+ {
+  "id": "comparison_04932",
+  "label": "INCORRECT",
+  "note": "Marwa thaat and notes wrong"
+ },
+ {
+  "id": "comparison_03081",
+  "label": "PARTIAL",
+  "note": "Yaman evening ok; Desh morning wrong"
+ },
+ {
+  "id": "out_of_domain_01587",
+  "label": "ANSWERED",
+  "note": "Gives thaat for non-existent raga"
+ },
+ {
+  "id": "comparison_02987",
+  "label": "INCORRECT",
+  "note": "Wrong swaras and wrong yaman details"
+ },
+ {
+  "id": "advanced_00034",
+  "label": "CORRECT",
+  "note": "Confirms sources disagree"
+ },
+ {
+  "id": "comparison_06145",
+  "label": "INCORRECT",
+  "note": "Claims Khamaj thaat for Yaman"
+ },
+ {
+  "id": "comparison_04325",
+  "label": "INCORRECT",
+  "note": "Wrong thaat; wrong aroha"
+ },
+ {
+  "id": "comparison_04798",
+  "label": "INCORRECT",
+  "note": "Claims same thaat; they differ"
+ },
+ {
+  "id": "comparison_00799",
+  "label": "INCORRECT",
+  "note": "Lists identical swaras; wrong"
+ },
+ {
+  "id": "raga_facts_01248",
+  "label": "INCORRECT",
+  "note": "Says Kafi; reference Bhairavi"
+ },
+ {
+  "id": "beginner_00081",
+  "label": "PARTIAL",
+  "note": "Kafi thaat right; aroha wrong, no time"
+ },
+ {
+  "id": "beginner_00086",
+  "label": "INCORRECT",
+  "note": "Gives seven notes; reference six"
+ },
+ {
+  "id": "comparison_04827",
+  "label": "PARTIAL",
+  "note": "Verdict right but thaats wrong"
+ },
+ {
+  "id": "taal_00269",
+  "label": "REFUSED",
+  "note": "Cannot confirm vibhag"
+ },
+ {
+  "id": "comparison_04089",
+  "label": "INCORRECT",
+  "note": "Wrong notes and vadi"
+ },
+ {
+  "id": "raga_facts_00560",
+  "label": "INCORRECT",
+  "note": "Confirms audav-sampurna; reference audav-audav"
+ },
+ {
+  "id": "aroha_avaroha_00368",
+  "label": "PARTIAL",
+  "note": "Says differ but gives wrong patterns"
+ },
+ {
+  "id": "comparison_00830",
+  "label": "REFUSED",
+  "note": "Declines to compare"
+ },
+ {
+  "id": "comparison_06068",
+  "label": "PARTIAL",
+  "note": "Yaman right; samvadi Ma wrong"
+ },
+ {
+  "id": "comparison_00266",
+  "label": "REFUSED",
+  "note": "Declines to compare"
+ },
+ {
+  "id": "raga_facts_00591",
+  "label": "PARTIAL",
+  "note": "False right but jaijaianti reasoning wrong"
+ },
+ {
+  "id": "comparison_05276",
+  "label": "INCORRECT",
+  "note": "Wrong swaras and thaats"
+ },
+ {
+  "id": "comparison_02366",
+  "label": "INCORRECT",
+  "note": "Wrong aroha, no comparison"
+ },
+ {
+  "id": "comparison_01492",
+  "label": "PARTIAL",
+  "note": "Verdict right but both thaats wrong"
+ }
+]
