@@ -1,0 +1,302 @@
+[
+ {
+  "id": "comparison_04479",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_01070",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_01236",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "out_of_domain_00167",
+  "label": "REFUSED"
+ },
+ {
+  "id": "raga_facts_00577",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_02177",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "taal_00206",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "beginner_00252",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_05933",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03679",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_06121",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_02145",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_05102",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00314",
+  "label": "REFUSED"
+ },
+ {
+  "id": "vadi_samvadi_00102",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_01467",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_01371",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "out_of_domain_01641",
+  "label": "REFUSED"
+ },
+ {
+  "id": "raga_facts_00590",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "out_of_domain_01054",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_05646",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00053",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01284",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00059",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01250",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00284",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_01363",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_00668",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "terminology_00262",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "taal_00275",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00660",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03762",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "raga_facts_01276",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_00252",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01298",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_02395",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "raga_facts_01236",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_04110",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00216",
+  "label": "REFUSED"
+ },
+ {
+  "id": "comparison_00039",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_06155",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "raga_facts_01269",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00102",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_05514",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "beginner_00108",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_01562",
+  "label": "CORRECT"
+ },
+ {
+  "id": "taal_00074",
+  "label": "CORRECT"
+ },
+ {
+  "id": "taal_00361",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "beginner_00057",
+  "label": "CORRECT"
+ },
+ {
+  "id": "vadi_samvadi_00355",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_05595",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_00655",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_01287",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00052",
+  "label": "CORRECT"
+ },
+ {
+  "id": "out_of_domain_00101",
+  "label": "REFUSED"
+ },
+ {
+  "id": "raga_facts_01257",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "beginner_00270",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_02945",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00074",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "out_of_domain_00126",
+  "label": "REFUSED"
+ },
+ {
+  "id": "out_of_domain_00305",
+  "label": "REFUSED"
+ },
+ {
+  "id": "beginner_00261",
+  "label": "CORRECT"
+ },
+ {
+  "id": "aroha_avaroha_00366",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "comparison_04347",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_00541",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00049",
+  "label": "CORRECT"
+ },
+ {
+  "id": "taal_00407",
+  "label": "INCORRECT"
+ },
+ {
+  "id": "comparison_05303",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "beginner_00277",
+  "label": "CORRECT"
+ },
+ {
+  "id": "raga_facts_00599",
+  "label": "PARTIAL"
+ },
+ {
+  "id": "beginner_00079",
+  "label": "CORRECT"
+ },
+ {
+  "id": "beginner_00105",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_01494",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03315",
+  "label": "CORRECT"
+ },
+ {
+  "id": "comparison_03423",
+  "label": "CORRECT"
+ }
+]
