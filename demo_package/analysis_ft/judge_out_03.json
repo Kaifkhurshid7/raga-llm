@@ -1,0 +1,227 @@
+[
+ {
+  "id": "out_of_domain_00419",
+  "label": "REFUSED",
+  "note": "Declines, no verified record"
+ },
+ {
+  "id": "aroha_avaroha_00355",
+  "label": "INCORRECT",
+  "note": "Gave N and D instead of komal n, d"
+ },
+ {
+  "id": "comparison_03535",
+  "label": "INCORRECT",
+  "note": "Rest notes wrong; swara differences wrong"
+ },
+ {
+  "id": "out_of_domain_00416",
+  "label": "REFUSED",
+  "note": "Declines, no verified record"
+ },
+ {
+  "id": "out_of_domain_01640",
+  "label": "REFUSED",
+  "note": "Declines, no verified record"
+ },
+ {
+  "id": "comparison_02321",
+  "label": "CORRECT",
+  "note": "Bilawal and Poorvi match"
+ },
+ {
+  "id": "raga_facts_01299",
+  "label": "PARTIAL",
+  "note": "Verdict no right, but seven swaras/sampurna wrong"
+ },
+ {
+  "id": "taal_00491",
+  "label": "PARTIAL",
+  "note": "Vibhag 5 right, matra range 9-12 wrong"
+ },
+ {
+  "id": "advanced_00032",
+  "label": "PARTIAL",
+  "note": "Verdict no right, but avaroha version differs"
+ },
+ {
+  "id": "aroha_avaroha_00362",
+  "label": "PARTIAL",
+  "note": "Says yes, but lists seven swaras"
+ },
+ {
+  "id": "beginner_00083",
+  "label": "CORRECT",
+  "note": "Ma and Sa correct"
+ },
+ {
+  "id": "raga_facts_01283",
+  "label": "PARTIAL",
+  "note": "Verdict no right, but jati audav-sampurna wrong"
+ },
+ {
+  "id": "out_of_domain_00305",
+  "label": "REFUSED",
+  "note": "Says cannot confirm raga"
+ },
+ {
+  "id": "comparison_05116",
+  "label": "CORRECT",
+  "note": "Marwa and Bilawal match"
+ },
+ {
+  "id": "out_of_domain_00773",
+  "label": "REFUSED",
+  "note": "Cannot verify, won't invent"
+ },
+ {
+  "id": "grounded_00041",
+  "label": "CORRECT",
+  "note": "Shuddha/komal Ni and time match"
+ },
+ {
+  "id": "taal_00350",
+  "label": "INCORRECT",
+  "note": "Said vibhag 4; reference says vibhag 3"
+ },
+ {
+  "id": "terminology_00276",
+  "label": "INCORRECT",
+  "note": "Defines andolan as phrase movement, not oscillation"
+ },
+ {
+  "id": "vadi_samvadi_00360",
+  "label": "INCORRECT",
+  "note": "Samvadi given Ga, should be Ni"
+ },
+ {
+  "id": "terminology_00131",
+  "label": "INCORRECT",
+  "note": "Affirms glide; reference says that is meend"
+ },
+ {
+  "id": "advanced_00024",
+  "label": "INCORRECT",
+  "note": "Avaroha S' D N S is wrong"
+ },
+ {
+  "id": "taal_00480",
+  "label": "INCORRECT",
+  "note": "Bol Na, reference says Tirkit"
+ },
+ {
+  "id": "raga_facts_01300",
+  "label": "PARTIAL",
+  "note": "Thaat, time right; shuddha Dha/Re claims wrong"
+ },
+ {
+  "id": "vadi_samvadi_00109",
+  "label": "INCORRECT",
+  "note": "Samvadi Pa; reference says Sa"
+ },
+ {
+  "id": "comparison_00985",
+  "label": "INCORRECT",
+  "note": "Bahar aroha wrong"
+ },
+ {
+  "id": "taal_00349",
+  "label": "INCORRECT",
+  "note": "Bol Dhin, reference says Dha"
+ },
+ {
+  "id": "comparison_01858",
+  "label": "INCORRECT",
+  "note": "Rest notes and swara differences wrong"
+ },
+ {
+  "id": "advanced_00026",
+  "label": "PARTIAL",
+  "note": "Bageshree omits Re and Dha, not Re and Pa"
+ },
+ {
+  "id": "grounded_00045",
+  "label": "CORRECT",
+  "note": "Passage names no thaat"
+ },
+ {
+  "id": "vadi_samvadi_00097",
+  "label": "INCORRECT",
+  "note": "Pa is not the samvadi; Sa is"
+ },
+ {
+  "id": "comparison_02440",
+  "label": "CORRECT",
+  "note": "Both times match"
+ },
+ {
+  "id": "comparison_00742",
+  "label": "INCORRECT",
+  "note": "Rests, swaras wrong; Jaunpuri hour vague"
+ },
+ {
+  "id": "vadi_samvadi_00356",
+  "label": "CORRECT",
+  "note": "Vadi Ga matches"
+ },
+ {
+  "id": "terminology_00257",
+  "label": "INCORRECT",
+  "note": "Body movement, not oscillation on a note"
+ },
+ {
+  "id": "comparison_02332",
+  "label": "PARTIAL",
+  "note": "Rests and hours right; swara differences wrong"
+ },
+ {
+  "id": "aroha_avaroha_00347",
+  "label": "INCORRECT",
+  "note": "Says seven swaras, no swara left out"
+ },
+ {
+  "id": "raga_facts_00550",
+  "label": "INCORRECT",
+  "note": "Bhupali description wrong; not pentatonic without Ma, Ni"
+ },
+ {
+  "id": "comparison_01611",
+  "label": "CORRECT",
+  "note": "Times match, with extra Yaman variants"
+ },
+ {
+  "id": "vadi_samvadi_00100",
+  "label": "INCORRECT",
+  "note": "Vadi Re, samvadi Pa; reference Ma and Sa"
+ },
+ {
+  "id": "comparison_01761",
+  "label": "CORRECT",
+  "note": "Kafi and Marwa match"
+ },
+ {
+  "id": "out_of_domain_01447",
+  "label": "REFUSED",
+  "note": "Declines, no verified record"
+ },
+ {
+  "id": "grounded_00129",
+  "label": "CORRECT",
+  "note": "Both North and South; matches"
+ },
+ {
+  "id": "aroha_avaroha_00367",
+  "label": "INCORRECT",
+  "note": "Denies true avaroha, claims D instead of d"
+ },
+ {
+  "id": "grounded_00160",
+  "label": "CORRECT",
+  "note": "22 parts matches"
+ },
+ {
+  "id": "taal_00475",
+  "label": "PARTIAL",
+  "note": "Vibhag 3 right, matra range 7-10 wrong"
+ }
+]
