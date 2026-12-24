@@ -1,0 +1,149 @@
+{
+  "finished_utc": "2026-12-14T19:04:16.105200+00:00",
+  "base_model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "args": {
+    "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+    "train": "train.jsonl",
+    "val": "val.jsonl",
+    "out": "runs/adapter_v1/adapter",
+    "epochs": 3,
+    "batch_size": 2,
+    "grad_accum": 8,
+    "lr": 0.0002,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "max_len": 1024,
+    "seed": 42,
+    "max_steps": null,
+    "eval_every": 100,
+    "eval_rows": 300,
+    "no_grad_ckpt": false
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ]
+  },
+  "prompt_format": "Llama 3.1 chat template, one user turn, no system prompt; loss on answer tokens only",
+  "data": {
+    "train": {
+      "sha256": "578ce427b07d26f0c13c5f693deae8b4e9d93b1184d722913fc8af52469547f2",
+      "rows": 10028,
+      "truncated": 0
+    },
+    "val": {
+      "sha256": "efd3a25dc8ac4d9c84a7bbbc7fcb03812a2d58dcf136c78f6b39a099a1a8657c",
+      "rows": 1270,
+      "truncated": 0
+    }
+  },
+  "optimizer_steps": 1881,
+  "val_history": [
+    {
+      "step": 100,
+      "val_loss_subset": 0.6478
+    },
+    {
+      "step": 200,
+      "val_loss_subset": 0.4199
+    },
+    {
+      "step": 300,
+      "val_loss_subset": 0.3466
+    },
+    {
+      "step": 400,
+      "val_loss_subset": 0.2671
+    },
+    {
+      "step": 500,
+      "val_loss_subset": 0.2466
+    },
+    {
+      "step": 600,
+      "val_loss_subset": 0.2362
+    },
+    {
+      "epoch": 1,
+      "val_loss_full": 0.1507
+    },
+    {
+      "step": 700,
+      "val_loss_subset": 0.2168
+    },
+    {
+      "step": 800,
+      "val_loss_subset": 0.2165
+    },
+    {
+      "step": 900,
+      "val_loss_subset": 0.2009
+    },
+    {
+      "step": 1000,
+      "val_loss_subset": 0.177
+    },
+    {
+      "step": 1100,
+      "val_loss_subset": 0.1619
+    },
+    {
+      "step": 1200,
+      "val_loss_subset": 0.1706
+    },
+    {
+      "epoch": 2,
+      "val_loss_full": 0.1163
+    },
+    {
+      "step": 1300,
+      "val_loss_subset": 0.1586
+    },
+    {
+      "step": 1400,
+      "val_loss_subset": 0.1606
+    },
+    {
+      "step": 1500,
+      "val_loss_subset": 0.1635
+    },
+    {
+      "step": 1600,
+      "val_loss_subset": 0.1586
+    },
+    {
+      "step": 1700,
+      "val_loss_subset": 0.1599
+    },
+    {
+      "step": 1800,
+      "val_loss_subset": 0.1604
+    },
+    {
+      "step": 1881,
+      "val_loss_subset": 0.1601
+    },
+    {
+      "epoch": 3,
+      "val_loss_full": 0.1222
+    }
+  ],
+  "best_epoch_by_val_loss": {
+    "epoch": 2,
+    "val_loss": 0.1163
+  },
+  "minutes": 96.0,
+  "peak_gpu_gb": 16.2,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.14.1",
+  "peft": "0.21.3",
+  "python": "3.10.13",
+  "gpu": "NVIDIA RTX A5000"
+}
